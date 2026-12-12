@@ -13,6 +13,11 @@
       ],
       "destination": "https://livance.co.in/:path*",
       "statusCode": 301
+    },
+    {
+      "source": "/landing",
+      "destination": "/virtual-office",
+      "statusCode": 301
     }
   ],
   "rewrites": [

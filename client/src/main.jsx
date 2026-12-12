@@ -1,11 +1,13 @@
 import React,{useEffect,useState} from 'react';
 import {createRoot} from 'react-dom/client';
 import bridge from './live-bridge.js';
+import {preloadRazorpay,openRazorpay} from './razorpay-host.js';
 import siteSettings from '../../content/settings.json';
 import './pixel-match.css';
 // The original two HTML applications remain visually untouched. Only business actions
 // are replaced with a secure Supabase/Auth/API adapter. They run in a same-origin iframe.
 window.LIVANCE_BRIDGE=bridge;
+window.LIVANCE_RAZORPAY={preload:preloadRazorpay,open:openRazorpay};
 const admin=window.location.pathname.startsWith('/admin');
 const recovery=new URLSearchParams(location.search).has('recovery')||location.hash.includes('type=recovery');
 const local=['localhost','127.0.0.1','::1'].includes(window.location.hostname);

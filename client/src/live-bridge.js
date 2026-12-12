@@ -12,7 +12,7 @@ async function request(path,{method='GET',body,authenticated=false,timeout=20000
  try{response=await fetch('/api/v2'+path,{method,signal:controller.signal,headers:{'Content-Type':'application/json',...(session?.access_token?{Authorization:'Bearer '+session.access_token}:{})},...(body!==undefined?{body:JSON.stringify(body)}:{})})}
  catch(error){if(error.name==='AbortError')throw Error(`API ${path} did not respond within ${Math.ceil(timeout/1000)} seconds. Please try again.`);throw error}
  finally{clearTimeout(timer)}
- const data=await response.json().catch(()=>({}));if(!response.ok)throw Object.assign(Error(data?.error||`Request failed (${response.status})`),{status:response.status,code:data?.code});return data;
+ const data=await response.json().catch(()=>({}));if(!response.ok)throw Object.assign(Error((data?.error||`Request failed (${response.status})`)+(data?.diagnostic_id?' Support reference: '+data.diagnostic_id:'')),{status:response.status,code:data?.code});return data;
 }
 async function getSession(timeout=5000){const {data,error}=await deadline(supabase.auth.getSession(),timeout,'Supabase session');if(error)throw Error(`Supabase session: ${error.message}`);return data?.session||null}
 async function currentIdentity(){const session=await getSession();if(!session?.access_token)return null;try{return await request('/session',{authenticated:true,session,timeout:12000})}catch(e){if(e.status===401){await supabase.auth.signOut({scope:'local'});return null}throw e}}
@@ -93,6 +93,7 @@ const bridge={
  resumeCheckout:id=>request('/checkout/'+encodeURIComponent(id)+'/resume',{method:'POST',authenticated:true}),
  createCheckout:d=>request('/checkout/orders',{method:'POST',body:d,authenticated:true}),
  verifyCheckout:d=>request('/checkout/verify',{method:'POST',body:d,authenticated:true}),
+ reportCheckoutFailure:d=>request('/checkout/failure',{method:'POST',body:d,authenticated:true,timeout:8000}),
  checkoutOrders:()=>request('/checkout',{authenticated:true}),
  billingDocuments:()=>request('/my/documents',{authenticated:true}),
  cancelCheckout:id=>request('/checkout/'+encodeURIComponent(id)+'/cancel',{method:'POST',authenticated:true}),

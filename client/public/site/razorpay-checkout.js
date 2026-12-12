@@ -1,22 +1,21 @@
 (() => {
   const bridge=window.parent?.LIVANCE_BRIDGE;
   if(!bridge?.enabled||!bridge.checkout)return;
-  let checkoutPromise,busy=false,refreshTimer,refreshAttempts=0;
+  let busy=false,refreshTimer,refreshAttempts=0;
+  const paymentHost=window.parent?.LIVANCE_RAZORPAY;
   const warmRoutes=new Set(['/checkout-vo','/checkout','/meeting-rooms','/day-pass']);
-  function warmCheckout(){if(warmRoutes.has(location.hash.slice(1).split('?')[0]))checkoutScript().catch(()=>{});}
+  function warmCheckout(){if(warmRoutes.has(location.hash.slice(1).split('?')[0]))paymentHost?.preload().catch(()=>{});}
   window.addEventListener('hashchange',warmCheckout);warmCheckout();
   const money=paise=>'₹'+(paise/100).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
   const service=s=>({meeting_room:'Meeting room',day_pass:'Day pass',virtual_office:'Virtual office'}[s.kind]||'Service');
-  function checkoutScript(){
-    if(window.Razorpay)return Promise.resolve();
-    if(!checkoutPromise)checkoutPromise=new Promise((resolve,reject)=>{
-      const script=document.createElement('script');script.src='https://checkout.razorpay.com/v1/checkout.js';script.async=true;
-      const timer=setTimeout(()=>{script.remove();reject(Error('Payment window is taking too long to load. Please retry.'));},15000);
-      script.onload=()=>{clearTimeout(timer);window.Razorpay?resolve():reject(Error('Razorpay Checkout is unavailable.'));};
-      script.onerror=()=>{clearTimeout(timer);script.remove();reject(Error('Razorpay Checkout could not load. Check your connection.'));};
-      document.head.append(script);
-    }).catch(e=>{checkoutPromise=null;throw e;});
-    return checkoutPromise;
+  function failureMessage(error){
+    const detail=[error?.code,error?.reason,error?.description].map(value=>String(value||'').toLowerCase()).join(' ');
+    if(/upi.*(unavailable|disabled|not enabled|not supported)/.test(detail))return 'UPI is unavailable for this payment. Choose another method or contact support.';
+    if(/declined|insufficient|incorrect.*pin/.test(detail))return 'The payment was declined. Please retry in Razorpay or choose another method.';
+    if(/expired|timeout|timed out/.test(detail))return 'This payment session expired. Close Razorpay and check your dashboard before retrying.';
+    if(/merchant|account|activation|not enabled/.test(detail))return 'This payment method is unavailable for the merchant. Please contact Livance support.';
+    if(/network|gateway|service unavailable/.test(detail))return 'The payment network is temporarily unavailable. Check your dashboard before retrying.';
+    return 'Payment failed. Retry in Razorpay or check your dashboard before trying again.';
   }
   function message(value,isError=false,withDashboard=false){
     const el=document.querySelector('#pay-err');if(!el)return;
@@ -27,14 +26,15 @@
     if(busy)return;if(!bridge.checkoutAvailability?.enabled){message(bridge.checkoutAvailability?.reason||'Online payment is temporarily unavailable. Please retry.',true);return;}busy=true;
     const button=document.querySelector('#pay-btn'),buttonLabel=button?.textContent;if(button){button.disabled=true;button.setAttribute('aria-busy','true');button.classList.add('lv-pay-loading');button.textContent='Opening secure payment…';}
     const release=()=>{busy=false;if(button?.isConnected){button.disabled=false;button.removeAttribute('aria-busy');button.classList.remove('lv-pay-loading');button.textContent=buttonLabel;}};
-    let order,attemptKey,verifying=false;
+    let order,attemptKey,verifying=false,failed=false;
     const finish=()=>{try{sessionStorage.removeItem(attemptKey);sessionStorage.removeItem('livance-awaiting-booking');}catch{}release();onDashboard();};
     try{
       attemptKey='livance-checkout:'+user.auth_id+':'+JSON.stringify({selection,billing});
       let attempt;try{attempt=sessionStorage.getItem(attemptKey);}catch{}
       if(!attempt){attempt=crypto.randomUUID();try{sessionStorage.setItem(attemptKey,attempt);}catch{}}
       message('Creating your secure payment order…');
-      const sdk=checkoutScript();
+      if(!paymentHost)throw Error('Secure checkout is unavailable. Refresh and try again.');
+      const sdk=paymentHost.preload();
       // Both tasks start immediately. All order creation/amount validation remains server-side.
       const [orderResult,sdkResult]=await Promise.allSettled([bridge.createCheckout({selection,billing,attempt}),sdk]);
       if(orderResult.status==='rejected')throw orderResult.reason;
@@ -52,9 +52,9 @@
       if(order.amount_paise!==estimate&&!window.confirm('The verified service total is '+money(order.amount_paise)+' instead of '+money(estimate)+'. Continue with this amount?')){
         message('Payment not started. Review the updated amount before trying again.');release();return;
       }
-      const checkout=new window.Razorpay({key:order.key_id,amount:order.amount_paise,currency:order.currency,
+      paymentHost.open({key:order.key_id,amount:order.amount_paise,currency:order.currency,
         name:'Livance',description:service(order.selection)+' · '+money(order.amount_paise),order_id:order.razorpay_order_id,
-        prefill:{name:user.name||'',email:user.email||'',contact:user.phone||''},theme:{color:'#D9692A'},
+        prefill:{name:user.name||'',email:user.email||'',contact:user.phone||''},theme:{color:'#D9692A'},retry:{enabled:true},
         handler:async response=>{
           verifying=true;if(button?.isConnected)button.textContent='Verifying payment…';message('Verifying payment and booking…');
           try{
@@ -65,10 +65,15 @@
           }catch(e){try{sessionStorage.setItem('livance-awaiting-booking',order.id);}catch{} message('Payment status is uncertain. Do not pay again. '+e.message,true,true);release();onDashboard();}
           finally{release();}
         },
-        modal:{ondismiss:()=>{if(!verifying){message('Checkout closed. You can resume this order or check your dashboard.',false,true);release();}}}
+        modal:{ondismiss:()=>{if(!verifying){if(!failed)message('Checkout closed. You can resume this order or check your dashboard.',false,true);release();}}}
+      },response=>{
+        failed=true;
+        const detail=response?.error||{};
+        const explanation=failureMessage(detail);
+        bridge.reportCheckoutFailure({id:order.id,code:detail.code,description:detail.description,source:detail.source,step:detail.step,reason:detail.reason,payment_id:detail.metadata?.payment_id,order_id:detail.metadata?.order_id})
+          .then(result=>message(explanation+' Support reference: '+result.diagnostic_id,true,true)).catch(()=>{});
+        message(explanation,true,true);
       });
-      checkout.on('payment.failed',()=>message('Payment failed. Retry in Razorpay or check your dashboard before trying again.',true,true));
-      checkout.open();
     }catch(e){message(e.message,true,!!order);release();}
   }
   window.LIVANCE_CHECKOUT={start};

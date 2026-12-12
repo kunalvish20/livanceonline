@@ -3,7 +3,7 @@ import {dbFailure} from './db-errors.js';
 import {missing,setupMessage} from './env.js';
 import {Router} from 'express';
 import {createHmac,randomUUID,timingSafeEqual} from 'node:crypto';
-import {readFileSync} from 'node:fs';
+import {readFileSync,existsSync} from 'node:fs';
 import {createClient} from '@supabase/supabase-js';
 
 const router=Router();
@@ -37,7 +37,10 @@ function setupIssue(){
 }
 const ready=()=>setupIssue()===null;
 const overrideRaw=()=>String(process.env.CHECKOUT_AMOUNT_INR||'').trim();
-const approved=()=>settings.privacyApproved&&settings.termsApproved&&settings.refundApproved;
+const approved=()=>settings.privacyApproved&&settings.termsApproved&&settings.refundApproved
+ &&existsSync(new URL('../content/legal/privacy-policy.html',import.meta.url))
+ &&existsSync(new URL('../content/legal/terms.html',import.meta.url))
+ &&existsSync(new URL('../content/legal/refund-policy.html',import.meta.url));
 export function paymentOverride(raw=overrideRaw()){
  if(!raw)return null;
  if(!/^\d+(\.\d{1,2})?$/.test(raw)||!Number.isSafeInteger(Math.round(Number(raw)*100))||Number(raw)<1||Number(raw)>10000000)throw error(503,'CHECKOUT_AMOUNT_INR must be between 1 and 10000000 rupees.');
@@ -65,7 +68,11 @@ async function razorpay(path,options={}){
   ...options,headers:{Authorization:'Basic '+Buffer.from(keyId+':'+keySecret).toString('base64'),'Content-Type':'application/json',...options.headers},signal:AbortSignal.timeout(12000)
  });
  const data=await response.json().catch(()=>({}));
- if(!response.ok)throw error(502,data?.error?.description||'Razorpay request failed.');
+ if(!response.ok){
+  const diagnosticId=randomUUID();
+  console.error('[razorpay api]',JSON.stringify({diagnostic_id:diagnosticId,path,status:response.status,code:clean(data?.error?.code,60),source:clean(data?.error?.source,60),step:clean(data?.error?.step,60),reason:clean(data?.error?.reason,80)}));
+  throw Object.assign(error(502,data?.error?.description||'Razorpay request failed.'),{diagnosticId});
+ }
  return data;
 }
 function validHmac(payload,signature,secret){
@@ -203,6 +210,18 @@ router.post('/admin/reconcile',route(async(req,res)=>{
  res.json({checked:rows.length,updated:results.filter(r=>r.status==='fulfilled').length,errors:results.filter(r=>r.status==='rejected').length});
 }));
 router.get('/config',(_req,res)=>{const issue=setupIssue();res.json({enabled:!issue,mode,override_amount_paise:issue?null:paymentOverride(),webhook_configured:!!webhookSecret,...(issue?{reason:issue}:{})});});
+router.post('/failure',route(async(req,res)=>{
+ const user=await userId(req),id=String(req.body?.id||'');
+ if(!uuid.test(id))throw error(400,'Invalid order reference.');
+ const {data:row,error:lookup}=await db().from('livance_checkout_orders').select('id,razorpay_order_id').eq('id',id).eq('user_id',user.id).maybeSingle();
+ if(lookup||!row)throw error(404,'Order not found.');
+ const field=(value,max=100)=>clean(value,max).replace(/[\r\n\t]/g,' ').replace(/https?:\/\/\S+/gi,'[url]').replace(/\b[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}\b/g,'[email]').replace(/\b\d{10,}\b/g,'[number]').replace(/\b[A-Za-z0-9_-]{40,}\b/g,'[token]');
+ const ref=value=>/^(?:pay|order)_[\w-]{6,60}$/.test(String(value||''))?String(value):'';
+ const event={diagnostic_id:randomUUID(),order_id:row.razorpay_order_id,code:field(req.body?.code,60),description:field(req.body?.description,180),source:field(req.body?.source,60),step:field(req.body?.step,60),reason:field(req.body?.reason,80),payment_id:ref(req.body?.payment_id)};
+ if(ref(req.body?.order_id)&&ref(req.body.order_id)!==row.razorpay_order_id)throw error(400,'Order reference does not match.');
+ console.error('[checkout payment.failed]',JSON.stringify(event));
+ res.json({diagnostic_id:event.diagnostic_id});
+}));
 router.post('/quote',route(async(req,res)=>{if(!ready())throw error(503,setupIssue());const user=await userId(req);res.json(priced(req.body?.selection,req.body?.billing,await catalogue(db()),user));}));
 router.post('/orders',route(async(req,res)=>{
  if(!ready())throw error(503,setupIssue());
@@ -219,7 +238,7 @@ router.post('/orders',route(async(req,res)=>{
   if(['created','failed'].includes(latest.status)&&Date.parse(latest.hold_until)<Date.now()){const exp=await admin.from('livance_checkout_orders').update({status:'expired'}).eq('id',latest.id).in('status',['created','failed']).select('*').maybeSingle();if(exp.error)throw error(503,'Unable to refresh expired payment.');latest=exp.data||latest;}
   return res.json({...publicOrder(latest),key_id:keyId});
  }
- const {error:expiryError}=await admin.from('livance_checkout_orders').update({status:'expired',updated_at:new Date().toISOString()}).in('status',['created','authorized']).lt('hold_until',new Date().toISOString());
+ const {error:expiryError}=await admin.from('livance_checkout_orders').update({status:'expired',updated_at:new Date().toISOString()}).eq('status','created').lt('hold_until',new Date().toISOString());
  if(expiryError)throw error(503,'Could not refresh checkout availability.');
  const p=selection.params;
  if(selection.kind==='meeting_room'){
@@ -286,7 +305,7 @@ router.get('/',route(async(req,res)=>{
  }));
  res.json(rows.map(publicOrder));
 }));
-router.use((err,_req,res,_next)=>{console.error('[checkout]',err.message);res.status(err.status||500).json({error:err.status?err.message:'Checkout is temporarily unavailable.'});});
+router.use((err,_req,res,_next)=>{console.error('[checkout]',err.diagnosticId||'',err.message);res.status(err.status||500).json({error:err.status?err.message:'Checkout is temporarily unavailable.',...(err.diagnosticId?{diagnostic_id:err.diagnosticId}:{})});});
 
 export async function checkoutWebhook(req,res){
  try{

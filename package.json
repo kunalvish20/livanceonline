@@ -8,7 +8,7 @@
     "dev:web": "vite --host 0.0.0.0",
     "build": "node scripts/build-site.mjs --config && vite build",
     "preview": "vite preview",
-    "check": "node tests/v6-check.mjs && node tests/v7-check.mjs && node tests/v8-check.mjs && node tests/v9-check.mjs && node tests/v9-api-check.mjs && node tests/v10-check.mjs && node tests/v11-check.mjs && node tests/v12-check.mjs",
+    "check": "node tests/v6-check.mjs && node tests/v7-check.mjs && node tests/v8-check.mjs && node tests/v9-check.mjs && node tests/v9-api-check.mjs && node tests/v10-check.mjs && node tests/v11-check.mjs && node tests/v12-check.mjs && node tests/razorpay-host-check.mjs",
     "preview:site": "node scripts/preview-site.mjs",
     "start": "node server/index.js",
     "check:env": "node scripts/check-env.mjs",

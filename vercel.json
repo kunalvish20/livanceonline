@@ -1,0 +1,200 @@
+{
+  "version": 2,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.livance.co.in"
+        }
+      ],
+      "destination": "https://livance.co.in/:path*",
+      "statusCode": 301
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "/api/index.js?__route=:path*"
+    },
+    {
+      "source": "/virtual-office/company-registration",
+      "destination": "/site-pages/virtual-office--company-registration.html"
+    },
+    {
+      "source": "/locations/nh-8",
+      "destination": "/site-pages/locations--nh-8.html"
+    },
+    {
+      "source": "/locations/ghitorni",
+      "destination": "/site-pages/locations--ghitorni.html"
+    },
+    {
+      "source": "/dedicated-seats",
+      "destination": "/site-pages/dedicated-seats.html"
+    },
+    {
+      "source": "/virtual-office",
+      "destination": "/site-pages/virtual-office.html"
+    },
+    {
+      "source": "/virtual-office/gst-registration",
+      "destination": "/site-pages/virtual-office--gst-registration.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/site-pages/contact.html"
+    },
+    {
+      "source": "/workspaces",
+      "destination": "/site-pages/workspaces.html"
+    },
+    {
+      "source": "/locations",
+      "destination": "/site-pages/locations.html"
+    },
+    {
+      "source": "/meeting-rooms",
+      "destination": "/site-pages/meeting-rooms.html"
+    },
+    {
+      "source": "/day-pass",
+      "destination": "/site-pages/day-pass.html"
+    },
+    {
+      "source": "/gallery",
+      "destination": "/site-pages/gallery.html"
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/site-pages/privacy-policy.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/site-pages/terms.html"
+    },
+    {
+      "source": "/refund-policy",
+      "destination": "/site-pages/refund-policy.html"
+    },
+    {
+      "source": "/private-cabins",
+      "destination": "/site-pages/private-cabins.html"
+    },
+    {
+      "source": "/virtual-office/gurgaon",
+      "destination": "/site-pages/virtual-office--gurgaon.html"
+    },
+    {
+      "source": "/virtual-office/delhi",
+      "destination": "/site-pages/virtual-office--delhi.html"
+    },
+    {
+      "source": "/virtual-office/business-address",
+      "destination": "/site-pages/virtual-office--business-address.html"
+    },
+    {
+      "source": "/hot-desks",
+      "destination": "/site-pages/hot-desks.html"
+    },
+    {
+      "source": "/managed-office",
+      "destination": "/site-pages/managed-office.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/site-pages/about.html"
+    },
+    {
+      "source": "/testimonials",
+      "destination": "/site-pages/testimonials.html"
+    },
+    {
+      "source": "/landing",
+      "destination": "/site-pages/virtual-office.html"
+    },
+    {
+      "source": "/hot-desk",
+      "destination": "/site-pages/workspaces.html"
+    },
+    {
+      "source": "/dedicated-desk",
+      "destination": "/site-pages/dedicated-seats.html"
+    },
+    {
+      "source": "/locations/cyber-city-gurugram",
+      "destination": "/site-pages/locations--nh-8.html"
+    },
+    {
+      "source": "/locations/ghitorni-delhi",
+      "destination": "/site-pages/locations--ghitorni.html"
+    },
+    {
+      "source": "/virtual-office/checkout",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/book",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/user-login",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/login",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/dashboard",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/admin",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/checkout",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/checkout-vo",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/proposal",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/success",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/blog",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/case-studies",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/post",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/dashboard/:path*",
+      "destination": "/portal.html"
+    },
+    {
+      "source": "/success/:path*",
+      "destination": "/portal.html"
+    }
+  ]
+}

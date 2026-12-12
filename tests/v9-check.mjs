@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {indiaDate} from '../server/date-utils.js';
+import {dbFailure} from '../server/db-errors.js';
+assert.equal(indiaDate(new Date('2026-12-11T18:29:59Z')),'2026-12-11');
+assert.equal(indiaDate(new Date('2026-12-11T18:30:00Z')),'2026-12-12');
+assert.equal(indiaDate(new Date('2027-01-01T00:00:00Z')),'2027-01-01');
+const e=dbFailure('Availability',{code:'42501',message:'private secret message'});assert.equal(e.status,503);assert.match(e.message,/013_live_access_repair/);assert(!e.message.includes('private secret message'));
+assert.match(dbFailure('Catalogue',{code:'PGRST205'}).message,/SETUP_ALL/);
+const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const sql=read('sql/013_live_access_repair.sql');assert.match(sql,/grant select on public.profiles to authenticated, service_role/);assert.match(sql,/grant select on public.livance_public_state to anon, authenticated, service_role/);assert.match(sql,/grant select on public.livance_booking_requests to authenticated, service_role/);assert(read('sql/SETUP_ALL.sql').includes(sql));assert(!read('sql/SETUP_ALL.sql').includes('\uFEFF'));assert.match(read('sql/MEMBER_ACCOUNT.sql'),/do update set role='member'/);assert(!read('sql/MEMBER_ACCOUNT.sql').includes('encrypted_password'));assert(!read('client/public/site/site.css').includes('@view-transition{navigation:auto}'));assert(read('client/src/live-bridge.js').includes('if(loginOnly&&!identity)return'));console.log('PASS: stable IST dates, safe database error mapping, explicit access grants, member role, no embedded password, logged-out login isolation, disabled view transitions.');

@@ -1,0 +1,39 @@
+/* Centre editor: equal control sizes and top-aligned field rows. */
+.adm-main .stack-lg:has(> .centre-details) {
+  max-width: 1240px;
+}
+
+.adm .card.centre-details {
+  width: 100%;
+  padding: clamp(24px, 3vw, 36px);
+}
+
+.centre-details .f2 {
+  gap: 20px;
+  align-items: start;
+}
+
+.centre-details .field {
+  align-content: start;
+  gap: 8px;
+}
+
+.centre-details .field > input,
+.adm .centre-details .field > select:not([multiple]):not([size]) {
+  height: 56px;
+  min-height: 56px;
+}
+
+.centre-details .field > textarea {
+  min-height: 96px;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.centre-details .hint {
+  line-height: 1.4;
+}
+
+@media (max-width: 1050px) {
+  .centre-details .f2 { grid-template-columns: 1fr; }
+}

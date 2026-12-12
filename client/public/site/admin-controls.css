@@ -1,0 +1,32 @@
+/* Shared admin form sizing. Keep inputs and selects aligned in every field row. */
+.adm .field {
+  align-content: start;
+}
+
+.adm .field > input:where(:not([type="checkbox"]):not([type="radio"]):not([type="hidden"])),
+.adm .field > select:not([multiple]):not([size]) {
+  height: 52px;
+  min-height: 52px;
+  padding-block: 0;
+}
+
+.adm .filters .field > input:where(:not([type="checkbox"]):not([type="radio"]):not([type="hidden"])),
+.adm .filters .field > select:not([multiple]):not([size]),
+.adm .filters > .btn {
+  height: 50px;
+  min-height: 50px;
+}
+
+.adm .filters .field {
+  align-self: end;
+}
+
+@media (max-width: 700px) {
+  .adm .filters .field {
+    flex-basis: 100%;
+  }
+
+  .adm .filters > .btn {
+    width: 100%;
+  }
+}

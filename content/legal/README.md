@@ -1,0 +1,1 @@
+Add Livance-approved full HTML body fragments as privacy-policy.html, terms.html and refund-policy.html. Include approved effective dates. Set their individual approval flags in content/settings.json only once approved. No legal text has been fabricated.

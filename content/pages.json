@@ -1,0 +1,2674 @@
+[
+  {
+    "id": 1,
+    "path": "/",
+    "title": "Coworking & Virtual Office in Delhi and Gurgaon | Livance",
+    "description": "Livance gives you a professional workspace in Delhi NCR without setting up your own office. Dedicated seats, cabins and virtual offices in Delhi and Gurgaon.",
+    "h1": "Workspace and virtual offices in Delhi and Gurgaon",
+    "breadcrumb": "none on the home page",
+    "structured": "Organization and WebSite. No price, offer, review, rating or FAQ markup. `[CONFIRM: legal entity name for the Organization markup]`",
+    "social": "Livance: coworking and virtual offices in Delhi and Gurgaon. Two centres, clear terms.",
+    "service": "",
+    "centre": "",
+    "priority": "P0",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>Need an address to register your business? Or a proper office for your team, without setting one up yourself?</p>\n<p>Livance gives businesses a professional workspace in Delhi NCR without the cost of setting up their own office. Two centres, one in Delhi and one in Gurgaon, open Monday to Saturday.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2F\">Enquire</a></p>\n",
+        "photos": [
+          {
+            "alt": "Open workspace at Livance Delhi centre",
+            "description": "wide, bright shot of the open seating area at the Delhi centre"
+          }
+        ]
+      },
+      {
+        "title": "What do you need?",
+        "html": "<p><strong>An address for your business</strong>\nA virtual office at our Delhi or Gurgaon centre, with the documents for company or GST registration. From ₹12,000 a year, paid yearly, with no deposit and no lock-in.\n<a class=\"btn btn-primary\" data-event=\"checkout_click\" href=\"/virtual-office/checkout\">Get started online</a>\n<a class=\"link\" href=\"/virtual-office\">See virtual office plans</a></p>\n<p><strong>A place for your team to work</strong>\nDedicated seats, private cabins for teams, meeting rooms and day passes. For one person or a team of up to 100.\n<a class=\"btn btn-primary\" href=\"/contact?page=%2F&amp;need=Site+visit\">Book a site visit</a>\n<a class=\"link\" href=\"/workspaces\">See workspace options</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Virtual office plans",
+        "html": "<ul>\n<li><a href=\"/virtual-office/company-registration\">Company registration</a>: ₹15,000 per year + 18% GST. Rent agreement, NOC and utility bill, valid for MCA filing.</li>\n<li><a href=\"/virtual-office/gst-registration\">GST registration</a>: ₹12,000 per year + 18% GST. Same documents, valid for GST approval.</li>\n<li>Business and mailing address: ₹12,000 per year, with mail and courier handling.</li>\n</ul>\n<p>Documents are usually issued within 15 minutes of e-signing. The decision on any registration is always the government's.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Workspace options",
+        "html": "<ul>\n<li><a href=\"/dedicated-seats\">Dedicated seats</a>: your own desk, with internet, power backup, housekeeping, pantry and meeting room access included. Ask us for the price at your centre.</li>\n<li>Private cabins and team offices: an enclosed cabin billed per seat (a cabin is 5 seats).</li>\n<li><a href=\"/meeting-rooms\">Meeting rooms</a>: ₹100 per hour per seat.</li>\n<li><a href=\"/day-pass\">Day pass</a>: a desk for one day, ₹500.</li>\n</ul>\n<p>Seats and cabins have a 12-month minimum and a deposit of 2 months' rent. We say it upfront because it's usually the first question.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Our two centres",
+        "html": "<p><strong>Delhi, near Ghitorni metro station</strong>\n6,000 sq ft. 3rd Floor, 100 Feet Road, Ghitorni, New Delhi.\nCall <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a>\n<a class=\"link\" href=\"/locations/ghitorni\">See the Delhi centre</a></p>\n<p><strong>Gurgaon, on NH-8</strong>\n3,000 sq ft. First Floor, Enkay Tower A, NH-8, next to Atrium Place.\nCall <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a>\n<a class=\"link\" href=\"/locations/nh-8\">See the Gurgaon centre</a></p>\n<p>Open Monday to Saturday: Delhi 8 am to 8 pm, Gurgaon 9 am to 8 pm. <a class=\"link\" href=\"/locations\">See all locations</a></p>\n",
+        "photos": [
+          {
+            "alt": "Livance Delhi centre in Ghitorni",
+            "description": "the Delhi centre, interior or entrance"
+          },
+          {
+            "alt": "Livance Gurgaon centre on NH-8",
+            "description": "the Gurgaon centre, interior or entrance"
+          }
+        ]
+      },
+      {
+        "title": "How it works",
+        "html": "<p><strong>Virtual office:</strong> choose your plan, upload your KYC, pay online and e-sign. Your documents usually arrive within 15 minutes of signing.</p>\n<p><strong>Workspace:</strong> tell us your team size and centre. We share prices and photos, you visit (usually within 24 to 48 hours), get your quote, and most teams move in within 7 to 10 days.</p>\n<p>Our team usually replies within 30 minutes during working hours, by call or WhatsApp.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "What customers tell us",
+        "html": "<p>When we ask customers why they chose Livance, they mention the positive space, how clean it is, the bright colours, big desks, good connectivity and security.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Questions people ask",
+        "html": "<details><summary>Where are your centres?</summary><div>Delhi, near Ghitorni metro station, and Gurgaon, on NH-8 next to Atrium Place.</div></details>\n<details><summary>What are your opening hours?</summary><div>Monday to Saturday. Delhi is open 8 am to 8 pm and Gurgaon 9 am to 8 pm.</div></details>\n<details><summary>Is there a lock-in?</summary><div>Dedicated seats and cabins have a 12-month minimum and a deposit of 2 months' rent. Virtual offices have no lock-in and no deposit, and are paid one year upfront. Day passes and meeting rooms have no commitment.</div></details>\n<details><summary>Does a virtual office include a desk?</summary><div>No. A virtual office is an address with documents. Book a day pass or meeting room when you need to work from the centre.</div></details>\n<details><summary>Can I visit before deciding?</summary><div>Yes. Site visits usually happen within 24 to 48 hours of your enquiry.</div></details>\n",
+        "photos": []
+      },
+      {
+        "title": "Tell us what you need",
+        "html": "<p>We usually reply within 30 minutes during working hours.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2F\">Enquire</a> Delhi <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a> · Gurgaon <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "See virtual office plans",
+        "to": "/virtual-office",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Company registration",
+        "to": "/virtual-office/company-registration",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "GST registration",
+        "to": "/virtual-office/gst-registration",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Business and mailing address",
+        "to": "/virtual-office/business-address",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      },
+      {
+        "anchor": "See workspace options",
+        "to": "/workspaces",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Dedicated seats",
+        "to": "/dedicated-seats",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Private cabins",
+        "to": "/private-cabins",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      },
+      {
+        "anchor": "Meeting rooms",
+        "to": "/meeting-rooms",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Day pass",
+        "to": "/day-pass",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Delhi centre",
+        "to": "/locations/ghitorni",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Gurgaon centre",
+        "to": "/locations/nh-8",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "See all locations",
+        "to": "/locations",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Enquire",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      }
+    ],
+    "openItems": [
+      "Legal entity name for the Organization markup.",
+      "Two written testimonials (one virtual office, one dedicated seat).",
+      "Photos (hero and one per centre).",
+      "Link each centre's Google listing to the live reviews display."
+    ]
+  },
+  {
+    "id": 2,
+    "path": "/virtual-office/company-registration",
+    "title": "Virtual Office for Company Registration in Delhi & Gurgaon",
+    "description": "Registered office address for your company in Delhi or Gurgaon. Rent agreement, NOC and utility bill. ₹15,000 a year + GST, no deposit, 1 year paid upfront.",
+    "h1": "Virtual office for company registration in Delhi and Gurgaon",
+    "breadcrumb": "Home > Virtual Office > Company Registration",
+    "structured": "BreadcrumbList and Service only. No price, offer, review, rating or FAQ markup (per approved plan).",
+    "social": "Virtual office for company registration in Delhi and Gurgaon",
+    "service": "virtual-office-company-registration",
+    "centre": "",
+    "priority": "P0",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>You're ready to register your company. The one thing still missing is an address you can actually put on the forms.</p>\n<p>Livance gives you a registered office address at our centre in Delhi or Gurgaon, with the documents you need for your filing: a rent agreement, an NOC and a utility bill.</p>\n<p><strong>₹15,000 per year + 18% GST.</strong> No deposit and no lock-in, paid one year upfront.</p>\n<p><a class=\"btn btn-primary\" data-event=\"checkout_click\" href=\"/virtual-office/checkout?plan=company\">Get started online</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fvirtual-office%2Fcompany-registration&amp;service=virtual-office-company-registration\">Enquire</a></p>\n<p>Our team usually replies within 30 minutes during working hours, Monday to Saturday.</p>\n",
+        "photos": [
+          {
+            "alt": "Reception at the Livance coworking centre",
+            "description": "the reception or entrance of the Delhi or Gurgaon centre, showing the Livance name."
+          }
+        ]
+      },
+      {
+        "title": "What you get",
+        "html": "<ul>\n<li><strong>A registered office address</strong> at our Delhi centre near Ghitorni metro station, or our Gurgaon centre on NH-8.</li>\n<li><strong>Rent agreement</strong> for the address.</li>\n<li><strong>NOC</strong> (a no objection certificate, the letter that says we allow your company to use the address).</li>\n<li><strong>Utility bill</strong> for the premises.</li>\n<li><strong>Support if an officer checks.</strong> If a GST officer visits or raises a query about your address, our team supports you.</li>\n</ul>\n<p>Livance's documents are valid for MCA filing (the Ministry of Corporate Affairs, where companies are registered). The decision on your registration is always made by the government, so no one can honestly promise approval, and we don't.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Price and terms, in plain words",
+        "html": "<table>\n<thead>\n<tr>\n<th></th>\n<th>—</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Price</td>\n<td>₹15,000 per year + 18% GST</td>\n</tr>\n<tr>\n<td>Payment</td>\n<td>One year, paid upfront</td>\n</tr>\n<tr>\n<td>Shortest plan</td>\n<td>One year. Not offered for less.</td>\n</tr>\n<tr>\n<td>Lock-in</td>\n<td>None</td>\n</tr>\n<tr>\n<td>Security deposit</td>\n<td>None</td>\n</tr>\n<tr>\n<td>Renewal</td>\n<td>—</td>\n</tr>\n</tbody>\n</table>\n<p>There is no lock-in and no deposit, and the plan is paid a year at a time. We say both together so nothing surprises you later.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "What a virtual office does not include",
+        "html": "<p>People sometimes expect more from a virtual office than it is. To be clear, this plan does <strong>not</strong> include:</p>\n<ul>\n<li>A fixed seat or desk of your own</li>\n<li>Access to the office at any time</li>\n<li>Free use of meeting rooms</li>\n<li>Livance acting as your company's representative in government checks</li>\n</ul>\n<p>Need a desk or a room now and then? You can book a <a href=\"/day-pass\">day pass</a> or a <a href=\"/meeting-rooms\">meeting room by the hour</a> at either centre.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Choose your address",
+        "html": "<p>Pick the centre in the state where you want your company's registered office.</p>\n<p><strong>Delhi centre, near Ghitorni metro station</strong>\n3rd Floor, H No. 170, Khasra No. 393, 100 Feet Road, Ghitorni, New Delhi, Delhi 110030\nMonday to Saturday, 8 am to 8 pm\nCall <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a>\n<a class=\"link\" href=\"/locations/ghitorni\">See the Delhi centre</a></p>\n<p><strong>Gurgaon centre, on NH-8, Haryana</strong>\nFirst Floor, Livance, Enkay Tower A, Plot No. B &amp; B1, NH-8, Vanijya Nikunj, Phase V, Gurugram, Haryana 122016\nMonday to Saturday, 9 am to 8 pm\nCall <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a>\n<a class=\"link\" href=\"/locations/nh-8\">See the Gurgaon centre</a></p>\n<p>Expanding into Delhi or Haryana from another state? A Livance address gives your company a base here without renting an office.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "How it works",
+        "html": "<ol>\n<li><strong>Get started online or enquire.</strong> Tell us which centre you want.</li>\n<li><strong>We reply.</strong> Usually within 30 minutes during working hours, by call or WhatsApp.</li>\n<li><strong>You get the plan and a document checklist.</strong></li>\n<li><strong>Upload your KYC, pay online and e-sign.</strong></li>\n<li><strong>Your documents arrive.</strong> The rent agreement, NOC and utility bill are usually issued within 15 minutes of signing.</li>\n<li><strong>We stay in touch.</strong> Our community team onboards you and checks in before your renewal.</li>\n</ol>\n<p><a class=\"btn btn-primary\" data-event=\"checkout_click\" href=\"/virtual-office/checkout?plan=company\">Get started online</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Not sure this is the right plan?",
+        "html": "<ul>\n<li><strong>Registering for GST?</strong> See our <a href=\"/virtual-office/gst-registration\">virtual office for GST registration</a>, ₹12,000 per year + 18% GST.</li>\n<li><strong>Just need an address for cards, your website and post?</strong> See our <a href=\"/virtual-office/business-address\">business and mailing address</a>, ₹12,000 per year, with mail and courier handling. <em>(Link stays hidden until that page is live.)</em></li>\n<li><strong>Want to compare all three?</strong> See <a href=\"/virtual-office\">all virtual office plans</a>.</li>\n</ul>\n",
+        "photos": []
+      },
+      {
+        "title": "What our customers say",
+        "html": "",
+        "photos": []
+      },
+      {
+        "title": "Questions founders ask us",
+        "html": "<details><summary>Is the address valid for company registration?</summary><div>Yes. Livance's rent agreement, NOC and utility bill are valid for MCA filing. The final decision on any registration sits with the government.</div></details>\n<details><summary>Can you guarantee my registration will be approved?</summary><div>No, and no one honestly can. What we give you is a real address and a complete document set. Approval is the government's decision.</div></details>\n<details><summary>Is there a lock-in or security deposit?</summary><div>There is no lock-in and no deposit. The plan is paid one year upfront.</div></details>\n<details><summary>Can I pay monthly?</summary><div>No. The virtual office is a yearly plan, paid upfront, and is not offered for less than a year.</div></details>\n<details><summary>Do I get a desk or office access?</summary><div>No. A virtual office gives you the address and documents, not a seat. If you need to work from the centre, book a <a href=\"/day-pass\">day pass</a> or a <a href=\"/meeting-rooms\">meeting room</a>.</div></details>\n<details><summary>How fast do I get the documents?</summary><div>Usually within 15 minutes of e-signing, once your KYC and payment are done.</div></details>\n<details><summary>Which centre should I choose?</summary><div>Choose the centre in the state where you want your registered office: Delhi (Ghitorni) or Gurgaon (NH-8, Haryana). If you're unsure, <a href=\"/contact\">ask us</a>.</div></details>\n<details><summary>What documents do I need to give you?</summary><div>We share the checklist with you when you start.</div></details>\n<details><summary>What happens if a GST officer visits?</summary><div>Our team supports you if a GST officer visits or raises a query about your address.</div></details>\n",
+        "photos": []
+      },
+      {
+        "title": "Get your company's registered office address today",
+        "html": "<p>₹15,000 per year + 18% GST. Rent agreement, NOC and utility bill, usually within 15 minutes of e-signing.</p>\n<p><a class=\"btn btn-primary\" data-event=\"checkout_click\" href=\"/virtual-office/checkout?plan=company\">Get started online</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fvirtual-office%2Fcompany-registration&amp;service=virtual-office-company-registration\">Enquire</a> Call Delhi <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a> · Call Gurgaon <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Breadcrumb, \"all virtual office plans\"",
+        "to": "/virtual-office",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Virtual office for GST registration",
+        "to": "/virtual-office/gst-registration",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Business and mailing address",
+        "to": "/virtual-office/business-address",
+        "live": "No (P1). Hide link until live",
+        "hidden": true
+      },
+      {
+        "anchor": "Delhi centre",
+        "to": "/locations/ghitorni",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Gurgaon centre",
+        "to": "/locations/nh-8",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Day pass",
+        "to": "/day-pass",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Meeting rooms",
+        "to": "/meeting-rooms",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Ask us / Enquire",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Get started online",
+        "to": "existing virtual office checkout (/virtual-office/checkout)",
+        "live": "Yes, kept (client said yes on 29 Nov)",
+        "hidden": false
+      }
+    ],
+    "openItems": [
+      "What the GST-officer support covers.",
+      "The document checklist buyers must provide.",
+      "Renewal price and how renewal works.",
+      "Day pass and meeting room rates for virtual office clients.",
+      "One written virtual office testimonial, with its credit."
+    ]
+  },
+  {
+    "id": 3,
+    "path": "/locations/nh-8",
+    "title": "Coworking Space in Gurgaon on NH-8 | Livance Coworking",
+    "description": "Livance coworking on NH-8, Gurgaon: dedicated seats, private cabins, meeting rooms, day passes and virtual office. Open Mon to Sat, 9am to 8pm.",
+    "h1": "Coworking space in Gurgaon, on NH-8",
+    "breadcrumb": "Home > Locations > Gurgaon (NH-8)",
+    "structured": "BreadcrumbList and Service, plus the centre's postal address now that Livance has confirmed it. No price, offer, review, rating or FAQ markup.",
+    "social": "Coworking space in Gurgaon, on NH-8",
+    "service": "workspace",
+    "centre": "gurgaon",
+    "priority": "P0",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>You've got the team, a start date and a budget. Before you visit anywhere, you want three straight answers: where exactly it is, what's included, and what you're signing up for.</p>\n<p>Here they are for our Gurgaon centre.</p>\n<ul>\n<li><strong>Where:</strong> First Floor, Enkay Tower A, on NH-8, next to Atrium Place</li>\n<li><strong>Size:</strong> 3,000 sq ft</li>\n<li><strong>Open:</strong> Monday to Saturday, 9 am to 8 pm</li>\n<li><strong>Included:</strong> high-speed internet, power backup, housekeeping, pantry and meeting room access</li>\n<li><strong>Terms for seats and cabins:</strong> 12-month minimum, deposit of 2 months' rent</li>\n</ul>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Flocations%2Fnh-8&amp;service=workspace&amp;centre=gurgaon&amp;need=Site+visit\">Book a site visit</a> <a class=\"btn btn-ghost\" href=\"/contact?page=%2Flocations%2Fnh-8&amp;service=workspace&amp;centre=gurgaon\">Ask for price</a> Call <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n",
+        "photos": [
+          {
+            "alt": "Open coworking desks at Livance Gurgaon centre on NH-8",
+            "description": "the open seating area at the Gurgaon centre, wide shot, daylight."
+          }
+        ]
+      },
+      {
+        "title": "Where to find us",
+        "html": "<p><strong>Livance, Gurgaon centre</strong>\nFirst Floor, Livance, Enkay Tower A, Plot No. B &amp; B1, NH-8, Vanijya Nikunj (formerly known as Coca Cola Building), Phase V, Gurugram, Haryana 122016</p>\n<p>Adjacent to Atrium Place, on NH-8.</p>\n<p>Monday to Saturday, 9 am to 8 pm. Closed Sunday.\nCall <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n<p><a data-event=\"directions_click\" href=\"{{map_gurgaon}}\">Get directions on Google Maps</a></p>\n",
+        "photos": [
+          {
+            "alt": "Entrance of Enkay Tower A, home of Livance Gurgaon centre",
+            "description": "the entrance of Enkay Tower A, so visitors recognise the building"
+          }
+        ]
+      },
+      {
+        "title": "Workspace at this centre",
+        "html": "<p><strong>Dedicated seats</strong>\nYour own desk, kept for you, for individuals or teams of 5 to 100.\n12-month minimum, deposit of 2 months' rent. Ask us for the price.\nIncludes high-speed internet, power backup, housekeeping, pantry and meeting room access.\n<a class=\"link\" href=\"/dedicated-seats\">See dedicated seats</a></p>\n<p><strong>Private cabins and team offices</strong>\nAn enclosed cabin for your team, billed per seat at the centre rate. A cabin is billed as 5 seats. Most teams take one or two cabins for the leadership and the rest of the seats in the open area.\n12-month minimum, deposit of 2 months' rent.</p>\n<p><strong>Hot desks</strong>\nA monthly desk for individuals: freelancers, consultants and remote workers.</p>\n<p><strong>Day pass</strong>\nA desk for one day, ₹500, no commitment.\n<a class=\"link\" href=\"/day-pass\">See day pass</a></p>\n<p><strong>Meeting rooms</strong>\nBook by the hour: ₹100 per hour per seat, depending on the room size.\n<a class=\"link\" href=\"/meeting-rooms\">See meeting rooms</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Lock-in and deposit, in plain words",
+        "html": "<p>We know these are the first questions, so here they are upfront.</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>Dedicated seats, cabins, team offices</th>\n<th>Day pass</th>\n<th>Meeting rooms</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minimum term</td>\n<td>12 months</td>\n<td>None</td>\n<td>None</td>\n</tr>\n<tr>\n<td>Deposit</td>\n<td>2 months' rent</td>\n<td>None</td>\n<td>None</td>\n</tr>\n<tr>\n<td>How you pay</td>\n<td>Monthly, per seat</td>\n<td>Per day</td>\n<td>Per hour, per seat</td>\n</tr>\n</tbody>\n</table>\n<p>After the 12 months:</p>\n<p>Discounts are not shown here on purpose (Livance only discusses them at closing).</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Virtual office at this address",
+        "html": "<p>Need an address in Haryana rather than a desk? You can use this centre as your company's registered office or business address.</p>\n<ul>\n<li><a href=\"/virtual-office/company-registration\">Virtual office for company registration</a>: ₹15,000 per year + 18% GST</li>\n<li><a href=\"/virtual-office/gst-registration\">Virtual office for GST registration</a>: ₹12,000 per year + 18% GST</li>\n<li>Business and mailing address: ₹12,000 per year</li>\n</ul>\n<p>All are paid one year upfront, with no lock-in and no deposit.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "What customers tell us",
+        "html": "<p>When we ask customers why they chose Livance, they mention the positive space, how clean it is, the bright colours, big desks, good connectivity and security.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "How to get started",
+        "html": "<ol>\n<li><strong>Enquire or call.</strong> Our team usually replies within 30 minutes during working hours, by call or WhatsApp.</li>\n<li><strong>Tell us what you need.</strong> Team size, type of space and when you want to start.</li>\n<li><strong>See prices and photos.</strong> We share pricing and photos of the space.</li>\n<li><strong>Visit the centre.</strong> Site visits usually happen within 24 to 48 hours.</li>\n<li><strong>Get your quote.</strong> A quote shaped around your team.</li>\n<li><strong>Move in.</strong> Most teams move in within 7 to 10 days.</li>\n</ol>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Flocations%2Fnh-8&amp;service=workspace&amp;centre=gurgaon&amp;need=Site+visit\">Book a site visit</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Questions people ask about the Gurgaon centre",
+        "html": "<details><summary>Where exactly is the centre?</summary><div>First Floor, Enkay Tower A, Plot No. B &amp; B1, NH-8, Vanijya Nikunj, Phase V, Gurgaon, adjacent to Atrium Place.</div></details>\n<details><summary>How big is it?</summary><div>3,000 sq ft.</div></details>\n<details><summary>What are the opening hours?</summary><div>Monday to Saturday, 9 am to 8 pm.</div></details>\n<details><summary>How much is a dedicated seat?</summary><div>It depends on how many seats you need. Ask for a price and we'll send it in writing. Our team usually replies within 30 minutes during working hours.</div></details>\n<details><summary>Is there a lock-in or deposit?</summary><div>For dedicated seats, cabins and team offices: a 12-month minimum and a deposit of 2 months' rent. Day passes and meeting rooms have no commitment.</div></details>\n<details><summary>What's included in the seat price?</summary><div>High-speed internet, power backup, housekeeping, pantry and meeting room access.</div></details>\n\n<details><summary>Can I see the space before deciding?</summary><div>Yes. Book a site visit. Visits usually happen within 24 to 48 hours of your enquiry.</div></details>\n<details><summary>How soon can my team move in?</summary><div>Most teams move in within 7 to 10 days.</div></details>\n<details><summary>Do you have a centre in Delhi too?</summary><div>Yes, near Ghitorni metro station. <a class=\"link\" href=\"/locations/ghitorni\">See the Delhi centre</a></div></details>\n",
+        "photos": []
+      },
+      {
+        "title": "Come and see the Gurgaon centre",
+        "html": "<p>Monday to Saturday, 9 am to 8 pm. Site visits usually within 24 to 48 hours.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Flocations%2Fnh-8&amp;service=workspace&amp;centre=gurgaon&amp;need=Site+visit\">Book a site visit</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Flocations%2Fnh-8&amp;service=workspace&amp;centre=gurgaon\">Enquire</a> Call <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Breadcrumb",
+        "to": "/locations",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Dedicated seats",
+        "to": "/dedicated-seats",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Day pass",
+        "to": "/day-pass",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Meeting rooms",
+        "to": "/meeting-rooms",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "VO company registration",
+        "to": "/virtual-office/company-registration",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "VO GST registration",
+        "to": "/virtual-office/gst-registration",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Delhi centre",
+        "to": "/locations/ghitorni",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Enquire / site visit",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Private cabins",
+        "to": "/private-cabins",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      },
+      {
+        "anchor": "Hot desks",
+        "to": "/hot-desks",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      },
+      {
+        "anchor": "Business address",
+        "to": "/virtual-office/business-address",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      },
+      {
+        "anchor": "Virtual office in Gurgaon",
+        "to": "/virtual-office/gurgaon",
+        "live": "No (P1). Add to the virtual office section once live",
+        "hidden": true
+      },
+      {
+        "anchor": "Gallery",
+        "to": "/gallery",
+        "live": "Add once the photo set exists",
+        "hidden": true
+      }
+    ],
+    "openItems": [
+      "\"+ 18% GST\" wording on day pass and meeting room prices, if it applies.",
+      "Nearest metro, distance and parking.",
+      "How much meeting room use the seat price includes.",
+      "Cabin sizes and count; meeting room sizes.",
+      "Hot desk: difference from a dedicated seat, lock-in and deposit.",
+      "After the 12 months: notice, renewal, deposit refund.",
+      "Any extra charges.",
+      "Photos of this centre."
+    ]
+  },
+  {
+    "id": 4,
+    "path": "/locations/ghitorni",
+    "title": "Coworking Space in Delhi near Ghitorni Metro | Livance",
+    "description": "Livance coworking near Ghitorni metro, Delhi. 6,000 sq ft of dedicated seats, private cabins, meeting rooms and day passes. Open Mon to Sat, 8am to 8pm.",
+    "h1": "Coworking space in Delhi, near Ghitorni metro",
+    "breadcrumb": "Home > Locations > Delhi (Ghitorni)",
+    "structured": "BreadcrumbList and Service, plus the centre's postal address. No price, offer, review, rating or FAQ markup.",
+    "social": "Livance Delhi centre, near Ghitorni metro. 6,000 sq ft of workspace, Monday to Saturday, 8 am to 8 pm.",
+    "service": "workspace",
+    "centre": "delhi",
+    "priority": "P0",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>Your team has outgrown working from home. You want a proper office in Delhi that people can reach by metro, without the cost of setting one up yourself.</p>\n<p>That's what our Delhi centre is for.</p>\n<ul>\n<li><strong>Where:</strong> 3rd Floor, 100 Feet Road, Ghitorni, near Ghitorni metro station</li>\n<li><strong>Size:</strong> 6,000 sq ft, our larger centre</li>\n<li><strong>Open:</strong> Monday to Saturday, 8 am to 8 pm</li>\n<li><strong>Included:</strong> high-speed internet, power backup, housekeeping, pantry and meeting room access</li>\n<li><strong>Terms for seats and cabins:</strong> 12-month minimum, deposit of 2 months' rent</li>\n</ul>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Flocations%2Fghitorni&amp;service=workspace&amp;centre=delhi&amp;need=Site+visit\">Book a site visit</a> <a class=\"btn btn-ghost\" href=\"/contact?page=%2Flocations%2Fghitorni&amp;service=workspace&amp;centre=delhi\">Ask for price</a> Call <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a></p>\n",
+        "photos": [
+          {
+            "alt": "Open coworking desks at Livance Delhi centre near Ghitorni metro",
+            "description": "the open seating area at the Delhi centre, wide shot, daylight."
+          }
+        ]
+      },
+      {
+        "title": "Where to find us",
+        "html": "<p><strong>Livance, Delhi centre</strong>\n3rd Floor, H No. 170, Khasra No. 393, 100 Feet Road, Ghitorni, New Delhi, Delhi 110030</p>\n<p>Near Ghitorni metro station.</p>\n<p>Monday to Saturday, 8 am to 8 pm. Closed Sunday.\nCall <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a></p>\n<p><a data-event=\"directions_click\" href=\"{{map_delhi}}\">Get directions on Google Maps</a></p>\n",
+        "photos": [
+          {
+            "alt": "Entrance of the building that houses Livance Delhi centre in Ghitorni",
+            "description": "the building entrance on 100 Feet Road, so visitors recognise it"
+          }
+        ]
+      },
+      {
+        "title": "Workspace at this centre",
+        "html": "<p><strong>Dedicated seats</strong>\nYour own desk, kept for you, for individuals or teams of 5 to 100.\n12-month minimum, deposit of 2 months' rent. Ask us for the price.\nIncludes high-speed internet, power backup, housekeeping, pantry and meeting room access.\n<a class=\"link\" href=\"/dedicated-seats\">See dedicated seats</a></p>\n<p><strong>Private cabins and team offices</strong>\nAn enclosed cabin for your team, billed per seat at the Delhi rate. A cabin is billed as 5 seats. Most teams take one or two cabins for the leadership and the rest of the seats in the open area.\n12-month minimum, deposit of 2 months' rent.</p>\n<p><strong>Hot desks</strong>\nA monthly desk for individuals: freelancers, consultants and remote workers.</p>\n<p><strong>Day pass</strong>\nA desk for one day, ₹500, no commitment.\n<a class=\"link\" href=\"/day-pass\">See day pass</a></p>\n<p><strong>Meeting rooms</strong>\nBook by the hour: ₹100 per hour per seat, depending on the room size.\n<a class=\"link\" href=\"/meeting-rooms\">See meeting rooms</a></p>\n",
+        "photos": [
+          {
+            "alt": "Meeting room at Livance Delhi centre",
+            "description": "a meeting room at the Delhi centre, table and screen visible"
+          }
+        ]
+      },
+      {
+        "title": "Lock-in and deposit, in plain words",
+        "html": "<p>These are usually the first questions, so here are the answers before you ask.</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>Dedicated seats, cabins, team offices</th>\n<th>Day pass</th>\n<th>Meeting rooms</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minimum term</td>\n<td>12 months</td>\n<td>None</td>\n<td>None</td>\n</tr>\n<tr>\n<td>Deposit</td>\n<td>2 months' rent</td>\n<td>None</td>\n<td>None</td>\n</tr>\n<tr>\n<td>How you pay</td>\n<td>Monthly, per seat</td>\n<td>Per day</td>\n<td>Per hour, per seat</td>\n</tr>\n</tbody>\n</table>\n<p>After the 12 months:</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Virtual office at this address",
+        "html": "<p>Registering a company or GST in Delhi? You can use this centre as your registered office or business address instead of renting a desk.</p>\n<ul>\n<li><a href=\"/virtual-office/company-registration\">Virtual office for company registration</a>: ₹15,000 per year + 18% GST</li>\n<li><a href=\"/virtual-office/gst-registration\">Virtual office for GST registration</a>: ₹12,000 per year + 18% GST</li>\n<li>Business and mailing address: ₹12,000 per year</li>\n</ul>\n<p>All are paid one year upfront, with no lock-in and no deposit.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "What customers tell us",
+        "html": "<p>When we ask customers why they chose Livance, they mention the positive space, how clean it is, the bright colours, big desks, good connectivity and security.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "How to get started",
+        "html": "<ol>\n<li><strong>Enquire or call.</strong> Our team usually replies within 30 minutes during working hours, by call or WhatsApp.</li>\n<li><strong>Tell us what you need.</strong> Team size, type of space and when you want to start.</li>\n<li><strong>See prices and photos.</strong> We share pricing and photos of the space.</li>\n<li><strong>Visit the centre.</strong> Site visits usually happen within 24 to 48 hours.</li>\n<li><strong>Get your quote.</strong> A quote shaped around your team.</li>\n<li><strong>Move in.</strong> Most teams move in within 7 to 10 days.</li>\n</ol>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Flocations%2Fghitorni&amp;service=workspace&amp;centre=delhi&amp;need=Site+visit\">Book a site visit</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Questions people ask about the Delhi centre",
+        "html": "<details><summary>Where exactly is the centre?</summary><div>3rd Floor, H No. 170, Khasra No. 393, 100 Feet Road, Ghitorni, New Delhi 110030, near Ghitorni metro station.</div></details>\n<details><summary>How big is it?</summary><div>6,000 sq ft.</div></details>\n<details><summary>What are the opening hours?</summary><div>Monday to Saturday, 8 am to 8 pm.</div></details>\n<details><summary>How much is a dedicated seat in Delhi?</summary><div>It depends on how many seats you need. Ask for a price and we'll send it in writing. Our team usually replies within 30 minutes during working hours.</div></details>\n<details><summary>Is there a lock-in or deposit?</summary><div>For dedicated seats, cabins and team offices: a 12-month minimum and a deposit of 2 months' rent. Day passes and meeting rooms have no commitment.</div></details>\n<details><summary>What's included in the seat price?</summary><div>High-speed internet, power backup, housekeeping, pantry and meeting room access.</div></details>\n\n<details><summary>Can I see the space before deciding?</summary><div>Yes. Book a site visit. Visits usually happen within 24 to 48 hours of your enquiry.</div></details>\n<details><summary>Can my team of 20 fit here?</summary><div>We seat teams of 5 to 100 across our centres. Tell us your team size and we'll show you what fits in Delhi.</div></details>\n<details><summary>Do you have a centre in Gurgaon too?</summary><div>Yes, on NH-8. <a class=\"link\" href=\"/locations/nh-8\">See the Gurgaon centre</a></div></details>\n",
+        "photos": []
+      },
+      {
+        "title": "Come and see the Delhi centre",
+        "html": "<p>Near Ghitorni metro. Monday to Saturday, 8 am to 8 pm. Site visits usually within 24 to 48 hours.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Flocations%2Fghitorni&amp;service=workspace&amp;centre=delhi&amp;need=Site+visit\">Book a site visit</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Flocations%2Fghitorni&amp;service=workspace&amp;centre=delhi\">Enquire</a> Call <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a></p>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Breadcrumb",
+        "to": "/locations",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Dedicated seats",
+        "to": "/dedicated-seats",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Day pass",
+        "to": "/day-pass",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Meeting rooms",
+        "to": "/meeting-rooms",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "VO company registration",
+        "to": "/virtual-office/company-registration",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "VO GST registration",
+        "to": "/virtual-office/gst-registration",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Gurgaon centre",
+        "to": "/locations/nh-8",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Enquire / site visit",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Private cabins",
+        "to": "/private-cabins",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      },
+      {
+        "anchor": "Hot desks",
+        "to": "/hot-desks",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      },
+      {
+        "anchor": "Business address",
+        "to": "/virtual-office/business-address",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      },
+      {
+        "anchor": "Virtual office in Delhi",
+        "to": "/virtual-office/delhi",
+        "live": "No (P1). Add to the virtual office section once live",
+        "hidden": true
+      },
+      {
+        "anchor": "Gallery",
+        "to": "/gallery",
+        "live": "Add once the photo set exists",
+        "hidden": true
+      }
+    ],
+    "openItems": [
+      "\"+ 18% GST\" wording on prices, if it applies.",
+      "Walking distance from Ghitorni metro, which exit, and parking.",
+      "How much meeting room use the seat price includes.",
+      "Cabin sizes and count, meeting room sizes, total seats at the Delhi centre.",
+      "Hot desk: difference from a dedicated seat, lock-in and deposit.",
+      "After the 12 months: notice, renewal, deposit refund.",
+      "Any extra charges.",
+      "Photos of this centre."
+    ]
+  },
+  {
+    "id": 5,
+    "path": "/dedicated-seats",
+    "title": "Dedicated Desks for Teams in Delhi & Gurgaon | Livance",
+    "description": "Your own desk at Livance Delhi or Gurgaon, for 1 to 100 people. Internet, power backup, housekeeping and pantry included. 12-month minimum term.",
+    "h1": "Dedicated seats for individuals and teams",
+    "breadcrumb": "Home > Workspaces > Dedicated Seats",
+    "structured": "BreadcrumbList and Service. No price, offer, review, rating or FAQ markup.",
+    "social": "Dedicated seats at Livance, Delhi and Gurgaon. Your own desk, everything included, for teams of 5 to 100.",
+    "service": "dedicated-seat",
+    "centre": "",
+    "priority": "P0",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>You're comparing three or four spaces. The prices look close until you ask what's included, how long you're tied in, and how big the deposit is.</p>\n<p>Here's all of that for a Livance dedicated seat, upfront.</p>\n<ul>\n<li><strong>Your own desk</strong>, kept for you, at our Delhi or Gurgaon centre</li>\n<li><strong>Included:</strong> high-speed internet, power backup, housekeeping, pantry and meeting room access</li>\n<li><strong>Terms:</strong> 12-month minimum, deposit of 2 months' rent</li>\n<li><strong>For</strong> one person or a team of up to 100</li>\n</ul>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fdedicated-seats&amp;service=dedicated-seat&amp;need=Site+visit\">Book a site visit</a> <a class=\"btn btn-ghost\" href=\"/contact?page=%2Fdedicated-seats&amp;service=dedicated-seat\">Ask for price</a></p>\n",
+        "photos": [
+          {
+            "alt": "Dedicated desks at a Livance coworking centre",
+            "description": "a row of dedicated desks with monitors and personal items, no faces"
+          }
+        ]
+      },
+      {
+        "title": "What's included in the seat price",
+        "html": "<p>Everything you need to sit down and work on day one:</p>\n<ul>\n<li>High-speed internet</li>\n<li>Power backup</li>\n<li>Housekeeping</li>\n<li>Pantry</li>\n<li>Meeting room access</li>\n</ul>\n",
+        "photos": []
+      },
+      {
+        "title": "The two centres side by side",
+        "html": "<table>\n<thead>\n<tr>\n<th></th>\n<th>Delhi centre</th>\n<th>Gurgaon centre</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Where</td>\n<td>Near Ghitorni metro station</td>\n<td>On NH-8, next to Atrium Place</td>\n</tr>\n<tr>\n<td>Size</td>\n<td>6,000 sq ft</td>\n<td>3,000 sq ft</td>\n</tr>\n<tr>\n<td>Minimum term</td>\n<td>12 months</td>\n<td>12 months</td>\n</tr>\n<tr>\n<td>Deposit</td>\n<td>2 months' rent</td>\n<td>2 months' rent</td>\n</tr>\n<tr>\n<td>Open</td>\n<td>Mon to Sat, 8 am to 8 pm</td>\n<td>Mon to Sat, 9 am to 8 pm</td>\n</tr>\n</tbody>\n</table>\n<p><a class=\"link\" href=\"/locations/ghitorni\">See the Delhi centre</a> · <a class=\"link\" href=\"/locations/nh-8\">See the Gurgaon centre</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "What you'll pay upfront",
+        "html": "<p>Before you move in, you pay a deposit of 2 months' rent, and your seats are booked for at least 12 months.</p>\n<p>Tell us your team size and centre, and we'll send the monthly rent and the deposit in writing before you visit.</p>\n<p><a class=\"btn btn-ghost\" href=\"/contact?page=%2Fdedicated-seats&amp;service=dedicated-seat\">Ask for price</a></p>\n<p>We share this upfront so you can plan before you visit, not after.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "For teams of 5 to 100",
+        "html": "<p>Moving the team out of home, changing office or growing? Most teams take one or two private cabins for the leadership and the rest as dedicated seats in the open area. A cabin is billed as 5 seats at the same centre rate, on the same 12-month terms.</p>\n",
+        "photos": [
+          {
+            "alt": "Team area with a private cabin and dedicated seats at Livance",
+            "description": "a team area with one glass cabin and open dedicated seats beside it"
+          }
+        ]
+      },
+      {
+        "title": "Lock-in and deposit, in plain words",
+        "html": "<ul>\n<li><strong>Minimum term:</strong> 12 months.</li>\n<li><strong>Deposit:</strong> 2 months' rent.</li>\n<li><strong>After the 12 months:</strong></li>\n</ul>\n<p>We'd rather you know this now than find it in the agreement later.</p>\n<p>Need something shorter? A <a href=\"/day-pass\">day pass</a> has no commitment at all, and meeting rooms are <a href=\"/meeting-rooms\">booked by the hour</a>.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "How to get started",
+        "html": "<ol>\n<li><strong>Enquire or call.</strong> Our team usually replies within 30 minutes during working hours, by call or WhatsApp.</li>\n<li><strong>Tell us what you need.</strong> Number of seats, which centre and when you want to start.</li>\n<li><strong>See prices and photos.</strong> We share pricing and photos of the space.</li>\n<li><strong>Visit the centre.</strong> Site visits usually happen within 24 to 48 hours.</li>\n<li><strong>Get your quote.</strong> A quote for your team.</li>\n<li><strong>Move in.</strong> Most teams move in within 7 to 10 days.</li>\n</ol>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fdedicated-seats&amp;service=dedicated-seat&amp;need=Site+visit\">Book a site visit</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "What customers tell us",
+        "html": "<p>When we ask customers why they chose Livance, they mention the positive space, how clean it is, the bright colours, big desks, good connectivity and security.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Questions about dedicated seats",
+        "html": "<details><summary>What is a dedicated seat?</summary><div>A desk that's yours for the length of your plan, at a Livance centre, with internet, power backup, housekeeping, pantry and meeting room access included.</div></details>\n<details><summary>How much does a dedicated seat cost?</summary><div>It depends on the centre and how many seats you need. Ask for a price and we'll send it in writing. Our team usually replies within 30 minutes during working hours.</div></details>\n<details><summary>Is there a lock-in period?</summary><div>Yes. Dedicated seats have a 12-month minimum.</div></details>\n<details><summary>How much is the security deposit?</summary><div>Two months' rent, paid before you move in. The exact amount is in your written price.</div></details>\n\n<details><summary>Can I book just one seat?</summary><div>Yes. Dedicated seats work for one person as well as teams of up to 100.</div></details>\n\n<details><summary>Can I see the space first?</summary><div>Yes. Book a site visit. Visits usually happen within 24 to 48 hours.</div></details>\n<details><summary>How soon can we move in?</summary><div>Most teams move in within 7 to 10 days.</div></details>\n",
+        "photos": []
+      },
+      {
+        "title": "See your seats before you decide",
+        "html": "<p>Visit the Delhi or Gurgaon centre. Visits usually happen within 24 to 48 hours.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fdedicated-seats&amp;service=dedicated-seat&amp;need=Site+visit\">Book a site visit</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fdedicated-seats&amp;service=dedicated-seat\">Enquire</a> Delhi <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a> · Gurgaon <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Breadcrumb",
+        "to": "/workspaces",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "See the Delhi centre",
+        "to": "/locations/ghitorni",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "See the Gurgaon centre",
+        "to": "/locations/nh-8",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Day pass",
+        "to": "/day-pass",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Booked by the hour",
+        "to": "/meeting-rooms",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Enquire / site visit",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Private Cabins and Team Offices",
+        "to": "/private-cabins",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      },
+      {
+        "anchor": "Hot desks (from the FAQ, once answered)",
+        "to": "/hot-desks",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      }
+    ],
+    "openItems": [
+      "\"+ 18% GST\" wording in the written price, if it applies.",
+      "Whether the first month's rent is paid with the deposit.",
+      "How many meeting room hours a seat includes.",
+      "Anything not included that buyers ask about (printing, parking, after-hours access).",
+      "Any extra charges beyond rent and GST.",
+      "After the 12 months: notice, renewal and deposit refund.",
+      "How a dedicated seat differs from a hot desk.",
+      "One dedicated seat testimonial.",
+      "Photos (desk row, team area with cabin)."
+    ]
+  },
+  {
+    "id": 6,
+    "path": "/virtual-office",
+    "title": "Virtual Office in Delhi & Gurgaon: Plans | Livance",
+    "description": "A Livance address in Delhi or Gurgaon for company registration, GST registration or business mail. From ₹12,000 a year, paid yearly, no deposit or lock-in.",
+    "h1": "Virtual office in Delhi and Gurgaon",
+    "breadcrumb": "Home > Virtual Office",
+    "structured": "BreadcrumbList, CollectionPage + ItemList of the three plan pages. No price, offer, review, rating or FAQ markup.",
+    "social": "Livance virtual office plans: a real address in Delhi or Gurgaon for registration or business mail.",
+    "service": "virtual-office",
+    "centre": "",
+    "priority": "P0",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>You need a proper address for your business in Delhi or Haryana. You don't need a desk.</p>\n<p>A Livance virtual office gives you an address at our Delhi or Gurgaon centre, with the documents to use it. Pick the plan that matches what you need the address for.</p>\n<p><a class=\"btn btn-primary\" data-event=\"checkout_click\" href=\"/virtual-office/checkout\">Get started online</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fvirtual-office&amp;service=virtual-office\">Enquire</a></p>\n",
+        "photos": [
+          {
+            "alt": "Reception at a Livance centre",
+            "description": "the reception of the Delhi or Gurgaon centre with the Livance name visible"
+          }
+        ]
+      },
+      {
+        "title": "Choose your plan",
+        "html": "<table>\n<thead>\n<tr>\n<th></th>\n<th>Company registration</th>\n<th>GST registration</th>\n<th>Business and mailing address</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Use it for</td>\n<td>Your company's registered office (MCA filing)</td>\n<td>GST registration</td>\n<td>Visiting cards, website and post</td>\n</tr>\n<tr>\n<td>Price</td>\n<td>₹15,000 per year + 18% GST</td>\n<td>₹12,000 per year + 18% GST</td>\n<td>{{price_address}} per year</td>\n</tr>\n<tr>\n<td>Documents</td>\n<td>Rent agreement, NOC, utility bill</td>\n<td>Rent agreement, NOC, utility bill</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Mail and courier handling</td>\n<td>—</td>\n<td>—</td>\n<td>Yes</td>\n</tr>\n<tr>\n<td>Term</td>\n<td>1 year, paid upfront</td>\n<td>1 year, paid upfront</td>\n<td>1 year, paid upfront</td>\n</tr>\n<tr>\n<td>Lock-in or deposit</td>\n<td>None</td>\n<td>None</td>\n<td>None</td>\n</tr>\n</tbody>\n</table>\n<p><a href=\"/virtual-office/company-registration\">Virtual office for company registration</a> · <a href=\"/virtual-office/gst-registration\">Virtual office for GST registration</a> · Business and mailing address</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Which one do I need?",
+        "html": "<ul>\n<li><strong>Registering a new company?</strong> Choose <a href=\"/virtual-office/company-registration\">company registration</a>.</li>\n<li><strong>Registering for GST, or adding a place of business in Delhi or Haryana?</strong> Choose <a href=\"/virtual-office/gst-registration\">GST registration</a>.</li>\n<li><strong>Already registered and just want a business address and someone to receive your post?</strong> Choose the business and mailing address.</li>\n</ul>\n<p>Not sure? <a href=\"/contact\">Ask us</a> and we'll tell you which fits.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "What every Livance virtual office includes",
+        "html": "<ul>\n<li><strong>A real address</strong> at our Delhi centre near Ghitorni metro station, or our Gurgaon centre on NH-8.</li>\n<li><strong>Documents ready quickly.</strong> For the registration plans, the rent agreement, NOC and utility bill are usually issued within 15 minutes of e-signing.</li>\n<li><strong>Support if an officer checks.</strong> If a GST officer visits or raises a query about your address, our team supports you.</li>\n<li><strong>Simple terms.</strong> One year, paid upfront, with no lock-in and no deposit.</li>\n</ul>\n<p>Livance's documents are valid for GST and MCA filing. The final decision on any registration is always the government's, so no one can honestly promise approval.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "What a virtual office does not include",
+        "html": "<p>A virtual office is an address, not an office. It does <strong>not</strong> include:</p>\n<ul>\n<li>A fixed seat or desk of your own</li>\n<li>Access to the office at any time</li>\n<li>Free use of meeting rooms</li>\n<li>Livance acting as your company's representative in government checks</li>\n</ul>\n<p>Need to work from the centre now and then? Book a <a href=\"/day-pass\">day pass</a> or a <a href=\"/meeting-rooms\">meeting room</a>.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Choose your address",
+        "html": "<p><strong>Delhi centre, near Ghitorni metro station</strong>\n3rd Floor, H No. 170, Khasra No. 393, 100 Feet Road, Ghitorni, New Delhi, Delhi 110030\n<a class=\"link\" href=\"/locations/ghitorni\">See the Delhi centre</a></p>\n<p><strong>Gurgaon centre, on NH-8, Haryana</strong>\nFirst Floor, Livance, Enkay Tower A, Plot No. B &amp; B1, NH-8, Vanijya Nikunj, Phase V, Gurugram, Haryana 122016\n<a class=\"link\" href=\"/locations/nh-8\">See the Gurgaon centre</a></p>\n<p><em>(Later: links to Virtual Office in Delhi and Virtual Office in Gurgaon, <code>/virtual-office/delhi</code> and <code>/virtual-office/gurgaon</code>, once those pages are live.)</em></p>\n",
+        "photos": []
+      },
+      {
+        "title": "How it works",
+        "html": "<ol>\n<li><strong>Get started online or enquire.</strong> Choose your plan and centre.</li>\n<li><strong>Get the document checklist.</strong></li>\n<li><strong>Upload your KYC, pay online and e-sign.</strong></li>\n<li><strong>Receive your documents.</strong> Usually within 15 minutes of signing.</li>\n<li><strong>Renew each year.</strong> Our community team checks in before your renewal.</li>\n</ol>\n<p><a class=\"btn btn-primary\" data-event=\"checkout_click\" href=\"/virtual-office/checkout\">Get started online</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "What our customers say",
+        "html": "",
+        "photos": []
+      },
+      {
+        "title": "Questions about virtual offices",
+        "html": "<details><summary>What is a virtual office?</summary><div>An address for your business at a Livance centre, with the documents to use it for registration or correspondence. You don't get a desk; you get the address.</div></details>\n<details><summary>Can I use it for company registration?</summary><div>Yes, with the company registration plan. Livance's documents are valid for MCA filing. The decision is the government's.</div></details>\n<details><summary>Can I use it for GST registration?</summary><div>Yes, with the GST registration plan. Livance's documents are valid for GST filing. The decision is the government's.</div></details>\n<details><summary>Can I pay monthly?</summary><div>No. All virtual office plans are yearly, paid upfront, and not offered for less than a year.</div></details>\n<details><summary>Is there a lock-in or deposit?</summary><div>No lock-in and no deposit. You pay one year upfront.</div></details>\n<details><summary>Does a virtual office include a desk or meeting rooms?</summary><div>No. You can book a day pass or a meeting room separately.</div></details>\n<details><summary>Delhi or Gurgaon: which address should I choose?</summary><div>Choose the centre in the state where you want your registered office or place of business: Delhi, or Gurgaon in Haryana.</div></details>\n",
+        "photos": []
+      },
+      {
+        "title": "Get your business address today",
+        "html": "<p>Pick your plan, pay online and e-sign. Documents usually arrive within 15 minutes of signing.</p>\n<p><a class=\"btn btn-primary\" data-event=\"checkout_click\" href=\"/virtual-office/checkout\">Get started online</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fvirtual-office&amp;service=virtual-office\">Enquire</a> Delhi <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a> · Gurgaon <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Virtual office for company registration",
+        "to": "/virtual-office/company-registration",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Virtual office for GST registration",
+        "to": "/virtual-office/gst-registration",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Business and mailing address",
+        "to": "/virtual-office/business-address",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      },
+      {
+        "anchor": "Delhi centre",
+        "to": "/locations/ghitorni",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Gurgaon centre",
+        "to": "/locations/nh-8",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Virtual office in Delhi",
+        "to": "/virtual-office/delhi",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      },
+      {
+        "anchor": "Virtual office in Gurgaon",
+        "to": "/virtual-office/gurgaon",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      },
+      {
+        "anchor": "Day pass",
+        "to": "/day-pass",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Meeting room",
+        "to": "/meeting-rooms",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Ask us",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      }
+    ],
+    "openItems": [
+      "\"+ 18% GST\" wording on the business address price, if it applies.",
+      "Documents included with the business address plan, if any.",
+      "Mail and courier handling on the two registration plans.",
+      "What the GST-officer support covers.",
+      "The document checklist buyers must provide.",
+      "Renewal price.",
+      "One written virtual office testimonial.",
+      "Reception photo."
+    ]
+  },
+  {
+    "id": 7,
+    "path": "/virtual-office/gst-registration",
+    "title": "Virtual Office for GST Registration in Delhi & Gurgaon",
+    "description": "Get a place of business address for GST in Delhi or Gurgaon. Rent agreement, NOC and utility bill, plus support if an officer visits. 1 year, no deposit.",
+    "h1": "Virtual office for GST registration in Delhi and Gurgaon",
+    "breadcrumb": "Home > Virtual Office > GST Registration",
+    "structured": "BreadcrumbList and Service. No price, offer, review, rating or FAQ markup.",
+    "social": "A GST registration address in Delhi or Gurgaon, with the documents and support to use it.",
+    "service": "virtual-office-gst-registration",
+    "centre": "",
+    "priority": "P0",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>You're selling into Delhi or Haryana, and GST needs a place of business there. Renting an office just for that makes no sense.</p>\n<p>A Livance virtual office gives you an address at our Delhi or Gurgaon centre for your GST registration, with a rent agreement, an NOC and a utility bill.</p>\n<p><strong>₹12,000 per year + 18% GST</strong>. No deposit and no lock-in, paid one year upfront.</p>\n<p><a class=\"btn btn-primary\" data-event=\"checkout_click\" href=\"/virtual-office/checkout?plan=gst\">Get started online</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fvirtual-office%2Fgst-registration&amp;service=virtual-office-gst-registration\">Enquire</a></p>\n<p>Our team usually replies within 30 minutes during working hours, Monday to Saturday.</p>\n",
+        "photos": [
+          {
+            "alt": "Entrance of a Livance centre used as a GST registration address",
+            "description": "the entrance or reception of the Delhi or Gurgaon centre, Livance name visible"
+          }
+        ]
+      },
+      {
+        "title": "Who this is for",
+        "html": "<ul>\n<li><strong>Businesses from other states</strong> adding a place of business in Delhi or Haryana.</li>\n<li><strong>New businesses</strong> registering for GST without an office of their own yet.</li>\n<li><strong>Founders working from home</strong> who need a business address that isn't their home.</li>\n</ul>\n",
+        "photos": []
+      },
+      {
+        "title": "What you get",
+        "html": "<ul>\n<li><strong>A place of business address</strong> at our Delhi centre near Ghitorni metro station, or our Gurgaon centre on NH-8.</li>\n<li><strong>Rent agreement</strong> for the address.</li>\n<li><strong>NOC</strong> (a no objection certificate: our letter allowing your business to use the address).</li>\n<li><strong>Utility bill</strong> for the premises.</li>\n<li><strong>Support if a GST officer visits</strong> or raises a query about your address.</li>\n</ul>\n<p>Livance's documents are valid for GST approval. The decision on your registration is always made by the GST department, so no one can honestly promise approval, and we don't.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Price and terms",
+        "html": "<table>\n<thead>\n<tr>\n<th></th>\n<th>—</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Price</td>\n<td>₹12,000 per year + 18% GST</td>\n</tr>\n<tr>\n<td>Payment</td>\n<td>One year, paid upfront</td>\n</tr>\n<tr>\n<td>Shortest plan</td>\n<td>One year. Not offered for less.</td>\n</tr>\n<tr>\n<td>Lock-in</td>\n<td>None</td>\n</tr>\n<tr>\n<td>Security deposit</td>\n<td>None</td>\n</tr>\n<tr>\n<td>Renewal</td>\n<td>—</td>\n</tr>\n<tr>\n<td>If registration is refused</td>\n<td>—</td>\n</tr>\n</tbody>\n</table>\n",
+        "photos": []
+      },
+      {
+        "title": "If a GST officer visits",
+        "html": "<p>GST officers can check that a place of business is real. If an officer visits our centre or raises a query about your address, our team supports you.</p>\n<p>What we don't do: act as your company's representative or sign anything on your behalf. (Livance answer: it does not represent customers in government checks.)</p>\n",
+        "photos": []
+      },
+      {
+        "title": "What a virtual office does not include",
+        "html": "<ul>\n<li>A fixed seat or desk of your own</li>\n<li>Access to the office at any time</li>\n<li>Free use of meeting rooms</li>\n<li>Livance acting as your representative in government checks</li>\n</ul>\n<p>Need a desk for a day or a room for a meeting? Book a <a href=\"/day-pass\">day pass</a> or a <a href=\"/meeting-rooms\">meeting room</a>.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Choose your address",
+        "html": "<p><strong>Delhi centre, near Ghitorni metro station</strong>\n3rd Floor, H No. 170, Khasra No. 393, 100 Feet Road, Ghitorni, New Delhi, Delhi 110030\n<a class=\"link\" href=\"/locations/ghitorni\">See the Delhi centre</a></p>\n<p><strong>Gurgaon centre, on NH-8, Haryana</strong>\nFirst Floor, Livance, Enkay Tower A, Plot No. B &amp; B1, NH-8, Vanijya Nikunj, Phase V, Gurugram, Haryana 122016\n<a class=\"link\" href=\"/locations/nh-8\">See the Gurgaon centre</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "How it works",
+        "html": "<ol>\n<li><strong>Get started online or enquire.</strong> Choose Delhi or Gurgaon.</li>\n<li><strong>We reply.</strong> Usually within 30 minutes during working hours, by call or WhatsApp.</li>\n<li><strong>You get the document checklist.</strong></li>\n<li><strong>Upload your KYC, pay online and e-sign.</strong></li>\n<li><strong>Your documents arrive.</strong> Usually within 15 minutes of signing.</li>\n<li><strong>We stay in touch.</strong> Our community team onboards you and checks in before renewal.</li>\n</ol>\n<p><a class=\"btn btn-primary\" data-event=\"checkout_click\" href=\"/virtual-office/checkout?plan=gst\">Get started online</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Registering a company too?",
+        "html": "<p>If you're also registering a new company, see our <a href=\"/virtual-office/company-registration\">virtual office for company registration</a>, ₹15,000 per year + 18% GST. Or <a href=\"/virtual-office\">compare all virtual office plans</a>.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "What our customers say",
+        "html": "",
+        "photos": []
+      },
+      {
+        "title": "Questions about GST registration addresses",
+        "html": "<details><summary>Can I use a Livance address for GST registration?</summary><div>Yes. Livance's rent agreement, NOC and utility bill are valid for GST approval. The final decision is the GST department's.</div></details>\n<details><summary>Can you guarantee my GST registration?</summary><div>No, and no one honestly can. We give you a real address and a complete document set.</div></details>\n<details><summary>What happens if a GST officer visits?</summary><div>Our team supports you if an officer visits or raises a query about your address.</div></details>\n<details><summary>I'm registered in another state. Can I add Delhi or Haryana?</summary><div>Yes, that's one of the most common reasons customers come to us. Choose the centre in the state you're adding.</div></details>\n<details><summary>Is there a lock-in or deposit?</summary><div>No lock-in and no deposit. The plan is paid one year upfront.</div></details>\n<details><summary>Can I pay monthly?</summary><div>No. It's a yearly plan, paid upfront.</div></details>\n<details><summary>Do I get a desk?</summary><div>No. A virtual office is an address. Book a day pass or meeting room when you need to work from the centre.</div></details>\n<details><summary>How fast do I get the documents?</summary><div>Usually within 15 minutes of e-signing, once KYC and payment are done.</div></details>\n",
+        "photos": []
+      },
+      {
+        "title": "Get your GST registration address today",
+        "html": "<p>₹12,000 per year + 18% GST. Documents usually within 15 minutes of e-signing.</p>\n<p><a class=\"btn btn-primary\" data-event=\"checkout_click\" href=\"/virtual-office/checkout?plan=gst\">Get started online</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fvirtual-office%2Fgst-registration&amp;service=virtual-office-gst-registration\">Enquire</a> Delhi <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a> · Gurgaon <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Breadcrumb, compare all plans",
+        "to": "/virtual-office",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Virtual office for company registration",
+        "to": "/virtual-office/company-registration",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Delhi centre",
+        "to": "/locations/ghitorni",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Gurgaon centre",
+        "to": "/locations/nh-8",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Day pass",
+        "to": "/day-pass",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Meeting room",
+        "to": "/meeting-rooms",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Enquire",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Virtual office in Delhi / Gurgaon",
+        "to": "/virtual-office/delhi, /virtual-office/gurgaon",
+        "live": "No (P1). Add once live",
+        "hidden": true
+      }
+    ],
+    "openItems": [
+      "What the GST-officer support covers in a visit or query.",
+      "The document checklist.",
+      "Renewal price.",
+      "What happens to the fee if registration is refused.",
+      "One GST registration testimonial.",
+      "The page does not explain why the address is accepted for GST; keep it that way unless official rules are added."
+    ]
+  },
+  {
+    "id": 8,
+    "path": "/contact",
+    "title": "Contact Livance: Delhi & Gurgaon Coworking Centres",
+    "description": "Enquire about a virtual office, dedicated seats or a site visit. Call our Delhi or Gurgaon centre. We usually reply within 30 minutes in working hours.",
+    "h1": "Contact Livance",
+    "breadcrumb": "Home > Contact",
+    "structured": "BreadcrumbList, ContactPage, and a ContactPoint for each centre number. Postal address for each centre. No review or rating markup.",
+    "social": "Contact Livance in Delhi or Gurgaon. We usually reply within 30 minutes in working hours.",
+    "service": "",
+    "centre": "",
+    "priority": "P0",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>Tell us what you need and we'll get back to you, usually within 30 minutes during working hours, by call or WhatsApp.</p>\n<p>Prefer to talk now? Call the centre you're interested in.</p>\n<p>Delhi <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a> · Gurgaon <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Send an enquiry",
+        "html": "",
+        "photos": []
+      },
+      {
+        "title": "Our centres",
+        "html": "<p><strong>Delhi centre, near Ghitorni metro station</strong>\n3rd Floor, H No. 170, Khasra No. 393, 100 Feet Road, Ghitorni, New Delhi, Delhi 110030\nMonday to Saturday, 8 am to 8 pm\nCall <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a>\n<a data-event=\"directions_click\" href=\"{{map_delhi}}\">Get directions on Google Maps</a>\n<a class=\"link\" href=\"/locations/ghitorni\">See the Delhi centre</a></p>\n<p><strong>Gurgaon centre, on NH-8</strong>\nFirst Floor, Livance, Enkay Tower A, Plot No. B &amp; B1, NH-8, Vanijya Nikunj, Phase V, Gurugram, Haryana 122016\nMonday to Saturday, 9 am to 8 pm\nCall <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a>\n<a data-event=\"directions_click\" href=\"{{map_gurgaon}}\">Get directions on Google Maps</a>\n<a class=\"link\" href=\"/locations/nh-8\">See the Gurgaon centre</a></p>\n\n",
+        "photos": []
+      },
+      {
+        "title": "What happens after you enquire",
+        "html": "<ol>\n<li><strong>We reply,</strong> usually within 30 minutes during working hours.</li>\n<li><strong>We check what you need:</strong> the type of space, team size, centre and timing.</li>\n<li><strong>For a virtual office,</strong> we share the plan and document checklist. You upload KYC, pay online and e-sign, and your documents usually arrive within 15 minutes of signing.</li>\n<li><strong>For a workspace,</strong> we share prices and photos, and arrange a site visit, usually within 24 to 48 hours.</li>\n</ol>\n",
+        "photos": []
+      },
+      {
+        "title": "Looking for something specific?",
+        "html": "<ul>\n<li><a href=\"/virtual-office\">Virtual office plans</a></li>\n<li><a href=\"/dedicated-seats\">Dedicated seats</a></li>\n<li><a href=\"/meeting-rooms\">Meeting rooms</a></li>\n<li><a href=\"/day-pass\">Day pass</a></li>\n<li><a href=\"/workspaces\">All workspace options</a></li>\n</ul>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Privacy policy",
+        "to": "/privacy-policy",
+        "live": "Yes (must be live before the form goes live)",
+        "hidden": false
+      },
+      {
+        "anchor": "Delhi centre",
+        "to": "/locations/ghitorni",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Gurgaon centre",
+        "to": "/locations/nh-8",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Virtual office plans",
+        "to": "/virtual-office",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Dedicated seats",
+        "to": "/dedicated-seats",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Meeting rooms",
+        "to": "/meeting-rooms",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Day pass",
+        "to": "/day-pass",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "All workspace options",
+        "to": "/workspaces",
+        "live": "Yes",
+        "hidden": false
+      }
+    ],
+    "openItems": [
+      "Public enquiry email.",
+      "Line under the form, matched to the privacy policy text."
+    ]
+  },
+  {
+    "id": 9,
+    "path": "/workspaces",
+    "title": "Office Space Options in Delhi and Gurgaon | Livance",
+    "description": "Compare dedicated seats, private cabins, hot desks, managed offices, day passes and meeting rooms at Livance Delhi and Gurgaon. Price, term and deposit.",
+    "h1": "Workspace options at Livance",
+    "breadcrumb": "Home > Workspaces",
+    "structured": "BreadcrumbList, CollectionPage + ItemList of the workspace pages. No price, offer, review, rating or FAQ markup.",
+    "social": "Every way to work at Livance, compared: price, minimum term and deposit side by side.",
+    "service": "",
+    "centre": "",
+    "priority": "P0",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>One person for a day, or a team of 100 for a year. Here's every way to work at our Delhi and Gurgaon centres, with the price or how to get it, and the commitment, side by side.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fworkspaces&amp;need=Site+visit\">Book a site visit</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fworkspaces\">Enquire</a></p>\n",
+        "photos": [
+          {
+            "alt": "Open desks and a private cabin at a Livance centre",
+            "description": "open desks with a glass cabin in the background, daylight"
+          }
+        ]
+      },
+      {
+        "title": "Compare at a glance",
+        "html": "<table>\n<thead>\n<tr>\n<th>Option</th>\n<th>Price</th>\n<th>Minimum term</th>\n<th>Deposit</th>\n<th>Suits</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><a href=\"/dedicated-seats\">Dedicated seat</a></td>\n<td>Ask for price</td>\n<td>12 months</td>\n<td>2 months' rent</td>\n<td>Individuals and teams of 5 to 100</td>\n</tr>\n<tr>\n<td>Private cabin or team office</td>\n<td>Billed per seat at the centre rate; a cabin is billed as 5 seats</td>\n<td>12 months</td>\n<td>2 months' rent</td>\n<td>Teams that want enclosed space</td>\n</tr>\n<tr>\n<td>Hot desk</td>\n<td>Ask for price</td>\n<td>—</td>\n<td>—</td>\n<td>Freelancers, consultants, remote workers</td>\n</tr>\n<tr>\n<td>Managed office</td>\n<td>On proposal</td>\n<td>—</td>\n<td>—</td>\n<td>Companies that want a private office set up and run for them</td>\n</tr>\n<tr>\n<td><a href=\"/day-pass\">Day pass</a></td>\n<td>₹500 per day</td>\n<td>None</td>\n<td>None</td>\n<td>Trying the space, or one day of work</td>\n</tr>\n<tr>\n<td><a href=\"/meeting-rooms\">Meeting room</a></td>\n<td>₹100 per hour per seat, depends on room size</td>\n<td>None</td>\n<td>None</td>\n<td>Client meetings, interviews, team sessions</td>\n</tr>\n</tbody>\n</table>\n<p>What's included with dedicated seats and cabins: high-speed internet, power backup, housekeeping, pantry and meeting room access.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Which one fits you?",
+        "html": "<ul>\n<li><strong>Just you, every day?</strong> A <a href=\"/dedicated-seats\">dedicated seat</a> gives you your own desk.</li>\n<li><strong>A team of 5 or more?</strong> Dedicated seats in the open area, plus one or two private cabins for the leadership. That's how most teams set up with us.</li>\n<li><strong>Working on your own and want a monthly desk?</strong> A hot desk.</li>\n<li><strong>Need a whole private office, run for you?</strong> Ask about a managed office.</li>\n<li><strong>Need a desk once in a while?</strong> A <a href=\"/day-pass\">day pass</a>.</li>\n<li><strong>Need a room for a meeting?</strong> Book a <a href=\"/meeting-rooms\">meeting room</a> by the hour.</li>\n</ul>\n",
+        "photos": []
+      },
+      {
+        "title": "The terms, in plain words",
+        "html": "<ul>\n<li><strong>Dedicated seats, cabins and team offices:</strong> 12-month minimum, deposit of 2 months' rent.</li>\n<li><strong>Day passes and meeting rooms:</strong> no commitment.</li>\n<li><strong>Hot desks and managed offices:</strong></li>\n</ul>\n<p>Lock-in and deposit are usually the first questions, so we put them here rather than in the small print.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Two centres",
+        "html": "<p><strong>Delhi, near Ghitorni metro station.</strong> 6,000 sq ft. <a class=\"link\" href=\"/locations/ghitorni\">See the Delhi centre</a></p>\n<p><strong>Gurgaon, on NH-8.</strong> 3,000 sq ft. <a class=\"link\" href=\"/locations/nh-8\">See the Gurgaon centre</a></p>\n<p>Open Monday to Saturday: Delhi 8 am to 8 pm, Gurgaon 9 am to 8 pm.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "How to get started",
+        "html": "<ol>\n<li><strong>Enquire or call.</strong> We usually reply within 30 minutes during working hours.</li>\n<li><strong>Tell us what you need.</strong> Team size, type of space, centre and start date.</li>\n<li><strong>See prices and photos,</strong> then <strong>visit</strong>, usually within 24 to 48 hours.</li>\n<li><strong>Get your quote,</strong> and most teams <strong>move in</strong> within 7 to 10 days.</li>\n</ol>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fworkspaces&amp;need=Site+visit\">Book a site visit</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Questions about workspaces",
+        "html": "<details><summary>What's the difference between a dedicated seat and a private cabin?</summary><div>A dedicated seat is your own desk in the shared area. A private cabin is an enclosed room for your team, billed per seat at the same rate (a cabin is billed as 5 seats). Both have a 12-month minimum and a 2-month deposit.</div></details>\n<details><summary>Is there anything without a lock-in?</summary><div>Yes. Day passes and meeting rooms have no commitment.</div></details>\n<details><summary>Can my team mix cabins and open seats?</summary><div>Yes. Most teams take one or two cabins for the leadership and the rest as open seats.</div></details>\n<details><summary>Can I see the space first?</summary><div>Yes. Book a site visit, usually within 24 to 48 hours.</div></details>\n",
+        "photos": []
+      },
+      {
+        "title": "Find the right space for your team",
+        "html": "<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fworkspaces&amp;need=Site+visit\">Book a site visit</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fworkspaces\">Enquire</a> Delhi <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a> · Gurgaon <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Dedicated seat",
+        "to": "/dedicated-seats",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Day pass",
+        "to": "/day-pass",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Meeting room",
+        "to": "/meeting-rooms",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Delhi centre",
+        "to": "/locations/ghitorni",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Gurgaon centre",
+        "to": "/locations/nh-8",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Enquire",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Private cabin or team office",
+        "to": "/private-cabins",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      },
+      {
+        "anchor": "Hot desk",
+        "to": "/hot-desks",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      },
+      {
+        "anchor": "Managed office",
+        "to": "/managed-office",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      }
+    ],
+    "openItems": [
+      "\"+ 18% GST\" wording on day pass and meeting room prices, if it applies.",
+      "Hot desk: difference from a dedicated seat, lock-in and deposit.",
+      "Managed office: where, minimum size, pricing basis, term and deposit.",
+      "Hero photo."
+    ]
+  },
+  {
+    "id": 10,
+    "path": "/locations",
+    "title": "Livance Centres in Delhi and Gurgaon | Coworking Spaces",
+    "description": "Two Livance coworking centres: Delhi near Ghitorni metro (6,000 sq ft) and Gurgaon on NH-8 (3,000 sq ft). Addresses, hours and how to book a visit.",
+    "h1": "Our centres in Delhi and Gurgaon",
+    "breadcrumb": "Home > Locations",
+    "structured": "BreadcrumbList, CollectionPage + ItemList of the two centre pages. No review or rating markup.",
+    "social": "Livance centres in Delhi and Gurgaon, side by side.",
+    "service": "",
+    "centre": "",
+    "priority": "P0",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>Two centres, open Monday to Saturday: Delhi 8 am to 8 pm, Gurgaon 9 am to 8 pm. Pick the one that's easier for your team to reach, or the one in the state where you want your business address.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Flocations&amp;need=Site+visit\">Book a site visit</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Flocations\">Enquire</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Delhi centre, near Ghitorni metro station",
+        "html": "<ul>\n<li><strong>Address:</strong> 3rd Floor, H No. 170, Khasra No. 393, 100 Feet Road, Ghitorni, New Delhi, Delhi 110030</li>\n<li><strong>Size:</strong> 6,000 sq ft</li>\n<li><strong>Call:</strong> <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a></li>\n</ul>\n<p><a class=\"link\" href=\"/locations/ghitorni\">See the Delhi centre</a></p>\n<p><a data-event=\"directions_click\" href=\"{{map_delhi}}\">Get directions on Google Maps</a></p>\n",
+        "photos": [
+          {
+            "alt": "Livance Delhi centre near Ghitorni metro",
+            "description": "the Delhi centre, open area or entrance"
+          }
+        ]
+      },
+      {
+        "title": "Gurgaon centre, on NH-8",
+        "html": "<ul>\n<li><strong>Address:</strong> First Floor, Livance, Enkay Tower A, Plot No. B &amp; B1, NH-8, Vanijya Nikunj, Phase V, Gurugram, Haryana 122016</li>\n<li><strong>Next to:</strong> Atrium Place</li>\n<li><strong>Size:</strong> 3,000 sq ft</li>\n<li><strong>Call:</strong> <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></li>\n</ul>\n<p><a class=\"link\" href=\"/locations/nh-8\">See the Gurgaon centre</a></p>\n<p><a data-event=\"directions_click\" href=\"{{map_gurgaon}}\">Get directions on Google Maps</a></p>\n",
+        "photos": [
+          {
+            "alt": "Livance Gurgaon centre on NH-8",
+            "description": "the Gurgaon centre, open area or entrance"
+          }
+        ]
+      },
+      {
+        "title": "Side by side",
+        "html": "<table>\n<thead>\n<tr>\n<th></th>\n<th>Delhi</th>\n<th>Gurgaon</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Near</td>\n<td>Ghitorni metro station</td>\n<td>Atrium Place, NH-8</td>\n</tr>\n<tr>\n<td>Size</td>\n<td>6,000 sq ft</td>\n<td>3,000 sq ft</td>\n</tr>\n<tr>\n<td>Hours</td>\n<td>Mon to Sat, 8 am to 8 pm</td>\n<td>Mon to Sat, 9 am to 8 pm</td>\n</tr>\n<tr>\n<td>Day pass</td>\n<td>₹500</td>\n<td>₹500</td>\n</tr>\n<tr>\n<td>Virtual office address</td>\n<td>Delhi</td>\n<td>Haryana</td>\n</tr>\n</tbody>\n</table>\n<p>Available at both: <a href=\"/dedicated-seats\">dedicated seats</a>, private cabins, hot desks, <a href=\"/day-pass\">day passes</a>, <a href=\"/meeting-rooms\">meeting rooms</a> and <a href=\"/virtual-office\">virtual office addresses</a>.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Visit before you decide",
+        "html": "<p>Site visits usually happen within 24 to 48 hours of your enquiry. Tell us which centre, and how many people.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Flocations&amp;need=Site+visit\">Book a site visit</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Not sure which centre suits you?",
+        "html": "<p>Tell us where your team lives or where you need your address, and we'll suggest one.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Flocations\">Enquire</a> Delhi <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a> · Gurgaon <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Delhi centre",
+        "to": "/locations/ghitorni",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Gurgaon centre",
+        "to": "/locations/nh-8",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Dedicated seats",
+        "to": "/dedicated-seats",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Day passes",
+        "to": "/day-pass",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Meeting rooms",
+        "to": "/meeting-rooms",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Virtual office addresses",
+        "to": "/virtual-office",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Enquire",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      }
+    ],
+    "openItems": [
+      "Photo of each centre."
+    ]
+  },
+  {
+    "id": 11,
+    "path": "/meeting-rooms",
+    "title": "Meeting Rooms by the Hour in Delhi & Gurgaon | Livance",
+    "description": "Book a meeting room at Livance Delhi or Gurgaon for ₹100 per hour per seat. For client meetings, interviews and team sessions. Open Monday to Saturday.",
+    "h1": "Meeting rooms by the hour in Delhi and Gurgaon",
+    "breadcrumb": "Home > Workspaces > Meeting Rooms",
+    "structured": "BreadcrumbList and Service. No price, offer, review, rating or FAQ markup.",
+    "social": "Meeting rooms at Livance Delhi and Gurgaon, booked by the hour.",
+    "service": "meeting-room",
+    "centre": "",
+    "priority": "P0",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>A client is coming in, or you're interviewing, and a café table won't do.</p>\n<p>Book a meeting room at our Delhi or Gurgaon centre, by the hour.</p>\n<p><strong>₹100 per hour per seat</strong>, depending on the room size.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fmeeting-rooms&amp;service=meeting-room\">Enquire</a> Delhi <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a> · Gurgaon <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n",
+        "photos": [
+          {
+            "alt": "Meeting room at a Livance centre",
+            "description": "a meeting room set for a meeting, table, chairs and screen, no people"
+          }
+        ]
+      },
+      {
+        "title": "How the price works",
+        "html": "<p>You pay per seat, per hour. For example, a meeting for 6 people for 2 hours is 6 × 2 × ₹100 = ₹1,200. (Example for illustration, before GST.)</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Rooms at each centre",
+        "html": "<table>\n<thead>\n<tr>\n<th></th>\n<th>Delhi centre</th>\n<th>Gurgaon centre</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Where</td>\n<td>Near Ghitorni metro station</td>\n<td>On NH-8, next to Atrium Place</td>\n</tr>\n<tr>\n<td>Rooms and sizes</td>\n<td>—</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Open</td>\n<td>Mon to Sat, 8 am to 8 pm</td>\n<td>Mon to Sat, 9 am to 8 pm</td>\n</tr>\n</tbody>\n</table>\n",
+        "photos": []
+      },
+      {
+        "title": "Already a member?",
+        "html": "<p>Dedicated seats include meeting room access.</p>\n<p>Virtual office plans don't include free meeting room use, but you can book a room whenever you need one.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "How to book",
+        "html": "<ol>\n<li><strong>Enquire or call</strong> with the date, time, centre and number of people.</li>\n<li><strong>We confirm</strong> availability, usually within 30 minutes during working hours.</li>\n<li><strong>Arrive and meet.</strong></li>\n</ol>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fmeeting-rooms&amp;service=meeting-room\">Enquire</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Questions about meeting rooms",
+        "html": "<details><summary>How much does a meeting room cost?</summary><div>₹100 per hour per seat, depending on the room size.</div></details>\n<details><summary>Is there a commitment?</summary><div>No. You book by the hour.</div></details>\n<details><summary>When can I book?</summary><div>Monday to Saturday, during centre hours: Delhi 8 am to 8 pm, Gurgaon 9 am to 8 pm.</div></details>\n<details><summary>Do dedicated seat members get meeting rooms?</summary><div>Yes, dedicated seats include meeting room access.</div></details>\n",
+        "photos": []
+      },
+      {
+        "title": "Book a room for your next meeting",
+        "html": "<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fmeeting-rooms&amp;service=meeting-room\">Enquire</a> Delhi <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a> · Gurgaon <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n<p>Need a desk too? See the <a href=\"/day-pass\">day pass</a> or <a href=\"/workspaces\">all workspace options</a>.</p>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Breadcrumb, all workspace options",
+        "to": "/workspaces",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Day pass",
+        "to": "/day-pass",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Enquire",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Delhi centre",
+        "to": "/locations/ghitorni",
+        "live": "Yes, from the centre names in the table",
+        "hidden": false
+      },
+      {
+        "anchor": "Gurgaon centre",
+        "to": "/locations/nh-8",
+        "live": "Yes, from the centre names in the table",
+        "hidden": false
+      }
+    ],
+    "openItems": [
+      "\"+ 18% GST\" wording, if it applies, and any minimum booking.",
+      "Rooms at each centre, sizes and capacity.",
+      "What's in the rooms (screen, whiteboard, video call setup).",
+      "Hours of meeting room use included with a dedicated seat.",
+      "Rate for virtual office clients.",
+      "How payment is taken.",
+      "Meeting room photos."
+    ]
+  },
+  {
+    "id": 12,
+    "path": "/day-pass",
+    "title": "Coworking Day Pass in Delhi & Gurgaon: ₹500 | Livance",
+    "description": "A desk for one full day at Livance Delhi or Gurgaon for ₹500, with no commitment. Try the space before your team takes seats. Open Monday to Saturday.",
+    "h1": "Coworking day pass in Delhi and Gurgaon",
+    "breadcrumb": "Home > Workspaces > Day Pass",
+    "structured": "BreadcrumbList and Service. No price, offer, review, rating or FAQ markup.",
+    "social": "A desk for a day at Livance, ₹500, no commitment.",
+    "service": "day-pass",
+    "centre": "",
+    "priority": "P0",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>Home is too noisy today, or you want to see the space before you commit your team.</p>\n<p>Take a desk for the day at our Delhi or Gurgaon centre.</p>\n<p><strong>₹500 per day.</strong> No commitment.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fday-pass&amp;service=day-pass\">Enquire</a> Delhi <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a> · Gurgaon <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n",
+        "photos": [
+          {
+            "alt": "Working on a day pass at a Livance centre",
+            "description": "one person working at a desk near a window, seen from behind or the side"
+          }
+        ]
+      },
+      {
+        "title": "What's included",
+        "html": "<ul>\n<li>A desk for the day, Monday to Saturday, during centre hours (Delhi 8 am to 8 pm, Gurgaon 9 am to 8 pm)</li>\n</ul>\n<p>Need a room for a meeting during your day? <a href=\"/meeting-rooms\">Meeting rooms</a> are ₹100 per hour per seat.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Try before you commit",
+        "html": "<p>Thinking about <a href=\"/dedicated-seats\">dedicated seats</a> for your team? A day pass is the easiest way to see the space, the people and the commute for yourself first.</p>\n<p>Dedicated seats have a 12-month minimum and a 2-month deposit, so it's worth being sure. A day pass has none of that.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Where",
+        "html": "<ul>\n<li><strong>Delhi</strong>, near Ghitorni metro station. <a class=\"link\" href=\"/locations/ghitorni\">See the Delhi centre</a></li>\n<li><strong>Gurgaon</strong>, on NH-8 next to Atrium Place. <a class=\"link\" href=\"/locations/nh-8\">See the Gurgaon centre</a></li>\n</ul>\n",
+        "photos": []
+      },
+      {
+        "title": "How to book",
+        "html": "<ol>\n<li><strong>Enquire or call</strong> with the date and centre.</li>\n<li><strong>We confirm,</strong> usually within 30 minutes during working hours.</li>\n<li><strong>Come in and work.</strong></li>\n</ol>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fday-pass&amp;service=day-pass\">Enquire</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Questions about the day pass",
+        "html": "<details><summary>How much is a day pass?</summary><div>₹500 per day.</div></details>\n<details><summary>Is there any commitment?</summary><div>No.</div></details>\n<details><summary>What are the hours?</summary><div>Monday to Saturday: Delhi 8 am to 8 pm, Gurgaon 9 am to 8 pm.</div></details>\n<details><summary>Can I book a meeting room too?</summary><div>Yes, at ₹100 per hour per seat.</div></details>\n\n",
+        "photos": []
+      },
+      {
+        "title": "Book a desk for the day",
+        "html": "<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fday-pass&amp;service=day-pass\">Enquire</a> Delhi <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a> · Gurgaon <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Breadcrumb",
+        "to": "/workspaces",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Meeting rooms",
+        "to": "/meeting-rooms",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Dedicated seats",
+        "to": "/dedicated-seats",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Delhi centre",
+        "to": "/locations/ghitorni",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Gurgaon centre",
+        "to": "/locations/nh-8",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Enquire",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      }
+    ],
+    "openItems": [
+      "\"+ 18% GST\" wording on the day pass, if it applies.",
+      "What a day pass includes.",
+      "How payment is taken, and walk-in policy.",
+      "Any multi-day pass options.",
+      "Photo."
+    ]
+  },
+  {
+    "id": 13,
+    "path": "/gallery",
+    "title": "Photos of Livance Coworking Centres, Delhi and Gurgaon",
+    "description": "See inside Livance Delhi and Gurgaon: open desks, private cabins, meeting rooms and pantry. Real photos of both centres. Book a site visit to see more.",
+    "h1": "Inside our Delhi and Gurgaon centres",
+    "breadcrumb": "Home > Gallery",
+    "structured": "BreadcrumbList only. No review or rating markup.",
+    "social": "Real photos of Livance Delhi and Gurgaon.",
+    "service": "workspace",
+    "centre": "",
+    "priority": "P0",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>Real photos of both centres. Come and see them in person: site visits usually happen within 24 to 48 hours.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fgallery&amp;service=workspace&amp;need=Site+visit\">Book a site visit</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Delhi centre, near Ghitorni metro",
+        "html": "<p><a class=\"link\" href=\"/locations/ghitorni\">See the Delhi centre</a></p>\n",
+        "photos": [
+          {
+            "alt": "Open seating area at Livance Delhi centre",
+            "description": "wide shot of the open seating area, daylight"
+          },
+          {
+            "alt": "Dedicated desks at Livance Delhi",
+            "description": "a row of dedicated desks"
+          },
+          {
+            "alt": "Private team cabin at Livance Delhi",
+            "description": "a private cabin with desks for a team"
+          },
+          {
+            "alt": "Meeting room at Livance Delhi",
+            "description": "a meeting room, table and screen"
+          },
+          {
+            "alt": "Pantry at Livance Delhi",
+            "description": "the pantry"
+          },
+          {
+            "alt": "Reception at Livance Delhi centre",
+            "description": "reception and the Livance name"
+          },
+          {
+            "alt": "Building entrance of Livance Delhi in Ghitorni",
+            "description": "the building entrance on 100 Feet Road"
+          }
+        ]
+      },
+      {
+        "title": "Gurgaon centre, on NH-8",
+        "html": "<p><a class=\"link\" href=\"/locations/nh-8\">See the Gurgaon centre</a></p>\n",
+        "photos": [
+          {
+            "alt": "Open seating area at Livance Gurgaon centre",
+            "description": "wide shot of the open seating area, daylight"
+          },
+          {
+            "alt": "Dedicated desks at Livance Gurgaon",
+            "description": "a row of dedicated desks"
+          },
+          {
+            "alt": "Private team cabin at Livance Gurgaon",
+            "description": "a private cabin with desks for a team"
+          },
+          {
+            "alt": "Meeting room at Livance Gurgaon",
+            "description": "a meeting room, table and screen"
+          },
+          {
+            "alt": "Pantry at Livance Gurgaon",
+            "description": "the pantry"
+          },
+          {
+            "alt": "Reception at Livance Gurgaon centre",
+            "description": "reception and the Livance name"
+          },
+          {
+            "alt": "Enkay Tower A entrance, home of Livance Gurgaon",
+            "description": "the entrance of Enkay Tower A"
+          }
+        ]
+      },
+      {
+        "title": "Photos only go so far",
+        "html": "<p>See the space, the light and the commute for yourself. Visits usually happen within 24 to 48 hours.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fgallery&amp;service=workspace&amp;need=Site+visit\">Book a site visit</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fgallery&amp;service=workspace\">Enquire</a></p>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Delhi centre",
+        "to": "/locations/ghitorni",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Gurgaon centre",
+        "to": "/locations/nh-8",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Enquire / site visit",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      }
+    ],
+    "openItems": [
+      "The photo set for each centre.",
+      "Check no photo shows customers' faces (without consent), names, logos or screens.",
+      "Gurgaon pantry and cabin shots, if both exist there."
+    ]
+  },
+  {
+    "id": 14,
+    "path": "/privacy-policy",
+    "title": "Privacy Policy | Livance Coworking, Delhi & Gurgaon",
+    "description": "How Livance collects, uses and protects your personal details when you enquire, sign up for a virtual office or workspace, or pay online on our website.",
+    "h1": "Privacy policy",
+    "breadcrumb": "Home > Privacy Policy",
+    "structured": "BreadcrumbList only",
+    "social": "Privacy policy",
+    "service": "",
+    "centre": "",
+    "priority": "P0",
+    "sections": [],
+    "internalLinks": [
+      {
+        "anchor": "Terms and conditions",
+        "to": "/terms",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Refund policy",
+        "to": "/refund-policy",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Contact",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      }
+    ],
+    "openItems": [
+      "The policy text from a legal adviser, covering the Digital Personal Data Protection Act.",
+      "Legal entity name and privacy contact.",
+      "How long KYC documents are kept; who data is shared with; cookie and analytics approach.",
+      "Last updated date."
+    ]
+  },
+  {
+    "id": 15,
+    "path": "/terms",
+    "title": "Terms and Conditions | Livance Coworking, Delhi & Gurgaon",
+    "description": "The terms for using Livance virtual offices, dedicated seats, managed offices, meeting rooms and day passes in Delhi and Gurgaon, and this website.",
+    "h1": "Terms and conditions",
+    "breadcrumb": "Home > Terms",
+    "structured": "BreadcrumbList only",
+    "social": "Terms and conditions",
+    "service": "",
+    "centre": "",
+    "priority": "P0",
+    "sections": [],
+    "internalLinks": [
+      {
+        "anchor": "Refund policy",
+        "to": "/refund-policy",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Privacy policy",
+        "to": "/privacy-policy",
+        "live": "Yes (must exist; the Terms refer to it)",
+        "hidden": false
+      },
+      {
+        "anchor": "Contact",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      }
+    ],
+    "openItems": [
+      "Dedicated seats, private cabins and team offices: add a 12-month minimum term (the current text says monthly or longer, with no minimum).",
+      "Security deposit: state 2 months' rent (the current text says a deposit \"may be required\").",
+      "Virtual office: one year minimum, paid upfront (the current text says \"typically\" yearly).",
+      "Fill in the effective date (the current page shows an unfilled placeholder).",
+      "Day pass start time: the centres open at 8 am (Delhi) and 9 am (Gurgaon), so say \"from the centre's opening time\" rather than one fixed time (the current Refund Policy says 9 am).",
+      "Keep the existing line that Livance does not guarantee GST or MCA approval.",
+      "Notice period, renewal and deposit refund after the 12 months: add when known.",
+      "Grievance officer: add the name if one is required."
+    ]
+  },
+  {
+    "id": 16,
+    "path": "/refund-policy",
+    "title": "Refund and Cancellation Policy | Livance Coworking",
+    "description": "How refunds and cancellations work at Livance for meeting rooms, day passes and virtual offices, including the 24-hour window and how to make a claim.",
+    "h1": "Refund and cancellation policy",
+    "breadcrumb": "Home > Refund Policy",
+    "structured": "BreadcrumbList only",
+    "social": "Refund and cancellation policy",
+    "service": "",
+    "centre": "",
+    "priority": "P0",
+    "sections": [],
+    "internalLinks": [
+      {
+        "anchor": "Terms and conditions",
+        "to": "/terms",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Contact",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      }
+    ],
+    "openItems": [
+      "Use one starting point for the 60-day limit throughout (one section counts from payment or document sharing, the deduction table from the delivery date).",
+      "Day pass start time: the centres open at 8 am (Delhi) and 9 am (Gurgaon), so say \"from the centre's opening time\" rather than one fixed time (the current text says 9 am).",
+      "Dedicated seats, private cabins and team offices: add cancellation and deposit refund rules when known."
+    ]
+  },
+  {
+    "id": 17,
+    "path": "/private-cabins",
+    "title": "Private Cabins and Team Offices in Delhi & Gurgaon | Livance",
+    "description": "A private cabin for your leadership and dedicated seats for your team, at Livance Delhi or Gurgaon. A cabin is billed as 5 seats. 12-month minimum term.",
+    "h1": "Private cabins and team offices in Delhi and Gurgaon",
+    "breadcrumb": "Home > Workspaces > Private Cabins",
+    "structured": "BreadcrumbList and Service. No price, offer, review, rating or FAQ markup.",
+    "social": "A closed cabin for your leaders, open seats for your team. Livance Delhi and Gurgaon.",
+    "service": "private-cabin",
+    "centre": "",
+    "priority": "P1",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>Your team is ready to leave home, but you still need a door you can close for client calls and salary talks.</p>\n<p>Take a private cabin for your leadership, with your team on dedicated seats right outside.</p>\n<ul>\n<li><strong>A cabin is billed as 5 seats</strong> at the centre's seat rate</li>\n<li><strong>Included:</strong> high-speed internet, power backup, housekeeping, pantry and meeting room access</li>\n<li><strong>Terms:</strong> 12-month minimum, deposit of 2 months' rent</li>\n<li><strong>For</strong> teams of 5 to 100</li>\n</ul>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fprivate-cabins&amp;service=private-cabin&amp;need=Site+visit\">Book a site visit</a> <a class=\"btn btn-ghost\" href=\"/contact?page=%2Fprivate-cabins&amp;service=private-cabin\">Ask for price</a></p>\n",
+        "photos": [
+          {
+            "alt": "Private cabin for a team at a Livance coworking centre",
+            "description": "a glass-walled private cabin with desks for a small team, door closed, no faces"
+          }
+        ]
+      },
+      {
+        "title": "How most teams set up",
+        "html": "<p>Most teams take one or two cabins for the founders or managers, and the rest of the team on <a href=\"/dedicated-seats\">dedicated seats</a> in the open area nearby.</p>\n<p>That way leaders get privacy, and the team still sits together. You pay one seat rate for both, on the same terms.</p>\n",
+        "photos": [
+          {
+            "alt": "Team area with a private cabin and dedicated seats at Livance",
+            "description": "a team area with one glass cabin and open dedicated seats beside it"
+          }
+        ]
+      },
+      {
+        "title": "The two centres side by side",
+        "html": "<table>\n<thead>\n<tr>\n<th></th>\n<th>Delhi centre</th>\n<th>Gurgaon centre</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Where</td>\n<td>Near Ghitorni metro station</td>\n<td>On NH-8, next to Atrium Place</td>\n</tr>\n<tr>\n<td>Size</td>\n<td>6,000 sq ft</td>\n<td>3,000 sq ft</td>\n</tr>\n<tr>\n<td>Minimum term</td>\n<td>12 months</td>\n<td>12 months</td>\n</tr>\n<tr>\n<td>Deposit</td>\n<td>2 months' rent</td>\n<td>2 months' rent</td>\n</tr>\n<tr>\n<td>Open</td>\n<td>Mon to Sat, 8 am to 8 pm</td>\n<td>Mon to Sat, 9 am to 8 pm</td>\n</tr>\n</tbody>\n</table>\n<p><a class=\"link\" href=\"/locations/ghitorni\">See the Delhi centre</a> · <a class=\"link\" href=\"/locations/nh-8\">See the Gurgaon centre</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "What you'll pay upfront",
+        "html": "<p>A cabin is billed as 5 seats, and your team's open seats are billed at the same seat rate. Before you move in, you pay a deposit of 2 months' rent, and the plan runs for at least 12 months.</p>\n<p>Tell us how many cabins and seats you need, and we'll send the monthly rent and the deposit in writing.</p>\n<p><a class=\"btn btn-ghost\" href=\"/contact?page=%2Fprivate-cabins&amp;service=private-cabin\">Ask for price</a></p>\n<p>Knowing the deposit before you visit makes it easier to plan the move.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Lock-in and deposit, in plain words",
+        "html": "<ul>\n<li><strong>Minimum term:</strong> 12 months, for cabins and seats alike.</li>\n<li><strong>Deposit:</strong> 2 months' rent.</li>\n<li><strong>After the 12 months:</strong></li>\n<li><strong>Adding people later:</strong></li>\n</ul>\n",
+        "photos": []
+      },
+      {
+        "title": "How to get started",
+        "html": "<ol>\n<li><strong>Enquire or call.</strong> Our team usually replies within 30 minutes during working hours, by call or WhatsApp.</li>\n<li><strong>Tell us what you need.</strong> Team size, how many cabins, which centre and when you want to start.</li>\n<li><strong>See prices and photos.</strong> We share pricing and photos of the cabins.</li>\n<li><strong>Visit the centre.</strong> Site visits usually happen within 24 to 48 hours.</li>\n<li><strong>Get your quote.</strong> A quote for your team's setup.</li>\n<li><strong>Move in.</strong> Most teams move in within 7 to 10 days.</li>\n</ol>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fprivate-cabins&amp;service=private-cabin&amp;need=Site+visit\">Book a site visit</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "What customers tell us",
+        "html": "<p>When we ask customers why they chose Livance, they mention the positive space, how clean it is, the bright colours, big desks, good connectivity and security.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Questions about private cabins",
+        "html": "<details><summary>How much does a private cabin cost?</summary><div>A cabin is billed as 5 seats at the centre's seat rate. Tell us your team size and we'll send the price in writing.</div></details>\n\n<details><summary>Is there a lock-in period?</summary><div>Yes. Cabins have a 12-month minimum, the same as dedicated seats.</div></details>\n<details><summary>How much is the security deposit?</summary><div>Two months' rent, paid before you move in. The exact amount is in your written price.</div></details>\n<details><summary>Can my team sit outside the cabin?</summary><div>Yes. Most teams take one or two cabins and put the rest of the team on dedicated seats nearby.</div></details>\n<details><summary>What's included?</summary><div>High-speed internet, power backup, housekeeping, pantry and meeting room access.</div></details>\n<details><summary>Can I see the cabins first?</summary><div>Yes. Book a site visit. Visits usually happen within 24 to 48 hours.</div></details>\n<details><summary>How soon can we move in?</summary><div>Most teams move in within 7 to 10 days.</div></details>\n",
+        "photos": []
+      },
+      {
+        "title": "See the cabins before you decide",
+        "html": "<p>Bring your team size and we'll show you how it fits. Visits usually happen within 24 to 48 hours.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fprivate-cabins&amp;service=private-cabin&amp;need=Site+visit\">Book a site visit</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fprivate-cabins&amp;service=private-cabin\">Enquire</a> Delhi <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a> · Gurgaon <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n<p>Need a whole office run for you?</p>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Breadcrumb",
+        "to": "/workspaces",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Dedicated seats",
+        "to": "/dedicated-seats",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "See the Delhi centre",
+        "to": "/locations/ghitorni",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "See the Gurgaon centre",
+        "to": "/locations/nh-8",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Enquire / site visit",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Managed Office",
+        "to": "/managed-office",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      }
+    ],
+    "openItems": [
+      "\"+ 18% GST\" wording in the written price, if it applies.",
+      "Cabin sizes: how many people fit, smallest and largest, how many per centre.",
+      "Whether 5 seats is a fixed cabin size or the minimum charge.",
+      "Cabin inclusions, if different from a dedicated seat.",
+      "Whether the first month's rent is paid with the deposit.",
+      "After the 12 months: notice, renewal and deposit refund.",
+      "Adding seats or a cabin mid-term.",
+      "One testimonial from a team using a cabin.",
+      "Photos (cabin, team area)."
+    ]
+  },
+  {
+    "id": 18,
+    "path": "/virtual-office/gurgaon",
+    "title": "Virtual Office in Gurgaon on NH-8, Haryana | Livance",
+    "description": "A Livance address in Enkay Tower A on NH-8, Gurgaon, for company registration, GST registration or business mail. One year upfront, no lock-in, no deposit.",
+    "h1": "Virtual office in Gurgaon, on NH-8",
+    "breadcrumb": "Home > Virtual Office > Gurgaon",
+    "structured": "BreadcrumbList and Service (areaServed: Gurgaon, Haryana). The centre's LocalBusiness markup stays on the Gurgaon centre page only. No price, offer, review, rating or FAQ markup.",
+    "social": "A Haryana business address on NH-8, Gurgaon, from Livance.",
+    "service": "virtual-office",
+    "centre": "gurgaon",
+    "priority": "P1",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>Your company is based in another state, and you need a place of business in Haryana that will stand up when someone checks.</p>\n<p>Use our Gurgaon centre on NH-8 as your business address, with the documents to go with it.</p>\n<ul>\n<li><strong>Address:</strong> Enkay Tower A, NH-8, next to Atrium Place (full address below)</li>\n<li><strong>Plans:</strong> company registration, GST registration, or business and mailing address</li>\n<li><strong>From ₹12,000 a year.</strong> One year paid upfront, no lock-in, no deposit.</li>\n</ul>\n<p><a class=\"btn btn-primary\" data-event=\"checkout_click\" href=\"/virtual-office/checkout?centre=gurgaon\">Get started online</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fvirtual-office%2Fgurgaon&amp;service=virtual-office&amp;centre=gurgaon\">Enquire</a></p>\n",
+        "photos": [
+          {
+            "alt": "Livance Gurgaon centre, Enkay Tower A on NH-8",
+            "description": "the Enkay Tower A entrance or the Gurgaon reception with the Livance name visible"
+          }
+        ]
+      },
+      {
+        "title": "Your Gurgaon address",
+        "html": "<p>First Floor, Livance, Enkay Tower A, Plot No. B &amp; B1, NH-8, Vanijya Nikunj, Phase V, Gurugram, Haryana 122016</p>\n<p>The building is known locally as the former Coca Cola Building, next to Atrium Place.</p>\n<p>It's a working coworking centre, open Monday to Saturday, 9 am to 8 pm, with a team on site.</p>\n<p><a class=\"link\" href=\"/locations/nh-8\">See the Gurgaon centre</a></p>\n<p><a data-event=\"directions_click\" href=\"{{map_gurgaon}}\">Get directions on Google Maps</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Plans at the Gurgaon address",
+        "html": "<table>\n<thead>\n<tr>\n<th>Plan</th>\n<th>Use it for</th>\n<th>Price</th>\n<th>Term</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><a href=\"/virtual-office/company-registration\">Company registration</a></td>\n<td>Registered office for a new company (MCA filing)</td>\n<td>₹15,000 per year + 18% GST</td>\n<td>1 year upfront, no lock-in, no deposit</td>\n</tr>\n<tr>\n<td><a href=\"/virtual-office/gst-registration\">GST registration</a></td>\n<td>GST registration, or an extra place of business in Haryana</td>\n<td>₹12,000 per year + 18% GST</td>\n<td>1 year upfront, no lock-in, no deposit</td>\n</tr>\n<tr>\n<td>Business and mailing address</td>\n<td>Visiting cards, website and post</td>\n<td>{{price_address}} per year</td>\n<td>1 year upfront, no lock-in, no deposit</td>\n</tr>\n</tbody>\n</table>\n<p>The registration plans include a rent agreement, NOC and utility bill, usually issued within 15 minutes of e-signing. Livance's documents are valid for GST and MCA filing. The final decision on any registration is always the government's.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Gurgaon or Delhi?",
+        "html": "<p>Choose Gurgaon if you want your address in <strong>Haryana</strong>. If you need a Delhi address instead, use our Delhi centre near Ghitorni metro station.</p>\n<p><em>(Link to Virtual Office in Delhi, <code>/virtual-office/delhi</code>, stays hidden until that page is live. Until then, link to <a href=\"/locations/ghitorni\">the Delhi centre</a>.)</em></p>\n",
+        "photos": []
+      },
+      {
+        "title": "What it does not include",
+        "html": "<p>A virtual office is an address, not an office. It does not include a desk of your own, access at any time, free meeting rooms, or Livance acting as your representative in government checks.</p>\n<p>If a GST officer visits or raises a query about your address, our team supports you.</p>\n<p>Need to meet a client in Gurgaon? Book a <a href=\"/meeting-rooms\">meeting room</a> or a <a href=\"/day-pass\">day pass</a> at the same centre.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "How it works",
+        "html": "<ol>\n<li><strong>Get started online or enquire.</strong> Choose your plan and pick Gurgaon.</li>\n<li><strong>Get the document checklist.</strong></li>\n<li><strong>Upload your KYC, pay online and e-sign.</strong></li>\n<li><strong>Receive your documents.</strong> Usually within 15 minutes of signing.</li>\n</ol>\n<p><a class=\"btn btn-primary\" data-event=\"checkout_click\" href=\"/virtual-office/checkout?centre=gurgaon\">Get started online</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Questions about a virtual office in Gurgaon",
+        "html": "<details><summary>Is the address in Haryana?</summary><div>Yes. It's on NH-8 in Gurgaon, Haryana, PIN 122016.</div></details>\n<details><summary>Can I register my company or GST at this address?</summary><div>Yes, with the company registration or GST registration plan. Livance's documents are valid for MCA and GST filing. The decision is the government's.</div></details>\n<details><summary>How much does it cost?</summary><div>₹15,000 a year + 18% GST for company registration, ₹12,000 a year + 18% GST for GST registration, and ₹12,000 a year for a business and mailing address.</div></details>\n<details><summary>Can I pay monthly?</summary><div>No. Plans are yearly, paid upfront. There's no lock-in and no deposit.</div></details>\n<details><summary>Can I visit the centre?</summary><div>Yes. It's open Monday to Saturday, usually 9 am to 8 pm. You can book a meeting room or a day pass when you need to work there.</div></details>\n",
+        "photos": []
+      },
+      {
+        "title": "Get your Gurgaon business address",
+        "html": "<p>Pick your plan, pay online and e-sign. Documents usually arrive within 15 minutes of signing.</p>\n<p><a class=\"btn btn-primary\" data-event=\"checkout_click\" href=\"/virtual-office/checkout?centre=gurgaon\">Get started online</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fvirtual-office%2Fgurgaon&amp;service=virtual-office&amp;centre=gurgaon\">Enquire</a> Gurgaon <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Breadcrumb",
+        "to": "/virtual-office",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "See the Gurgaon centre",
+        "to": "/locations/nh-8",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Company registration",
+        "to": "/virtual-office/company-registration",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "GST registration",
+        "to": "/virtual-office/gst-registration",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Business and mailing address",
+        "to": "/virtual-office/business-address",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      },
+      {
+        "anchor": "Virtual office in Delhi",
+        "to": "/virtual-office/delhi",
+        "live": "No (P1). Hidden until live; the Delhi centre link stands in",
+        "hidden": true
+      },
+      {
+        "anchor": "The Delhi centre",
+        "to": "/locations/ghitorni",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Meeting room",
+        "to": "/meeting-rooms",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Day pass",
+        "to": "/day-pass",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Enquire",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      }
+    ],
+    "openItems": [
+      "Check all three plans are offered at the Gurgaon address.",
+      "\"+ 18% GST\" wording on the business address price, if it applies.",
+      "What the GST-officer support covers.",
+      "The document checklist buyers must provide.",
+      "Preselect the Gurgaon centre in the checkout, if it supports it.",
+      "Photo of the entrance or reception."
+    ]
+  },
+  {
+    "id": 19,
+    "path": "/virtual-office/delhi",
+    "title": "Virtual Office in Delhi near Ghitorni Metro | Livance",
+    "description": "A Livance address in Ghitorni, New Delhi, near the metro, for company registration, GST registration or business mail. One year upfront, no lock-in or deposit.",
+    "h1": "Virtual office in Delhi, near Ghitorni metro",
+    "breadcrumb": "Home > Virtual Office > Delhi",
+    "structured": "BreadcrumbList and Service (areaServed: Delhi). The centre's LocalBusiness markup stays on the Delhi centre page only. No price, offer, review, rating or FAQ markup.",
+    "social": "A New Delhi business address near Ghitorni metro, from Livance.",
+    "service": "virtual-office",
+    "centre": "delhi",
+    "priority": "P1",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>You're starting a company and your home address won't work for registration, or you need a Delhi address for GST.</p>\n<p>Use our Delhi centre in Ghitorni as your business address, with the documents to go with it.</p>\n<ul>\n<li><strong>Address:</strong> 100 Feet Road, Ghitorni, New Delhi, near Ghitorni metro station (full address below)</li>\n<li><strong>Plans:</strong> company registration, GST registration, or business and mailing address</li>\n<li><strong>From ₹12,000 a year.</strong> One year paid upfront, no lock-in, no deposit.</li>\n</ul>\n<p><a class=\"btn btn-primary\" data-event=\"checkout_click\" href=\"/virtual-office/checkout?centre=delhi\">Get started online</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fvirtual-office%2Fdelhi&amp;service=virtual-office&amp;centre=delhi\">Enquire</a></p>\n",
+        "photos": [
+          {
+            "alt": "Livance Delhi centre in Ghitorni, New Delhi",
+            "description": "the Delhi building entrance or reception with the Livance name visible"
+          }
+        ]
+      },
+      {
+        "title": "Your Delhi address",
+        "html": "<p>3rd Floor, H No. 170, Khasra No. 393, 100 Feet Road, Ghitorni, New Delhi, Delhi 110030</p>\n<p>It's a working coworking centre of 6,000 sq ft, open Monday to Saturday, 8 am to 8 pm, with a team on site.</p>\n<p><a class=\"link\" href=\"/locations/ghitorni\">See the Delhi centre</a></p>\n<p><a data-event=\"directions_click\" href=\"{{map_delhi}}\">Get directions on Google Maps</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Plans at the Delhi address",
+        "html": "<table>\n<thead>\n<tr>\n<th>Plan</th>\n<th>Use it for</th>\n<th>Price</th>\n<th>Term</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><a href=\"/virtual-office/company-registration\">Company registration</a></td>\n<td>Registered office for a new company (MCA filing)</td>\n<td>₹15,000 per year + 18% GST</td>\n<td>1 year upfront, no lock-in, no deposit</td>\n</tr>\n<tr>\n<td><a href=\"/virtual-office/gst-registration\">GST registration</a></td>\n<td>GST registration, or an extra place of business in Delhi</td>\n<td>₹12,000 per year + 18% GST</td>\n<td>1 year upfront, no lock-in, no deposit</td>\n</tr>\n<tr>\n<td>Business and mailing address</td>\n<td>Visiting cards, website and post</td>\n<td>{{price_address}} per year</td>\n<td>1 year upfront, no lock-in, no deposit</td>\n</tr>\n</tbody>\n</table>\n<p>The registration plans include a rent agreement, NOC and utility bill, usually issued within 15 minutes of e-signing. Livance's documents are valid for GST and MCA filing. The final decision on any registration is always the government's.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Delhi or Gurgaon?",
+        "html": "<p>Choose Delhi if you want your address in the <strong>Delhi</strong> state. If you need a Haryana address instead, use our Gurgaon centre on NH-8.</p>\n<p><em>(Link to Virtual Office in Gurgaon, <code>/virtual-office/gurgaon</code>, stays hidden until that page is live. Until then, link to <a href=\"/locations/nh-8\">the Gurgaon centre</a>.)</em></p>\n",
+        "photos": []
+      },
+      {
+        "title": "What it does not include",
+        "html": "<p>A virtual office is an address, not an office. It does not include a desk of your own, access at any time, free meeting rooms, or Livance acting as your representative in government checks.</p>\n<p>If a GST officer visits or raises a query about your address, our team supports you.</p>\n<p>Need to meet a client in Delhi? Book a <a href=\"/meeting-rooms\">meeting room</a> or a <a href=\"/day-pass\">day pass</a> at the same centre.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "How it works",
+        "html": "<ol>\n<li><strong>Get started online or enquire.</strong> Choose your plan and pick Delhi.</li>\n<li><strong>Get the document checklist.</strong></li>\n<li><strong>Upload your KYC, pay online and e-sign.</strong></li>\n<li><strong>Receive your documents.</strong> Usually within 15 minutes of signing.</li>\n</ol>\n<p><a class=\"btn btn-primary\" data-event=\"checkout_click\" href=\"/virtual-office/checkout?centre=delhi\">Get started online</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Questions about a virtual office in Delhi",
+        "html": "<details><summary>Where is the Delhi address?</summary><div>In Ghitorni, New Delhi 110030, near Ghitorni metro station.</div></details>\n<details><summary>Can I register my company or GST at this address?</summary><div>Yes, with the company registration or GST registration plan. Livance's documents are valid for MCA and GST filing. The decision is the government's.</div></details>\n<details><summary>How much does it cost?</summary><div>₹15,000 a year + 18% GST for company registration, ₹12,000 a year + 18% GST for GST registration, and ₹12,000 a year for a business and mailing address.</div></details>\n<details><summary>Can I pay monthly?</summary><div>No. Plans are yearly, paid upfront. There's no lock-in and no deposit.</div></details>\n<details><summary>Can I visit the centre?</summary><div>Yes. It's open Monday to Saturday, usually 8 am to 8 pm. You can book a meeting room or a day pass when you need to work there.</div></details>\n",
+        "photos": []
+      },
+      {
+        "title": "Get your Delhi business address",
+        "html": "<p>Pick your plan, pay online and e-sign. Documents usually arrive within 15 minutes of signing.</p>\n<p><a class=\"btn btn-primary\" data-event=\"checkout_click\" href=\"/virtual-office/checkout?centre=delhi\">Get started online</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fvirtual-office%2Fdelhi&amp;service=virtual-office&amp;centre=delhi\">Enquire</a> Delhi <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a></p>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Breadcrumb",
+        "to": "/virtual-office",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "See the Delhi centre",
+        "to": "/locations/ghitorni",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Company registration",
+        "to": "/virtual-office/company-registration",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "GST registration",
+        "to": "/virtual-office/gst-registration",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Business and mailing address",
+        "to": "/virtual-office/business-address",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      },
+      {
+        "anchor": "Virtual office in Gurgaon",
+        "to": "/virtual-office/gurgaon",
+        "live": "No (P1). Hidden until live; the Gurgaon centre link stands in",
+        "hidden": true
+      },
+      {
+        "anchor": "The Gurgaon centre",
+        "to": "/locations/nh-8",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Meeting room",
+        "to": "/meeting-rooms",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Day pass",
+        "to": "/day-pass",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Enquire",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      }
+    ],
+    "openItems": [
+      "Check all three plans are offered at the Delhi address.",
+      "\"+ 18% GST\" wording on the business address price, if it applies.",
+      "What the GST-officer support covers.",
+      "The document checklist buyers must provide.",
+      "Preselect the Delhi centre in the checkout, if it supports it.",
+      "Photo of the entrance or reception."
+    ]
+  },
+  {
+    "id": 20,
+    "path": "/virtual-office/business-address",
+    "title": "Business & Mailing Address in Delhi & Gurgaon | Livance",
+    "description": "A professional business address at Livance Delhi or Gurgaon for your cards, website and post, with mail and courier handling. ₹12,000 a year, paid upfront.",
+    "h1": "Business and mailing address in Delhi and Gurgaon",
+    "breadcrumb": "Home > Virtual Office > Business Address",
+    "structured": "BreadcrumbList and Service. No price, offer, review, rating or FAQ markup.",
+    "social": "A business address with mail handling, at Livance Delhi or Gurgaon.",
+    "service": "business-address",
+    "centre": "",
+    "priority": "P1",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>You don't want your home address on your visiting card, your website or every courier label.</p>\n<p>Use a Livance centre as your business address. We receive your mail and couriers for you.</p>\n<ul>\n<li><strong>Address</strong> at our Delhi centre near Ghitorni metro, or our Gurgaon centre on NH-8</li>\n<li><strong>Mail and courier handling</strong> included</li>\n<li><strong>₹12,000 a year</strong> . One year paid upfront, no lock-in, no deposit.</li>\n</ul>\n<p><a class=\"btn btn-primary\" data-event=\"checkout_click\" href=\"/virtual-office/checkout?plan=address\">Get started online</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fvirtual-office%2Fbusiness-address&amp;service=business-address\">Enquire</a></p>\n",
+        "photos": [
+          {
+            "alt": "Mail and couriers received at a Livance reception",
+            "description": "the reception desk receiving post and parcels, no names or labels readable"
+          }
+        ]
+      },
+      {
+        "title": "What you get",
+        "html": "<ul>\n<li><strong>A professional address</strong> for your visiting cards, website, invoices and email signature</li>\n<li><strong>Mail and courier handling</strong> at the centre</li>\n<li><strong>A staffed centre</strong> open Monday to Saturday, so couriers have someone to hand to</li>\n</ul>\n",
+        "photos": []
+      },
+      {
+        "title": "Registering a company or GST? Choose a different plan",
+        "html": "<p>This plan is for a business address and post. If you need an address to register a company or GST, choose a plan that comes with the registration documents (rent agreement, NOC and utility bill):</p>\n<ul>\n<li><a href=\"/virtual-office/company-registration\">Virtual office for company registration</a>: ₹15,000 a year + 18% GST</li>\n<li><a href=\"/virtual-office/gst-registration\">Virtual office for GST registration</a>: ₹12,000 a year + 18% GST</li>\n</ul>\n",
+        "photos": []
+      },
+      {
+        "title": "Choose your address",
+        "html": "<p><strong>Delhi centre, near Ghitorni metro station</strong>\n3rd Floor, H No. 170, Khasra No. 393, 100 Feet Road, Ghitorni, New Delhi, Delhi 110030\n<a class=\"link\" href=\"/locations/ghitorni\">See the Delhi centre</a></p>\n<p><strong>Gurgaon centre, on NH-8</strong>\nFirst Floor, Livance, Enkay Tower A, Plot No. B &amp; B1, NH-8, Vanijya Nikunj, Phase V, Gurugram, Haryana 122016\n<a class=\"link\" href=\"/locations/nh-8\">See the Gurgaon centre</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "What it does not include",
+        "html": "<p>A business address is not an office. It does not include a desk of your own, access at any time or free meeting rooms.</p>\n<p>Need to meet a client at your address? Book a <a href=\"/meeting-rooms\">meeting room</a> by the hour, or a <a href=\"/day-pass\">day pass</a>.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "How it works",
+        "html": "<ol>\n<li><strong>Get started online or enquire.</strong> Pick Delhi or Gurgaon.</li>\n<li><strong>Share your KYC.</strong></li>\n<li><strong>Pay for the year and sign.</strong></li>\n<li><strong>Start using your address.</strong> Put it on your cards and website, and we'll receive your post.</li>\n</ol>\n<p><a class=\"btn btn-primary\" data-event=\"checkout_click\" href=\"/virtual-office/checkout?plan=address\">Get started online</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Questions about the business address",
+        "html": "<details><summary>How much does it cost?</summary><div>₹12,000 a year, paid upfront.</div></details>\n<details><summary>Is there a lock-in or deposit?</summary><div>No lock-in and no deposit. You pay one year upfront.</div></details>\n<details><summary>Can I pay monthly?</summary><div>No. The plan is yearly, paid upfront.</div></details>\n<details><summary>What happens to my mail?</summary><div>We receive your mail and couriers at the centre.</div></details>\n<details><summary>Can I use this address for company or GST registration?</summary><div>For registration, choose the company registration or GST registration plan, which come with the documents you need.</div></details>\n<details><summary>Can I meet clients there?</summary><div>Yes, by booking a meeting room or a day pass.</div></details>\n",
+        "photos": []
+      },
+      {
+        "title": "Get a business address that isn't your home",
+        "html": "<p>One year, paid upfront, no deposit. Delhi or Gurgaon.</p>\n<p><a class=\"btn btn-primary\" data-event=\"checkout_click\" href=\"/virtual-office/checkout?plan=address\">Get started online</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fvirtual-office%2Fbusiness-address&amp;service=business-address\">Enquire</a> Delhi <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a> · Gurgaon <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Breadcrumb",
+        "to": "/virtual-office",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Company registration",
+        "to": "/virtual-office/company-registration",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "GST registration",
+        "to": "/virtual-office/gst-registration",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Delhi centre",
+        "to": "/locations/ghitorni",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Gurgaon centre",
+        "to": "/locations/nh-8",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Meeting room",
+        "to": "/meeting-rooms",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Day pass",
+        "to": "/day-pass",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Enquire",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      }
+    ],
+    "openItems": [
+      "\"+ 18% GST\" wording on the ₹12,000, if it applies.",
+      "Mail handling: how customers are told, forwarding or collection, any volume limits.",
+      "Documents included, if any, and whether it can be used for any registration.",
+      "What KYC this plan needs.",
+      "Reception photo."
+    ]
+  },
+  {
+    "id": 21,
+    "path": "/hot-desks",
+    "title": "Monthly Hot Desks in Delhi & Gurgaon | Livance Coworking",
+    "description": "A monthly hot desk at Livance Delhi or Gurgaon for freelancers, consultants and remote workers. Work from a proper space every month. Ask for price.",
+    "h1": "Monthly hot desks in Delhi and Gurgaon",
+    "breadcrumb": "Home > Workspaces > Hot Desks",
+    "structured": "BreadcrumbList and Service. No price, offer, review, rating or FAQ markup.",
+    "social": "Monthly hot desks at Livance Delhi and Gurgaon.",
+    "service": "hot-desk",
+    "centre": "",
+    "priority": "P1",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>The café is too loud for calls and home has too many distractions, but you work alone and don't need a team office.</p>\n<p>Take a hot desk at our Delhi or Gurgaon centre and work from a proper space every month.</p>\n<ul>\n<li><strong>For</strong> freelancers, consultants and remote workers</li>\n\n</ul>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fhot-desks&amp;service=hot-desk\">Enquire</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fhot-desks&amp;service=hot-desk&amp;need=Site+visit\">Book a site visit</a></p>\n",
+        "photos": [
+          {
+            "alt": "Hot desk in the shared area at a Livance centre",
+            "description": "one person working at an open desk in the shared area, seen from behind or the side"
+          }
+        ]
+      },
+      {
+        "title": "Hot desk or dedicated seat?",
+        "html": "<p>Both cost the same each month at each centre.</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>Hot desk</th>\n<th>Dedicated seat</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Your desk</td>\n<td>—</td>\n<td>The same desk, kept for you</td>\n</tr>\n<tr>\n<td>Minimum term</td>\n<td>—</td>\n<td>12 months</td>\n</tr>\n<tr>\n<td>Deposit</td>\n<td>—</td>\n<td>2 months' rent</td>\n</tr>\n<tr>\n<td>Best for</td>\n<td>Individuals</td>\n<td>Individuals and teams of up to 100</td>\n</tr>\n</tbody>\n</table>\n<p>Want your own desk kept for you? See <a href=\"/dedicated-seats\">dedicated seats</a>.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "What's included",
+        "html": "<p>Open Monday to Saturday: Delhi 8 am to 8 pm, Gurgaon 9 am to 8 pm.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Where",
+        "html": "<ul>\n<li><strong>Delhi</strong>, near Ghitorni metro station. <a class=\"link\" href=\"/locations/ghitorni\">See the Delhi centre</a></li>\n<li><strong>Gurgaon</strong>, on NH-8 next to Atrium Place. <a class=\"link\" href=\"/locations/nh-8\">See the Gurgaon centre</a></li>\n</ul>\n",
+        "photos": []
+      },
+      {
+        "title": "Not ready for a month?",
+        "html": "<p>Try a <a href=\"/day-pass\">day pass</a> for ₹500 first, with no commitment. Need a room for a client meeting? <a href=\"/meeting-rooms\">Meeting rooms</a> are ₹100 per hour per seat.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "How to get started",
+        "html": "<ol>\n<li><strong>Enquire or call.</strong> Our team usually replies within 30 minutes during working hours, by call or WhatsApp.</li>\n<li><strong>Visit the centre.</strong> Site visits usually happen within 24 to 48 hours.</li>\n<li><strong>Start working.</strong></li>\n</ol>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fhot-desks&amp;service=hot-desk\">Enquire</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Questions about hot desks",
+        "html": "<details><summary>How much is a hot desk?</summary><div>The same as a dedicated seat at the same centre. Ask for a price and we'll send it in writing.</div></details>\n\n\n<details><summary>What are the hours?</summary><div>Monday to Saturday: Delhi 8 am to 8 pm, Gurgaon 9 am to 8 pm.</div></details>\n<details><summary>Can I try it first?</summary><div>Yes. A day pass is ₹500 with no commitment.</div></details>\n",
+        "photos": []
+      },
+      {
+        "title": "See the space before you decide",
+        "html": "<p>Visits usually happen within 24 to 48 hours.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fhot-desks&amp;service=hot-desk\">Enquire</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fhot-desks&amp;service=hot-desk&amp;need=Site+visit\">Book a site visit</a> Delhi <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a> · Gurgaon <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Breadcrumb",
+        "to": "/workspaces",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Dedicated seats",
+        "to": "/dedicated-seats",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Delhi centre",
+        "to": "/locations/ghitorni",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Gurgaon centre",
+        "to": "/locations/nh-8",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Day pass",
+        "to": "/day-pass",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Meeting rooms",
+        "to": "/meeting-rooms",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Enquire / site visit",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      }
+    ],
+    "openItems": [
+      "Minimum term and deposit for a hot desk.",
+      "How a hot desk differs from a dedicated seat at the same price.",
+      "What a hot desk includes.",
+      "How soon a hot desk can start, and how payment works.",
+      "Photo."
+    ]
+  },
+  {
+    "id": 22,
+    "path": "/managed-office",
+    "title": "Managed Office Space in Delhi and Gurgaon | Livance",
+    "description": "A private office for your company that Livance sets up and runs for you in Delhi or Gurgaon, so your team walks in and works. Tell us your team size to start.",
+    "h1": "Managed office: your own office, run by Livance",
+    "breadcrumb": "Home > Workspaces > Managed Office",
+    "structured": "BreadcrumbList and Service. No price, offer, review, rating or FAQ markup.",
+    "social": "Your own private office, set up and run by Livance.",
+    "service": "managed-office",
+    "centre": "",
+    "priority": "P1",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>Your company needs its own office, but nobody on your team wants to spend months on fit-outs, vendors and housekeeping.</p>\n<p>Livance sets up a private office for your company and runs it day to day. Your team walks in and works.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fmanaged-office&amp;service=managed-office\">Enquire</a> Delhi <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a> · Gurgaon <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n",
+        "photos": [
+          {
+            "alt": "Private managed office set up by Livance",
+            "description": "a private, fully set-up office for a team with desks, a cabin and a meeting room, no faces"
+          }
+        ]
+      },
+      {
+        "title": "What a managed office means",
+        "html": "<ul>\n<li><strong>Private to your company.</strong> The space is yours alone, not shared.</li>\n<li><strong>Set up by Livance.</strong></li>\n<li><strong>Run by Livance.</strong></li>\n</ul>\n",
+        "photos": []
+      },
+      {
+        "title": "Who it's for",
+        "html": "<p>Companies with a team that has outgrown shared seats and cabins, and want a space of their own.</p>\n<p>Smaller team? Most teams of 5 to 100 start with <a href=\"/dedicated-seats\">dedicated seats</a> and a cabin or two for leadership.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "How it works",
+        "html": "<ol>\n<li><strong>Requirement call.</strong> Tell us your team size, preferred area, timeline and what the office needs.</li>\n<li><strong>Site visit or proposal.</strong> We show you a space or send a proposal.</li>\n<li><strong>Agree the terms.</strong> We work out the details with you.</li>\n<li><strong>Move in.</strong></li>\n</ol>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fmanaged-office&amp;service=managed-office\">Enquire</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Pricing and terms",
+        "html": "<p>Every managed office is quoted for the team and the space.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Questions about managed offices",
+        "html": "<details><summary>How much does a managed office cost?</summary><div>It's quoted for your team and space.</div></details>\n\n\n\n<details><summary>How do we start?</summary><div>Enquire or call, and we'll set up a requirement call.</div></details>\n",
+        "photos": []
+      },
+      {
+        "title": "Tell us what your team needs",
+        "html": "<p>We'll start with a short requirement call.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fmanaged-office&amp;service=managed-office\">Enquire</a> Delhi <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a> · Gurgaon <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Breadcrumb",
+        "to": "/workspaces",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Dedicated seats",
+        "to": "/dedicated-seats",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Private Cabins",
+        "to": "/private-cabins",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      },
+      {
+        "anchor": "Enquire",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      }
+    ],
+    "openItems": [
+      "Where a managed office can be (in a Livance centre, elsewhere, or both).",
+      "Minimum team size.",
+      "Pricing basis, minimum term and deposit.",
+      "What Livance handles in setup and day to day.",
+      "What the proposal includes, and usual time to move in.",
+      "Photo of a Livance-run private office."
+    ]
+  },
+  {
+    "id": 23,
+    "path": "/about",
+    "title": "About Livance | Coworking Centres in Delhi and Gurgaon",
+    "description": "Livance runs coworking centres in Delhi and Gurgaon, with dedicated seats, private cabins and virtual offices. Meet the company behind the space you work in.",
+    "h1": "About Livance",
+    "breadcrumb": "Home > About",
+    "structured": "BreadcrumbList and Organization (name, logo, URL, the two centre pages as locations, phone numbers). No review or rating markup.",
+    "social": "Livance: coworking centres in Delhi and Gurgaon.",
+    "service": "",
+    "centre": "",
+    "priority": "P1",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>Before you pay a deposit or a year upfront, you want to know who you're dealing with.</p>\n<p>Livance runs two coworking centres, in Delhi and Gurgaon, where teams, founders and freelancers work every day, and where companies register their business address.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fabout&amp;need=Site+visit\">Book a site visit</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fabout\">Enquire</a></p>\n",
+        "photos": [
+          {
+            "alt": "The Livance team at a Livance centre",
+            "description": "the Livance team at a centre (with consent), or the reception with the Livance name visible"
+          }
+        ]
+      },
+      {
+        "title": "Why we started Livance",
+        "html": "",
+        "photos": []
+      },
+      {
+        "title": "Livance in numbers",
+        "html": "<table>\n<thead>\n<tr>\n<th></th>\n<th>—</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Centres</td>\n<td>2, in Delhi and Gurgaon</td>\n</tr>\n<tr>\n<td>Space</td>\n<td>6,000 sq ft in Delhi, 3,000 sq ft in Gurgaon</td>\n</tr>\n<tr>\n<td>Teams we fit</td>\n<td>1 to 100 people</td>\n</tr>\n<tr>\n<td>Open</td>\n<td>Monday to Saturday: Delhi 8 am to 8 pm, Gurgaon 9 am to 8 pm</td>\n</tr>\n</tbody>\n</table>\n",
+        "photos": []
+      },
+      {
+        "title": "What we offer",
+        "html": "<ul>\n<li><a href=\"/dedicated-seats\">Dedicated seats</a> for individuals and teams</li>\n<li>Private cabins and team offices</li>\n<li><a href=\"/day-pass\">Day passes</a> and <a href=\"/meeting-rooms\">meeting rooms</a> by the hour</li>\n<li><a href=\"/virtual-office\">Virtual office addresses</a> for company registration, GST registration and business mail</li>\n<li>Managed offices, set up and run by Livance</li>\n</ul>\n",
+        "photos": []
+      },
+      {
+        "title": "How we work with you",
+        "html": "<ul>\n<li><strong>We tell you the terms upfront.</strong> Seats and cabins have a 12-month minimum and a 2-month deposit. Virtual offices are one year upfront, with no lock-in and no deposit.</li>\n<li><strong>We reply quickly.</strong> Our team usually replies within 30 minutes during working hours.</li>\n<li><strong>We show you the space first.</strong> Site visits usually happen within 24 to 48 hours.</li>\n<li><strong>We stay in touch.</strong> Our community team helps you settle in and checks in before renewals.</li>\n</ul>\n",
+        "photos": []
+      },
+      {
+        "title": "What customers tell us",
+        "html": "<p>When we ask customers why they chose Livance, they mention the positive space, how clean it is, the bright colours, big desks, good connectivity and security.</p>\n",
+        "photos": []
+      },
+      {
+        "title": "Our centres",
+        "html": "<ul>\n<li><strong>Delhi</strong>, near Ghitorni metro station. <a class=\"link\" href=\"/locations/ghitorni\">See the Delhi centre</a></li>\n<li><strong>Gurgaon</strong>, on NH-8 next to Atrium Place. <a class=\"link\" href=\"/locations/nh-8\">See the Gurgaon centre</a></li>\n</ul>\n",
+        "photos": []
+      },
+      {
+        "title": "Come and see us",
+        "html": "<p>The best way to know Livance is to visit. Visits usually happen within 24 to 48 hours.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Fabout&amp;need=Site+visit\">Book a site visit</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Fabout\">Enquire</a> Delhi <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a> · Gurgaon <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Dedicated seats",
+        "to": "/dedicated-seats",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Day passes",
+        "to": "/day-pass",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Meeting rooms",
+        "to": "/meeting-rooms",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Virtual office addresses",
+        "to": "/virtual-office",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Private cabins",
+        "to": "/private-cabins",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      },
+      {
+        "anchor": "Managed offices",
+        "to": "/managed-office",
+        "live": "No (P1). Hidden until live",
+        "hidden": true
+      },
+      {
+        "anchor": "Delhi centre",
+        "to": "/locations/ghitorni",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Gurgaon centre",
+        "to": "/locations/nh-8",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Enquire / site visit",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      }
+    ],
+    "openItems": [
+      "The owner's own \"why we started\" note (optional but recommended).",
+      "Year founded and legal entity name.",
+      "Any other company numbers to add.",
+      "Team or reception photo (team only with consent).",
+      "One testimonial."
+    ]
+  },
+  {
+    "id": 24,
+    "path": "/testimonials",
+    "title": "What Customers Say About Livance Coworking, Delhi & Gurgaon",
+    "description": "Written testimonials from Livance customers using dedicated seats, private cabins and virtual offices in Delhi and Gurgaon, plus live Google reviews of each.",
+    "h1": "What our customers say",
+    "breadcrumb": "Home > Testimonials",
+    "structured": "BreadcrumbList only. No review, rating or AggregateRating markup (self-hosted reviews in markup break Google's rules).",
+    "social": "What Livance customers say, in their own words.",
+    "service": "",
+    "centre": "",
+    "priority": "P2",
+    "sections": [
+      {
+        "title": "Hero",
+        "html": "<p>In their own words: teams, founders and freelancers who work from Livance or use our address.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Ftestimonials&amp;need=Site+visit\">Book a site visit</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Ftestimonials\">Enquire</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Teams on dedicated seats and cabins",
+        "html": "<p><a class=\"link\" href=\"/dedicated-seats\">See dedicated seats</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Founders using a virtual office",
+        "html": "<p><a class=\"link\" href=\"/virtual-office\">See virtual office plans</a></p>\n",
+        "photos": []
+      },
+      {
+        "title": "Day passes and meeting rooms",
+        "html": "",
+        "photos": []
+      },
+      {
+        "title": "Google reviews of each centre",
+        "html": "<p><strong>Delhi centre</strong></p>\n<p><strong>Gurgaon centre</strong></p>\n",
+        "photos": []
+      },
+      {
+        "title": "See it for yourself",
+        "html": "<p>Visits usually happen within 24 to 48 hours.</p>\n<p><a class=\"btn btn-primary\" href=\"/contact?page=%2Ftestimonials&amp;need=Site+visit\">Book a site visit</a> <a class=\"btn btn-primary\" href=\"/contact?page=%2Ftestimonials\">Enquire</a> Delhi <a href=\"tel:{{phone_delhi}}\" data-event=\"call_click\">{{display_phone_delhi}}</a> · Gurgaon <a href=\"tel:{{phone_gurgaon}}\" data-event=\"call_click\">{{display_phone_gurgaon}}</a></p>\n",
+        "photos": []
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Dedicated seats",
+        "to": "/dedicated-seats",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Virtual office plans",
+        "to": "/virtual-office",
+        "live": "Yes",
+        "hidden": false
+      },
+      {
+        "anchor": "Enquire / site visit",
+        "to": "/contact",
+        "live": "Yes",
+        "hidden": false
+      }
+    ],
+    "openItems": [
+      "The written testimonials, word for word, and which service each is about.",
+      "How each may be credited (first name and role, or anonymous), with the customer's consent.",
+      "Any photos of customers, only with written consent."
+    ]
+  }
+]

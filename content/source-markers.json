@@ -1,0 +1,718 @@
+[
+  {
+    "path": "/",
+    "detail": "[PHOTO: wide, bright shot of the open seating area at the Delhi centre | alt: Open workspace at Livance Delhi centre]"
+  },
+  {
+    "path": "/",
+    "detail": "[PHOTO: the Delhi centre, interior or entrance | alt: Livance Delhi centre in Ghitorni]"
+  },
+  {
+    "path": "/",
+    "detail": "[PHOTO: the Gurgaon centre, interior or entrance | alt: Livance Gurgaon centre on NH-8]"
+  },
+  {
+    "path": "/",
+    "detail": "[TESTIMONIAL: two written testimonials, one virtual office and one dedicated seat customer, word for word, no company names. Waiting for the texts.]"
+  },
+  {
+    "path": "/",
+    "detail": "[GOOGLE REVIEWS: live display from both centres' Google listings. Review text is never copied into the page.]"
+  },
+  {
+    "path": "/virtual-office/company-registration",
+    "detail": "[PHOTO: the reception or entrance of the Delhi or Gurgaon centre, showing the Livance name. | alt: Reception at the Livance coworking centre]"
+  },
+  {
+    "path": "/virtual-office/company-registration",
+    "detail": "[CONFIRM: what this support covers]"
+  },
+  {
+    "path": "/virtual-office/company-registration",
+    "detail": "[CONFIRM: renewal price and how renewal works]"
+  },
+  {
+    "path": "/virtual-office/company-registration",
+    "detail": "[CONFIRM: do virtual office clients pay the normal day pass and meeting room rates]"
+  },
+  {
+    "path": "/virtual-office/company-registration",
+    "detail": "[CONFIRM: the checklist buyers must provide]"
+  },
+  {
+    "path": "/virtual-office/company-registration",
+    "detail": "[TESTIMONIAL: one written virtual office testimonial, word for word, no company name. Waiting for the texts from Livance.]"
+  },
+  {
+    "path": "/virtual-office/company-registration",
+    "detail": "[CONFIRM: the document checklist]"
+  },
+  {
+    "path": "/virtual-office/company-registration",
+    "detail": "[CONFIRM: what this covers]"
+  },
+  {
+    "path": "/locations/nh-8",
+    "detail": "[PHOTO: the open seating area at the Gurgaon centre, wide shot, daylight. | alt: Open coworking desks at Livance Gurgaon centre on NH-8]"
+  },
+  {
+    "path": "/locations/nh-8",
+    "detail": "[CONFIRM: nearest metro and distance, and parking]"
+  },
+  {
+    "path": "/locations/nh-8",
+    "detail": "[PHOTO: the entrance of Enkay Tower A, so visitors recognise the building | alt: Entrance of Enkay Tower A, home of Livance Gurgaon centre]"
+  },
+  {
+    "path": "/locations/nh-8",
+    "detail": "[CONFIRM: how much meeting room use is included]"
+  },
+  {
+    "path": "/locations/nh-8",
+    "detail": "[CONFIRM: cabin sizes and how many there are]"
+  },
+  {
+    "path": "/locations/nh-8",
+    "detail": "[CONFIRM: how a hot desk differs from a dedicated seat, and its lock-in and deposit]"
+  },
+  {
+    "path": "/locations/nh-8",
+    "detail": "[CONFIRM: room sizes and how many people each holds]"
+  },
+  {
+    "path": "/locations/nh-8",
+    "detail": "[CONFIRM: monthly billing in advance]"
+  },
+  {
+    "path": "/locations/nh-8",
+    "detail": "[CONFIRM: notice period, renewal and when the deposit is refunded]"
+  },
+  {
+    "path": "/locations/nh-8",
+    "detail": "[TESTIMONIAL: one written testimonial from a Gurgaon workspace customer, word for word, no company name. Waiting for the texts.]"
+  },
+  {
+    "path": "/locations/nh-8",
+    "detail": "[GOOGLE REVIEWS: live display from the Gurgaon centre's Google listing. Review text is never copied into the page.]"
+  },
+  {
+    "path": "/locations/nh-8",
+    "detail": "[CONFIRM: any charges beyond seat price and GST]"
+  },
+  {
+    "path": "/locations/ghitorni",
+    "detail": "[PHOTO: the open seating area at the Delhi centre, wide shot, daylight. | alt: Open coworking desks at Livance Delhi centre near Ghitorni metro]"
+  },
+  {
+    "path": "/locations/ghitorni",
+    "detail": "[CONFIRM: walking distance from the metro, which exit, and parking]"
+  },
+  {
+    "path": "/locations/ghitorni",
+    "detail": "[PHOTO: the building entrance on 100 Feet Road, so visitors recognise it | alt: Entrance of the building that houses Livance Delhi centre in Ghitorni]"
+  },
+  {
+    "path": "/locations/ghitorni",
+    "detail": "[CONFIRM: how much meeting room use is included]"
+  },
+  {
+    "path": "/locations/ghitorni",
+    "detail": "[CONFIRM: cabin sizes and how many there are in Delhi]"
+  },
+  {
+    "path": "/locations/ghitorni",
+    "detail": "[CONFIRM: how a hot desk differs from a dedicated seat, and its lock-in and deposit]"
+  },
+  {
+    "path": "/locations/ghitorni",
+    "detail": "[CONFIRM: meeting room sizes in Delhi and how many people each holds]"
+  },
+  {
+    "path": "/locations/ghitorni",
+    "detail": "[PHOTO: a meeting room at the Delhi centre, table and screen visible | alt: Meeting room at Livance Delhi centre]"
+  },
+  {
+    "path": "/locations/ghitorni",
+    "detail": "[CONFIRM: monthly billing in advance]"
+  },
+  {
+    "path": "/locations/ghitorni",
+    "detail": "[CONFIRM: notice period, renewal and when the deposit is refunded]"
+  },
+  {
+    "path": "/locations/ghitorni",
+    "detail": "[TESTIMONIAL: one written testimonial from a Delhi workspace customer, word for word, no company name. Waiting for the texts.]"
+  },
+  {
+    "path": "/locations/ghitorni",
+    "detail": "[GOOGLE REVIEWS: live display from the Delhi centre's Google listing. Review text is never copied into the page.]"
+  },
+  {
+    "path": "/locations/ghitorni",
+    "detail": "[CONFIRM: any charges beyond seat price and GST]"
+  },
+  {
+    "path": "/locations/ghitorni",
+    "detail": "[CONFIRM: total seats at the Delhi centre]"
+  },
+  {
+    "path": "/dedicated-seats",
+    "detail": "[PHOTO: a row of dedicated desks with monitors and personal items, no faces | alt: Dedicated desks at a Livance coworking centre]"
+  },
+  {
+    "path": "/dedicated-seats",
+    "detail": "[CONFIRM: how many meeting room hours are included, if any limit]"
+  },
+  {
+    "path": "/dedicated-seats",
+    "detail": "[CONFIRM: anything not included that buyers often ask about, for example printing, parking, or after-hours access]"
+  },
+  {
+    "path": "/dedicated-seats",
+    "detail": "[CONFIRM: add \"+ 18% GST\" if it applies; whether the first month is paid with the deposit]"
+  },
+  {
+    "path": "/dedicated-seats",
+    "detail": "[PHOTO: a team area with one glass cabin and open dedicated seats beside it | alt: Team area with a private cabin and dedicated seats at Livance]"
+  },
+  {
+    "path": "/dedicated-seats",
+    "detail": "[CONFIRM: notice period, renewal terms and when the deposit is refunded]"
+  },
+  {
+    "path": "/dedicated-seats",
+    "detail": "[TESTIMONIAL: one written testimonial from a dedicated seat customer, word for word, no company name. Waiting for the texts.]"
+  },
+  {
+    "path": "/dedicated-seats",
+    "detail": "[CONFIRM: any charges beyond seat rent and GST]"
+  },
+  {
+    "path": "/dedicated-seats",
+    "detail": "[CONFIRM: the difference, since both have the same monthly price]"
+  },
+  {
+    "path": "/virtual-office",
+    "detail": "[PHOTO: the reception of the Delhi or Gurgaon centre with the Livance name visible | alt: Reception at a Livance centre]"
+  },
+  {
+    "path": "/virtual-office",
+    "detail": "[CONFIRM: add \"+ 18% GST\" if it applies]"
+  },
+  {
+    "path": "/virtual-office",
+    "detail": "[CONFIRM: any documents included]"
+  },
+  {
+    "path": "/virtual-office",
+    "detail": "[CONFIRM: included]"
+  },
+  {
+    "path": "/virtual-office",
+    "detail": "[CONFIRM: included]"
+  },
+  {
+    "path": "/virtual-office",
+    "detail": "[CONFIRM: what this support covers]"
+  },
+  {
+    "path": "/virtual-office",
+    "detail": "[CONFIRM: the checklist buyers must provide]"
+  },
+  {
+    "path": "/virtual-office",
+    "detail": "[CONFIRM: renewal price]"
+  },
+  {
+    "path": "/virtual-office",
+    "detail": "[TESTIMONIAL: one written virtual office testimonial, word for word, no company name. Waiting for the texts.]"
+  },
+  {
+    "path": "/virtual-office/gst-registration",
+    "detail": "[PHOTO: the entrance or reception of the Delhi or Gurgaon centre, Livance name visible | alt: Entrance of a Livance centre used as a GST registration address]"
+  },
+  {
+    "path": "/virtual-office/gst-registration",
+    "detail": "[CONFIRM: what this support covers]"
+  },
+  {
+    "path": "/virtual-office/gst-registration",
+    "detail": "[CONFIRM: renewal price and how renewal works]"
+  },
+  {
+    "path": "/virtual-office/gst-registration",
+    "detail": "[CONFIRM: what happens to the fee]"
+  },
+  {
+    "path": "/virtual-office/gst-registration",
+    "detail": "[CONFIRM: exactly what Livance does in a visit or query, for example confirming your agreement on site]"
+  },
+  {
+    "path": "/virtual-office/gst-registration",
+    "detail": "[CONFIRM: the checklist]"
+  },
+  {
+    "path": "/virtual-office/gst-registration",
+    "detail": "[TESTIMONIAL: one written testimonial from a GST registration customer, word for word, no company name. Waiting for the texts.]"
+  },
+  {
+    "path": "/virtual-office/gst-registration",
+    "detail": "[CONFIRM: what this covers]"
+  },
+  {
+    "path": "/contact",
+    "detail": "[FORM: the enquiry form appears here. Fields listed below.]"
+  },
+  {
+    "path": "/contact",
+    "detail": "[CONFIRM: final line to match the privacy policy]"
+  },
+  {
+    "path": "/contact",
+    "detail": "[CONFIRM: public enquiry email]"
+  },
+  {
+    "path": "/workspaces",
+    "detail": "[PHOTO: open desks with a glass cabin in the background, daylight | alt: Open desks and a private cabin at a Livance centre]"
+  },
+  {
+    "path": "/workspaces",
+    "detail": "[CONFIRM]"
+  },
+  {
+    "path": "/workspaces",
+    "detail": "[CONFIRM]"
+  },
+  {
+    "path": "/workspaces",
+    "detail": "[CONFIRM]"
+  },
+  {
+    "path": "/workspaces",
+    "detail": "[CONFIRM]"
+  },
+  {
+    "path": "/workspaces",
+    "detail": "[CONFIRM: add \"+ 18% GST\" if it applies]"
+  },
+  {
+    "path": "/workspaces",
+    "detail": "[CONFIRM: how it differs from a dedicated seat]"
+  },
+  {
+    "path": "/workspaces",
+    "detail": "[CONFIRM: terms]"
+  },
+  {
+    "path": "/locations",
+    "detail": "[PHOTO: the Delhi centre, open area or entrance | alt: Livance Delhi centre near Ghitorni metro]"
+  },
+  {
+    "path": "/locations",
+    "detail": "[PHOTO: the Gurgaon centre, open area or entrance | alt: Livance Gurgaon centre on NH-8]"
+  },
+  {
+    "path": "/meeting-rooms",
+    "detail": "[CONFIRM: add \"+ 18% GST\" if it applies]"
+  },
+  {
+    "path": "/meeting-rooms",
+    "detail": "[PHOTO: a meeting room set for a meeting, table, chairs and screen, no people | alt: Meeting room at a Livance centre]"
+  },
+  {
+    "path": "/meeting-rooms",
+    "detail": "[CONFIRM: is the price per seat booked or per seat in the room? Any minimum booking]"
+  },
+  {
+    "path": "/meeting-rooms",
+    "detail": "[CONFIRM: rooms and how many people each holds]"
+  },
+  {
+    "path": "/meeting-rooms",
+    "detail": "[CONFIRM: rooms and how many people each holds]"
+  },
+  {
+    "path": "/meeting-rooms",
+    "detail": "[CONFIRM: what's in the rooms, for example screen, whiteboard, video call setup, refreshments]"
+  },
+  {
+    "path": "/meeting-rooms",
+    "detail": "[CONFIRM: how many hours are included]"
+  },
+  {
+    "path": "/meeting-rooms",
+    "detail": "[CONFIRM: same rate for virtual office clients]"
+  },
+  {
+    "path": "/meeting-rooms",
+    "detail": "[CONFIRM: how payment is taken]"
+  },
+  {
+    "path": "/day-pass",
+    "detail": "[CONFIRM: add \"+ 18% GST\" if it applies]"
+  },
+  {
+    "path": "/day-pass",
+    "detail": "[PHOTO: one person working at a desk near a window, seen from behind or the side | alt: Working on a day pass at a Livance centre]"
+  },
+  {
+    "path": "/day-pass",
+    "detail": "[CONFIRM: what a day pass includes, for example internet, pantry, power backup]"
+  },
+  {
+    "path": "/day-pass",
+    "detail": "[CONFIRM: how payment is taken, and whether walk-ins are welcome]"
+  },
+  {
+    "path": "/day-pass",
+    "detail": "[CONFIRM: any multi-day or monthly pass options]"
+  },
+  {
+    "path": "/gallery",
+    "detail": "[PHOTO: wide shot of the open seating area, daylight | alt: Open seating area at Livance Delhi centre]"
+  },
+  {
+    "path": "/gallery",
+    "detail": "[PHOTO: a row of dedicated desks | alt: Dedicated desks at Livance Delhi]"
+  },
+  {
+    "path": "/gallery",
+    "detail": "[PHOTO: a private cabin with desks for a team | alt: Private team cabin at Livance Delhi]"
+  },
+  {
+    "path": "/gallery",
+    "detail": "[PHOTO: a meeting room, table and screen | alt: Meeting room at Livance Delhi]"
+  },
+  {
+    "path": "/gallery",
+    "detail": "[PHOTO: the pantry | alt: Pantry at Livance Delhi]"
+  },
+  {
+    "path": "/gallery",
+    "detail": "[PHOTO: reception and the Livance name | alt: Reception at Livance Delhi centre]"
+  },
+  {
+    "path": "/gallery",
+    "detail": "[PHOTO: the building entrance on 100 Feet Road | alt: Building entrance of Livance Delhi in Ghitorni]"
+  },
+  {
+    "path": "/gallery",
+    "detail": "[PHOTO: wide shot of the open seating area, daylight | alt: Open seating area at Livance Gurgaon centre]"
+  },
+  {
+    "path": "/gallery",
+    "detail": "[PHOTO: a row of dedicated desks | alt: Dedicated desks at Livance Gurgaon]"
+  },
+  {
+    "path": "/gallery",
+    "detail": "[PHOTO: a private cabin with desks for a team | alt: Private team cabin at Livance Gurgaon]"
+  },
+  {
+    "path": "/gallery",
+    "detail": "[PHOTO: a meeting room, table and screen | alt: Meeting room at Livance Gurgaon]"
+  },
+  {
+    "path": "/gallery",
+    "detail": "[PHOTO: the pantry | alt: Pantry at Livance Gurgaon]"
+  },
+  {
+    "path": "/gallery",
+    "detail": "[PHOTO: reception and the Livance name | alt: Reception at Livance Gurgaon centre]"
+  },
+  {
+    "path": "/gallery",
+    "detail": "[PHOTO: the entrance of Enkay Tower A | alt: Enkay Tower A entrance, home of Livance Gurgaon]"
+  },
+  {
+    "path": "/privacy-policy",
+    "detail": "[CONFIRM: the policy text, written by a legal adviser to the outline below, including India's Digital Personal Data Protection Act]"
+  },
+  {
+    "path": "/privacy-policy",
+    "detail": "[CONFIRM: date]"
+  },
+  {
+    "path": "/privacy-policy",
+    "detail": "[CONFIRM: entity and contact. The current site's Terms name Livance Management Private Limited and support@livance.co.in]"
+  },
+  {
+    "path": "/privacy-policy",
+    "detail": "[CONFIRM: list]"
+  },
+  {
+    "path": "/privacy-policy",
+    "detail": "[CONFIRM]"
+  },
+  {
+    "path": "/privacy-policy",
+    "detail": "[CONFIRM]"
+  },
+  {
+    "path": "/privacy-policy",
+    "detail": "[CONFIRM]"
+  },
+  {
+    "path": "/privacy-policy",
+    "detail": "[CONFIRM]"
+  },
+  {
+    "path": "/privacy-policy",
+    "detail": "[CONFIRM: privacy contact email]"
+  },
+  {
+    "path": "/terms",
+    "detail": "[CONFIRM: effective date]"
+  },
+  {
+    "path": "/terms",
+    "detail": "[CONFIRM: carry over the current Terms text word for word, with the changes listed in section 5]"
+  },
+  {
+    "path": "/refund-policy",
+    "detail": "[CONFIRM: carry over the current Refund Policy text word for word, with the changes listed in section 5]"
+  },
+  {
+    "path": "/private-cabins",
+    "detail": "[PHOTO: a glass-walled private cabin with desks for a small team, door closed, no faces | alt: Private cabin for a team at a Livance coworking centre]"
+  },
+  {
+    "path": "/private-cabins",
+    "detail": "[CONFIRM: how many people fit in a cabin, the smallest and largest cabins, and how many cabins each centre has]"
+  },
+  {
+    "path": "/private-cabins",
+    "detail": "[PHOTO: a team area with one glass cabin and open dedicated seats beside it | alt: Team area with a private cabin and dedicated seats at Livance]"
+  },
+  {
+    "path": "/private-cabins",
+    "detail": "[CONFIRM: is 5 seats a fixed cabin size or the minimum charge for any cabin]"
+  },
+  {
+    "path": "/private-cabins",
+    "detail": "[CONFIRM: add \"+ 18% GST\" if it applies; whether the first month is paid with the deposit]"
+  },
+  {
+    "path": "/private-cabins",
+    "detail": "[CONFIRM: notice period, renewal terms and when the deposit is refunded]"
+  },
+  {
+    "path": "/private-cabins",
+    "detail": "[CONFIRM: can a team add seats or a cabin mid-term, and on what terms]"
+  },
+  {
+    "path": "/private-cabins",
+    "detail": "[TESTIMONIAL: one written testimonial from a team using a cabin, word for word, no company name. Waiting for the texts.]"
+  },
+  {
+    "path": "/private-cabins",
+    "detail": "[CONFIRM: cabin sizes]"
+  },
+  {
+    "path": "/virtual-office/gurgaon",
+    "detail": "[CONFIRM: check all three plans are offered at Gurgaon]"
+  },
+  {
+    "path": "/virtual-office/gurgaon",
+    "detail": "[PHOTO: the Enkay Tower A entrance or the Gurgaon reception with the Livance name visible | alt: Livance Gurgaon centre, Enkay Tower A on NH-8]"
+  },
+  {
+    "path": "/virtual-office/gurgaon",
+    "detail": "[CONFIRM: add \"+ 18% GST\" if it applies]"
+  },
+  {
+    "path": "/virtual-office/gurgaon",
+    "detail": "[CONFIRM: what this support covers]"
+  },
+  {
+    "path": "/virtual-office/gurgaon",
+    "detail": "[CONFIRM: the checklist buyers must provide]"
+  },
+  {
+    "path": "/virtual-office/delhi",
+    "detail": "[CONFIRM: check all three plans are offered at Delhi]"
+  },
+  {
+    "path": "/virtual-office/delhi",
+    "detail": "[PHOTO: the Delhi building entrance or reception with the Livance name visible | alt: Livance Delhi centre in Ghitorni, New Delhi]"
+  },
+  {
+    "path": "/virtual-office/delhi",
+    "detail": "[CONFIRM: add \"+ 18% GST\" if it applies]"
+  },
+  {
+    "path": "/virtual-office/delhi",
+    "detail": "[CONFIRM: what this support covers]"
+  },
+  {
+    "path": "/virtual-office/delhi",
+    "detail": "[CONFIRM: the checklist buyers must provide]"
+  },
+  {
+    "path": "/virtual-office/business-address",
+    "detail": "[CONFIRM: add \"+ 18% GST\" if it applies]"
+  },
+  {
+    "path": "/virtual-office/business-address",
+    "detail": "[PHOTO: the reception desk receiving post and parcels, no names or labels readable | alt: Mail and couriers received at a Livance reception]"
+  },
+  {
+    "path": "/virtual-office/business-address",
+    "detail": "[CONFIRM: how customers are told mail has arrived, whether mail is forwarded or collected, and any limits on volume]"
+  },
+  {
+    "path": "/virtual-office/business-address",
+    "detail": "[CONFIRM: does the business address plan include any documents, and can it be used for any registration]"
+  },
+  {
+    "path": "/virtual-office/business-address",
+    "detail": "[CONFIRM: what documents this plan needs]"
+  },
+  {
+    "path": "/virtual-office/business-address",
+    "detail": "[CONFIRM: add \"+ 18% GST\" if it applies]"
+  },
+  {
+    "path": "/virtual-office/business-address",
+    "detail": "[CONFIRM: notification, forwarding and collection]"
+  },
+  {
+    "path": "/hot-desks",
+    "detail": "[CONFIRM: minimum term and deposit for a hot desk]"
+  },
+  {
+    "path": "/hot-desks",
+    "detail": "[PHOTO: one person working at an open desk in the shared area, seen from behind or the side | alt: Hot desk in the shared area at a Livance centre]"
+  },
+  {
+    "path": "/hot-desks",
+    "detail": "[CONFIRM: how a hot desk differs from a dedicated seat. For example: any free desk each day vs the same desk kept for you; storage; meeting room access; term and deposit]"
+  },
+  {
+    "path": "/hot-desks",
+    "detail": "[CONFIRM]"
+  },
+  {
+    "path": "/hot-desks",
+    "detail": "[CONFIRM]"
+  },
+  {
+    "path": "/hot-desks",
+    "detail": "[CONFIRM]"
+  },
+  {
+    "path": "/hot-desks",
+    "detail": "[CONFIRM: what a hot desk includes, for example high-speed internet, power backup, housekeeping, pantry, meeting room access]"
+  },
+  {
+    "path": "/hot-desks",
+    "detail": "[CONFIRM: how soon a hot desk can start, and how payment works]"
+  },
+  {
+    "path": "/hot-desks",
+    "detail": "[CONFIRM: minimum term and deposit]"
+  },
+  {
+    "path": "/hot-desks",
+    "detail": "[CONFIRM: the difference]"
+  },
+  {
+    "path": "/managed-office",
+    "detail": "[PHOTO: a private, fully set-up office for a team with desks, a cabin and a meeting room, no faces | alt: Private managed office set up by Livance]"
+  },
+  {
+    "path": "/managed-office",
+    "detail": "[CONFIRM: what Livance handles in setup, for example furniture, internet, power backup, branding]"
+  },
+  {
+    "path": "/managed-office",
+    "detail": "[CONFIRM: what Livance runs day to day, for example housekeeping, maintenance, pantry, reception]"
+  },
+  {
+    "path": "/managed-office",
+    "detail": "[CONFIRM: where a managed office can be: inside a Livance centre, in a separate building Livance finds, or both]"
+  },
+  {
+    "path": "/managed-office",
+    "detail": "[CONFIRM: minimum team size for a managed office]"
+  },
+  {
+    "path": "/managed-office",
+    "detail": "[CONFIRM: what the proposal includes]"
+  },
+  {
+    "path": "/managed-office",
+    "detail": "[CONFIRM: usual time from agreement to move-in]"
+  },
+  {
+    "path": "/managed-office",
+    "detail": "[CONFIRM: pricing basis (per seat or per office), minimum term and deposit]"
+  },
+  {
+    "path": "/managed-office",
+    "detail": "[CONFIRM: pricing basis]"
+  },
+  {
+    "path": "/managed-office",
+    "detail": "[CONFIRM]"
+  },
+  {
+    "path": "/managed-office",
+    "detail": "[CONFIRM: in a Livance centre, elsewhere, or both]"
+  },
+  {
+    "path": "/managed-office",
+    "detail": "[CONFIRM]"
+  },
+  {
+    "path": "/about",
+    "detail": "[PHOTO: the Livance team at a centre (with consent), or the reception with the Livance name visible | alt: The Livance team at a Livance centre]"
+  },
+  {
+    "path": "/about",
+    "detail": "[CONFIRM: the owner's own words, two or three short paragraphs: why Livance started, when, and what they want customers to feel. Optional, but it is the most trusted part of an About page]"
+  },
+  {
+    "path": "/about",
+    "detail": "[CONFIRM: year founded and the legal entity name. The current site's Terms name Livance Management Private Limited]"
+  },
+  {
+    "path": "/about",
+    "detail": "[CONFIRM: any other numbers Livance is happy to share, for example companies served or seats]"
+  },
+  {
+    "path": "/about",
+    "detail": "[TESTIMONIAL: one written testimonial, word for word, no company name. Waiting for the texts.]"
+  },
+  {
+    "path": "/testimonials",
+    "detail": "[TESTIMONIAL: dedicated seat customer, word for word, with its credit, no company name]"
+  },
+  {
+    "path": "/testimonials",
+    "detail": "[TESTIMONIAL: team using a private cabin, word for word, with its credit, no company name]"
+  },
+  {
+    "path": "/testimonials",
+    "detail": "[TESTIMONIAL: a third workspace customer, if available]"
+  },
+  {
+    "path": "/testimonials",
+    "detail": "[TESTIMONIAL: virtual office for company registration customer, word for word, no company name]"
+  },
+  {
+    "path": "/testimonials",
+    "detail": "[TESTIMONIAL: virtual office for GST registration customer, word for word, no company name]"
+  },
+  {
+    "path": "/testimonials",
+    "detail": "[TESTIMONIAL: day pass or meeting room customer, if available]"
+  },
+  {
+    "path": "/testimonials",
+    "detail": "[GOOGLE REVIEWS: live reviews from the Delhi centre's Google listing]"
+  },
+  {
+    "path": "/testimonials",
+    "detail": "[GOOGLE REVIEWS: live reviews from the Gurgaon centre's Google listing]"
+  }
+]

@@ -1,0 +1,2 @@
+import {missing,setupMessage} from '../server/env.js';
+if(missing.length){console.error(setupMessage());process.exitCode=1;}else{console.log('Supabase variables present (values hidden).');if(!process.env.RAZORPAY_KEY_ID?.startsWith('rzp_live_')||!process.env.RAZORPAY_KEY_SECRET)console.warn('Razorpay live keys are not configured.');else console.log('Razorpay live key variables present.');console.log('This is a configuration check only, not a live database or payment test.');}

@@ -1,0 +1,25 @@
+#,Page,URL,Priority,Change,Menu group,Status
+1,Home,/,P0,Improved,Home,Ready to build
+2,Virtual Office for Company Registration,/virtual-office/company-registration,P0,New,Virtual Office,Ready to build
+3,Gurgaon centre,/locations/nh-8,P0,Improved,Locations,Ready to build
+4,Delhi centre,/locations/ghitorni,P0,Improved,Locations,Ready to build
+5,Dedicated Seats,/dedicated-seats,P0,Improved,Workspaces,Ready to build
+6,Virtual Office overview,/virtual-office,P0,Improved,Virtual Office,Ready to build
+7,Virtual Office for GST Registration,/virtual-office/gst-registration,P0,New,Virtual Office,Ready to build
+8,Contact and enquiry form,/contact,P0,Improved,Footer and utility,Ready to build
+9,Workspaces overview,/workspaces,P0,New,Workspaces,Ready to build
+10,Locations overview,/locations,P0,Improved,Locations,Ready to build
+11,Meeting Rooms,/meeting-rooms,P0,Improved,Workspaces,Ready to build
+12,Day Pass,/day-pass,P0,Improved,Workspaces,Ready to build
+13,Gallery,/gallery,P0,Improved,Gallery,Ready to build
+14,Privacy Policy,/privacy-policy,P0,New,Footer and utility,Ready to build
+15,Terms,/terms,P0,Kept,Footer and utility,Ready to build
+16,Refund Policy,/refund-policy,P0,Kept,Footer and utility,Ready to build
+17,Private Cabins and Team Offices,/private-cabins,P1,New,Workspaces,Ready to build
+18,Virtual Office in Gurgaon,/virtual-office/gurgaon,P1,New,Virtual Office,Ready to build
+19,Virtual Office in Delhi,/virtual-office/delhi,P1,New,Virtual Office,Ready to build
+20,Business and Mailing Address,/virtual-office/business-address,P1,New,Virtual Office,Ready to build
+21,Hot Desks,/hot-desks,P1,New,Workspaces,Ready to build
+22,Managed Office,/managed-office,P1,New,Workspaces,Ready to build
+23,About,/about,P1,New,Footer and utility,Ready to build
+24,Testimonials,/testimonials,P2,New,Footer and utility,Ready to build

@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {Script} from 'node:vm';
+import {resolveSupabaseEnv,missingSupabase,isPrivateKey} from '../server/env-values.js';
+const url='https://example.supabase.co',anon='sb_publishable_example',service='sb_secret_example';
+assert.deepEqual(resolveSupabaseEnv({SUPABASE_URL:url,SUPABASE_ANON_KEY:anon,SUPABASE_SERVICE_ROLE_KEY:service}),{url,anon,service});
+assert.deepEqual(resolveSupabaseEnv({SUPABASE_URL:'',VITE_SUPABASE_URL:url,VITE_SUPABASE_PUBLISHABLE_KEY:anon,SUPABASE_SECRET_KEY:service}),{url,anon,service});
+assert.deepEqual(missingSupabase({SUPABASE_URL:url,SUPABASE_PUBLISHABLE_KEY:anon,SUPABASE_SECRET_KEY:service}),[]);
+assert.equal(missingSupabase({}).length,3);assert(isPrivateKey(service));assert(isPrivateKey('a.'+Buffer.from('{"role":"service_role"}').toString('base64url')+'.b'));assert(missingSupabase({SUPABASE_URL:url,SUPABASE_ANON_KEY:service,SUPABASE_SERVICE_ROLE_KEY:service}).includes('SUPABASE_ANON_KEY'));
+const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');const html=read('client/public/reference/livance-public.html');for(const m of html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g))new Script(m[1]);assert(html.includes('password-visibility.js'));assert(html.includes("$('#a-form').addEventListener('submit'"));assert(html.includes("f.dataset.recovery==='true'"));assert(!html.includes('BRIDGE.submitBooking({'));assert(read('client/src/crm.jsx').includes('Passwords do not match.'));assert(read('client/public/site/password-visibility.js').includes("toggle.type='button'"));assert(!read('sql/SETUP_ALL.sql').includes('\uFEFF'));console.log('PASS: env aliases, private-key detection, required fields, auth markup and script syntax, no unpaid booking fallback, BOM-free SQL.');

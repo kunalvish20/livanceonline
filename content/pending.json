@@ -1,0 +1,812 @@
+[
+  {
+    "id": "site-1",
+    "path": "site-wide",
+    "detail": "GST line under day pass, meeting room and virtual office prices: confirm whether 18% GST is added, and any other charges.",
+    "status": "pending"
+  },
+  {
+    "id": "site-2",
+    "path": "site-wide",
+    "detail": "Public enquiry email, and whether the Delhi number takes WhatsApp (the Gurgaon number does).",
+    "status": "pending"
+  },
+  {
+    "id": "site-3",
+    "path": "site-wide",
+    "detail": "Photo set for each centre.",
+    "status": "pending"
+  },
+  {
+    "id": "site-4",
+    "path": "site-wide",
+    "detail": "Written testimonials and how each one is credited.",
+    "status": "pending"
+  },
+  {
+    "id": "site-5",
+    "path": "site-wide",
+    "detail": "Analytics access before launch (Search Console access was added on 30 Nov).",
+    "status": "pending"
+  },
+  {
+    "id": "01-01",
+    "path": "/",
+    "detail": "Legal entity name for the Organization markup.",
+    "status": "pending"
+  },
+  {
+    "id": "01-02",
+    "path": "/",
+    "detail": "Two written testimonials (one virtual office, one dedicated seat).",
+    "status": "pending"
+  },
+  {
+    "id": "01-03",
+    "path": "/",
+    "detail": "Photos (hero and one per centre).",
+    "status": "pending"
+  },
+  {
+    "id": "01-04",
+    "path": "/",
+    "detail": "Link each centre's Google listing to the live reviews display.",
+    "status": "pending"
+  },
+  {
+    "id": "02-01",
+    "path": "/virtual-office/company-registration",
+    "detail": "What the GST-officer support covers.",
+    "status": "pending"
+  },
+  {
+    "id": "02-02",
+    "path": "/virtual-office/company-registration",
+    "detail": "The document checklist buyers must provide.",
+    "status": "pending"
+  },
+  {
+    "id": "02-03",
+    "path": "/virtual-office/company-registration",
+    "detail": "Renewal price and how renewal works.",
+    "status": "pending"
+  },
+  {
+    "id": "02-04",
+    "path": "/virtual-office/company-registration",
+    "detail": "Day pass and meeting room rates for virtual office clients.",
+    "status": "pending"
+  },
+  {
+    "id": "02-05",
+    "path": "/virtual-office/company-registration",
+    "detail": "One written virtual office testimonial, with its credit.",
+    "status": "pending"
+  },
+  {
+    "id": "03-01",
+    "path": "/locations/nh-8",
+    "detail": "\"+ 18% GST\" wording on day pass and meeting room prices, if it applies.",
+    "status": "pending"
+  },
+  {
+    "id": "03-02",
+    "path": "/locations/nh-8",
+    "detail": "Nearest metro, distance and parking.",
+    "status": "pending"
+  },
+  {
+    "id": "03-03",
+    "path": "/locations/nh-8",
+    "detail": "How much meeting room use the seat price includes.",
+    "status": "pending"
+  },
+  {
+    "id": "03-04",
+    "path": "/locations/nh-8",
+    "detail": "Cabin sizes and count; meeting room sizes.",
+    "status": "pending"
+  },
+  {
+    "id": "03-05",
+    "path": "/locations/nh-8",
+    "detail": "Hot desk: difference from a dedicated seat, lock-in and deposit.",
+    "status": "pending"
+  },
+  {
+    "id": "03-06",
+    "path": "/locations/nh-8",
+    "detail": "After the 12 months: notice, renewal, deposit refund.",
+    "status": "pending"
+  },
+  {
+    "id": "03-07",
+    "path": "/locations/nh-8",
+    "detail": "Any extra charges.",
+    "status": "pending"
+  },
+  {
+    "id": "03-08",
+    "path": "/locations/nh-8",
+    "detail": "Photos of this centre.",
+    "status": "pending"
+  },
+  {
+    "id": "04-01",
+    "path": "/locations/ghitorni",
+    "detail": "\"+ 18% GST\" wording on prices, if it applies.",
+    "status": "pending"
+  },
+  {
+    "id": "04-02",
+    "path": "/locations/ghitorni",
+    "detail": "Walking distance from Ghitorni metro, which exit, and parking.",
+    "status": "pending"
+  },
+  {
+    "id": "04-03",
+    "path": "/locations/ghitorni",
+    "detail": "How much meeting room use the seat price includes.",
+    "status": "pending"
+  },
+  {
+    "id": "04-04",
+    "path": "/locations/ghitorni",
+    "detail": "Cabin sizes and count, meeting room sizes, total seats at the Delhi centre.",
+    "status": "pending"
+  },
+  {
+    "id": "04-05",
+    "path": "/locations/ghitorni",
+    "detail": "Hot desk: difference from a dedicated seat, lock-in and deposit.",
+    "status": "pending"
+  },
+  {
+    "id": "04-06",
+    "path": "/locations/ghitorni",
+    "detail": "After the 12 months: notice, renewal, deposit refund.",
+    "status": "pending"
+  },
+  {
+    "id": "04-07",
+    "path": "/locations/ghitorni",
+    "detail": "Any extra charges.",
+    "status": "pending"
+  },
+  {
+    "id": "04-08",
+    "path": "/locations/ghitorni",
+    "detail": "Photos of this centre.",
+    "status": "pending"
+  },
+  {
+    "id": "05-01",
+    "path": "/dedicated-seats",
+    "detail": "\"+ 18% GST\" wording in the written price, if it applies.",
+    "status": "pending"
+  },
+  {
+    "id": "05-02",
+    "path": "/dedicated-seats",
+    "detail": "Whether the first month's rent is paid with the deposit.",
+    "status": "pending"
+  },
+  {
+    "id": "05-03",
+    "path": "/dedicated-seats",
+    "detail": "How many meeting room hours a seat includes.",
+    "status": "pending"
+  },
+  {
+    "id": "05-04",
+    "path": "/dedicated-seats",
+    "detail": "Anything not included that buyers ask about (printing, parking, after-hours access).",
+    "status": "pending"
+  },
+  {
+    "id": "05-05",
+    "path": "/dedicated-seats",
+    "detail": "Any extra charges beyond rent and GST.",
+    "status": "pending"
+  },
+  {
+    "id": "05-06",
+    "path": "/dedicated-seats",
+    "detail": "After the 12 months: notice, renewal and deposit refund.",
+    "status": "pending"
+  },
+  {
+    "id": "05-07",
+    "path": "/dedicated-seats",
+    "detail": "How a dedicated seat differs from a hot desk.",
+    "status": "pending"
+  },
+  {
+    "id": "05-08",
+    "path": "/dedicated-seats",
+    "detail": "One dedicated seat testimonial.",
+    "status": "pending"
+  },
+  {
+    "id": "05-09",
+    "path": "/dedicated-seats",
+    "detail": "Photos (desk row, team area with cabin).",
+    "status": "pending"
+  },
+  {
+    "id": "06-01",
+    "path": "/virtual-office",
+    "detail": "\"+ 18% GST\" wording on the business address price, if it applies.",
+    "status": "pending"
+  },
+  {
+    "id": "06-02",
+    "path": "/virtual-office",
+    "detail": "Documents included with the business address plan, if any.",
+    "status": "pending"
+  },
+  {
+    "id": "06-03",
+    "path": "/virtual-office",
+    "detail": "Mail and courier handling on the two registration plans.",
+    "status": "pending"
+  },
+  {
+    "id": "06-04",
+    "path": "/virtual-office",
+    "detail": "What the GST-officer support covers.",
+    "status": "pending"
+  },
+  {
+    "id": "06-05",
+    "path": "/virtual-office",
+    "detail": "The document checklist buyers must provide.",
+    "status": "pending"
+  },
+  {
+    "id": "06-06",
+    "path": "/virtual-office",
+    "detail": "Renewal price.",
+    "status": "pending"
+  },
+  {
+    "id": "06-07",
+    "path": "/virtual-office",
+    "detail": "One written virtual office testimonial.",
+    "status": "pending"
+  },
+  {
+    "id": "06-08",
+    "path": "/virtual-office",
+    "detail": "Reception photo.",
+    "status": "pending"
+  },
+  {
+    "id": "07-01",
+    "path": "/virtual-office/gst-registration",
+    "detail": "What the GST-officer support covers in a visit or query.",
+    "status": "pending"
+  },
+  {
+    "id": "07-02",
+    "path": "/virtual-office/gst-registration",
+    "detail": "The document checklist.",
+    "status": "pending"
+  },
+  {
+    "id": "07-03",
+    "path": "/virtual-office/gst-registration",
+    "detail": "Renewal price.",
+    "status": "pending"
+  },
+  {
+    "id": "07-04",
+    "path": "/virtual-office/gst-registration",
+    "detail": "What happens to the fee if registration is refused.",
+    "status": "pending"
+  },
+  {
+    "id": "07-05",
+    "path": "/virtual-office/gst-registration",
+    "detail": "One GST registration testimonial.",
+    "status": "pending"
+  },
+  {
+    "id": "07-06",
+    "path": "/virtual-office/gst-registration",
+    "detail": "The page does not explain why the address is accepted for GST; keep it that way unless official rules are added.",
+    "status": "pending"
+  },
+  {
+    "id": "08-01",
+    "path": "/contact",
+    "detail": "Public enquiry email.",
+    "status": "pending"
+  },
+  {
+    "id": "08-02",
+    "path": "/contact",
+    "detail": "Line under the form, matched to the privacy policy text.",
+    "status": "pending"
+  },
+  {
+    "id": "09-01",
+    "path": "/workspaces",
+    "detail": "\"+ 18% GST\" wording on day pass and meeting room prices, if it applies.",
+    "status": "pending"
+  },
+  {
+    "id": "09-02",
+    "path": "/workspaces",
+    "detail": "Hot desk: difference from a dedicated seat, lock-in and deposit.",
+    "status": "pending"
+  },
+  {
+    "id": "09-03",
+    "path": "/workspaces",
+    "detail": "Managed office: where, minimum size, pricing basis, term and deposit.",
+    "status": "pending"
+  },
+  {
+    "id": "09-04",
+    "path": "/workspaces",
+    "detail": "Hero photo.",
+    "status": "pending"
+  },
+  {
+    "id": "10-01",
+    "path": "/locations",
+    "detail": "Photo of each centre.",
+    "status": "pending"
+  },
+  {
+    "id": "11-01",
+    "path": "/meeting-rooms",
+    "detail": "\"+ 18% GST\" wording, if it applies, and any minimum booking.",
+    "status": "pending"
+  },
+  {
+    "id": "11-02",
+    "path": "/meeting-rooms",
+    "detail": "Rooms at each centre, sizes and capacity.",
+    "status": "pending"
+  },
+  {
+    "id": "11-03",
+    "path": "/meeting-rooms",
+    "detail": "What's in the rooms (screen, whiteboard, video call setup).",
+    "status": "pending"
+  },
+  {
+    "id": "11-04",
+    "path": "/meeting-rooms",
+    "detail": "Hours of meeting room use included with a dedicated seat.",
+    "status": "pending"
+  },
+  {
+    "id": "11-05",
+    "path": "/meeting-rooms",
+    "detail": "Rate for virtual office clients.",
+    "status": "pending"
+  },
+  {
+    "id": "11-06",
+    "path": "/meeting-rooms",
+    "detail": "How payment is taken.",
+    "status": "pending"
+  },
+  {
+    "id": "11-07",
+    "path": "/meeting-rooms",
+    "detail": "Meeting room photos.",
+    "status": "pending"
+  },
+  {
+    "id": "12-01",
+    "path": "/day-pass",
+    "detail": "\"+ 18% GST\" wording on the day pass, if it applies.",
+    "status": "pending"
+  },
+  {
+    "id": "12-02",
+    "path": "/day-pass",
+    "detail": "What a day pass includes.",
+    "status": "pending"
+  },
+  {
+    "id": "12-03",
+    "path": "/day-pass",
+    "detail": "How payment is taken, and walk-in policy.",
+    "status": "pending"
+  },
+  {
+    "id": "12-04",
+    "path": "/day-pass",
+    "detail": "Any multi-day pass options.",
+    "status": "pending"
+  },
+  {
+    "id": "12-05",
+    "path": "/day-pass",
+    "detail": "Photo.",
+    "status": "pending"
+  },
+  {
+    "id": "13-01",
+    "path": "/gallery",
+    "detail": "The photo set for each centre.",
+    "status": "pending"
+  },
+  {
+    "id": "13-02",
+    "path": "/gallery",
+    "detail": "Check no photo shows customers' faces (without consent), names, logos or screens.",
+    "status": "pending"
+  },
+  {
+    "id": "13-03",
+    "path": "/gallery",
+    "detail": "Gurgaon pantry and cabin shots, if both exist there.",
+    "status": "pending"
+  },
+  {
+    "id": "14-01",
+    "path": "/privacy-policy",
+    "detail": "The policy text from a legal adviser, covering the Digital Personal Data Protection Act.",
+    "status": "pending"
+  },
+  {
+    "id": "14-02",
+    "path": "/privacy-policy",
+    "detail": "Legal entity name and privacy contact.",
+    "status": "pending"
+  },
+  {
+    "id": "14-03",
+    "path": "/privacy-policy",
+    "detail": "How long KYC documents are kept; who data is shared with; cookie and analytics approach.",
+    "status": "pending"
+  },
+  {
+    "id": "14-04",
+    "path": "/privacy-policy",
+    "detail": "Last updated date.",
+    "status": "pending"
+  },
+  {
+    "id": "15-01",
+    "path": "/terms",
+    "detail": "Dedicated seats, private cabins and team offices: add a 12-month minimum term (the current text says monthly or longer, with no minimum).",
+    "status": "pending"
+  },
+  {
+    "id": "15-02",
+    "path": "/terms",
+    "detail": "Security deposit: state 2 months' rent (the current text says a deposit \"may be required\").",
+    "status": "pending"
+  },
+  {
+    "id": "15-03",
+    "path": "/terms",
+    "detail": "Virtual office: one year minimum, paid upfront (the current text says \"typically\" yearly).",
+    "status": "pending"
+  },
+  {
+    "id": "15-04",
+    "path": "/terms",
+    "detail": "Fill in the effective date (the current page shows an unfilled placeholder).",
+    "status": "pending"
+  },
+  {
+    "id": "15-05",
+    "path": "/terms",
+    "detail": "Day pass start time: the centres open at 8 am (Delhi) and 9 am (Gurgaon), so say \"from the centre's opening time\" rather than one fixed time (the current Refund Policy says 9 am).",
+    "status": "pending"
+  },
+  {
+    "id": "15-06",
+    "path": "/terms",
+    "detail": "Keep the existing line that Livance does not guarantee GST or MCA approval.",
+    "status": "pending"
+  },
+  {
+    "id": "15-07",
+    "path": "/terms",
+    "detail": "Notice period, renewal and deposit refund after the 12 months: add when known.",
+    "status": "pending"
+  },
+  {
+    "id": "15-08",
+    "path": "/terms",
+    "detail": "Grievance officer: add the name if one is required.",
+    "status": "pending"
+  },
+  {
+    "id": "16-01",
+    "path": "/refund-policy",
+    "detail": "Use one starting point for the 60-day limit throughout (one section counts from payment or document sharing, the deduction table from the delivery date).",
+    "status": "pending"
+  },
+  {
+    "id": "16-02",
+    "path": "/refund-policy",
+    "detail": "Day pass start time: the centres open at 8 am (Delhi) and 9 am (Gurgaon), so say \"from the centre's opening time\" rather than one fixed time (the current text says 9 am).",
+    "status": "pending"
+  },
+  {
+    "id": "16-03",
+    "path": "/refund-policy",
+    "detail": "Dedicated seats, private cabins and team offices: add cancellation and deposit refund rules when known.",
+    "status": "pending"
+  },
+  {
+    "id": "17-01",
+    "path": "/private-cabins",
+    "detail": "\"+ 18% GST\" wording in the written price, if it applies.",
+    "status": "pending"
+  },
+  {
+    "id": "17-02",
+    "path": "/private-cabins",
+    "detail": "Cabin sizes: how many people fit, smallest and largest, how many per centre.",
+    "status": "pending"
+  },
+  {
+    "id": "17-03",
+    "path": "/private-cabins",
+    "detail": "Whether 5 seats is a fixed cabin size or the minimum charge.",
+    "status": "pending"
+  },
+  {
+    "id": "17-04",
+    "path": "/private-cabins",
+    "detail": "Cabin inclusions, if different from a dedicated seat.",
+    "status": "pending"
+  },
+  {
+    "id": "17-05",
+    "path": "/private-cabins",
+    "detail": "Whether the first month's rent is paid with the deposit.",
+    "status": "pending"
+  },
+  {
+    "id": "17-06",
+    "path": "/private-cabins",
+    "detail": "After the 12 months: notice, renewal and deposit refund.",
+    "status": "pending"
+  },
+  {
+    "id": "17-07",
+    "path": "/private-cabins",
+    "detail": "Adding seats or a cabin mid-term.",
+    "status": "pending"
+  },
+  {
+    "id": "17-08",
+    "path": "/private-cabins",
+    "detail": "One testimonial from a team using a cabin.",
+    "status": "pending"
+  },
+  {
+    "id": "17-09",
+    "path": "/private-cabins",
+    "detail": "Photos (cabin, team area).",
+    "status": "pending"
+  },
+  {
+    "id": "18-01",
+    "path": "/virtual-office/gurgaon",
+    "detail": "Check all three plans are offered at the Gurgaon address.",
+    "status": "pending"
+  },
+  {
+    "id": "18-02",
+    "path": "/virtual-office/gurgaon",
+    "detail": "\"+ 18% GST\" wording on the business address price, if it applies.",
+    "status": "pending"
+  },
+  {
+    "id": "18-03",
+    "path": "/virtual-office/gurgaon",
+    "detail": "What the GST-officer support covers.",
+    "status": "pending"
+  },
+  {
+    "id": "18-04",
+    "path": "/virtual-office/gurgaon",
+    "detail": "The document checklist buyers must provide.",
+    "status": "pending"
+  },
+  {
+    "id": "18-05",
+    "path": "/virtual-office/gurgaon",
+    "detail": "Preselect the Gurgaon centre in the checkout, if it supports it.",
+    "status": "pending"
+  },
+  {
+    "id": "18-06",
+    "path": "/virtual-office/gurgaon",
+    "detail": "Photo of the entrance or reception.",
+    "status": "pending"
+  },
+  {
+    "id": "19-01",
+    "path": "/virtual-office/delhi",
+    "detail": "Check all three plans are offered at the Delhi address.",
+    "status": "pending"
+  },
+  {
+    "id": "19-02",
+    "path": "/virtual-office/delhi",
+    "detail": "\"+ 18% GST\" wording on the business address price, if it applies.",
+    "status": "pending"
+  },
+  {
+    "id": "19-03",
+    "path": "/virtual-office/delhi",
+    "detail": "What the GST-officer support covers.",
+    "status": "pending"
+  },
+  {
+    "id": "19-04",
+    "path": "/virtual-office/delhi",
+    "detail": "The document checklist buyers must provide.",
+    "status": "pending"
+  },
+  {
+    "id": "19-05",
+    "path": "/virtual-office/delhi",
+    "detail": "Preselect the Delhi centre in the checkout, if it supports it.",
+    "status": "pending"
+  },
+  {
+    "id": "19-06",
+    "path": "/virtual-office/delhi",
+    "detail": "Photo of the entrance or reception.",
+    "status": "pending"
+  },
+  {
+    "id": "20-01",
+    "path": "/virtual-office/business-address",
+    "detail": "\"+ 18% GST\" wording on the ₹12,000, if it applies.",
+    "status": "pending"
+  },
+  {
+    "id": "20-02",
+    "path": "/virtual-office/business-address",
+    "detail": "Mail handling: how customers are told, forwarding or collection, any volume limits.",
+    "status": "pending"
+  },
+  {
+    "id": "20-03",
+    "path": "/virtual-office/business-address",
+    "detail": "Documents included, if any, and whether it can be used for any registration.",
+    "status": "pending"
+  },
+  {
+    "id": "20-04",
+    "path": "/virtual-office/business-address",
+    "detail": "What KYC this plan needs.",
+    "status": "pending"
+  },
+  {
+    "id": "20-05",
+    "path": "/virtual-office/business-address",
+    "detail": "Reception photo.",
+    "status": "pending"
+  },
+  {
+    "id": "21-01",
+    "path": "/hot-desks",
+    "detail": "Minimum term and deposit for a hot desk.",
+    "status": "pending"
+  },
+  {
+    "id": "21-02",
+    "path": "/hot-desks",
+    "detail": "How a hot desk differs from a dedicated seat at the same price.",
+    "status": "pending"
+  },
+  {
+    "id": "21-03",
+    "path": "/hot-desks",
+    "detail": "What a hot desk includes.",
+    "status": "pending"
+  },
+  {
+    "id": "21-04",
+    "path": "/hot-desks",
+    "detail": "How soon a hot desk can start, and how payment works.",
+    "status": "pending"
+  },
+  {
+    "id": "21-05",
+    "path": "/hot-desks",
+    "detail": "Photo.",
+    "status": "pending"
+  },
+  {
+    "id": "22-01",
+    "path": "/managed-office",
+    "detail": "Where a managed office can be (in a Livance centre, elsewhere, or both).",
+    "status": "pending"
+  },
+  {
+    "id": "22-02",
+    "path": "/managed-office",
+    "detail": "Minimum team size.",
+    "status": "pending"
+  },
+  {
+    "id": "22-03",
+    "path": "/managed-office",
+    "detail": "Pricing basis, minimum term and deposit.",
+    "status": "pending"
+  },
+  {
+    "id": "22-04",
+    "path": "/managed-office",
+    "detail": "What Livance handles in setup and day to day.",
+    "status": "pending"
+  },
+  {
+    "id": "22-05",
+    "path": "/managed-office",
+    "detail": "What the proposal includes, and usual time to move in.",
+    "status": "pending"
+  },
+  {
+    "id": "22-06",
+    "path": "/managed-office",
+    "detail": "Photo of a Livance-run private office.",
+    "status": "pending"
+  },
+  {
+    "id": "23-01",
+    "path": "/about",
+    "detail": "The owner's own \"why we started\" note (optional but recommended).",
+    "status": "pending"
+  },
+  {
+    "id": "23-02",
+    "path": "/about",
+    "detail": "Year founded and legal entity name.",
+    "status": "pending"
+  },
+  {
+    "id": "23-03",
+    "path": "/about",
+    "detail": "Any other company numbers to add.",
+    "status": "pending"
+  },
+  {
+    "id": "23-04",
+    "path": "/about",
+    "detail": "Team or reception photo (team only with consent).",
+    "status": "pending"
+  },
+  {
+    "id": "23-05",
+    "path": "/about",
+    "detail": "One testimonial.",
+    "status": "pending"
+  },
+  {
+    "id": "24-01",
+    "path": "/testimonials",
+    "detail": "The written testimonials, word for word, and which service each is about.",
+    "status": "pending"
+  },
+  {
+    "id": "24-02",
+    "path": "/testimonials",
+    "detail": "How each may be credited (first name and role, or anonymous), with the customer's consent.",
+    "status": "pending"
+  },
+  {
+    "id": "24-03",
+    "path": "/testimonials",
+    "detail": "Any photos of customers, only with written consent.",
+    "status": "pending"
+  }
+]

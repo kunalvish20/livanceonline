@@ -1,0 +1,20 @@
+
+> livance-v12-live@12.0.0 check
+> node tests/v6-check.mjs && node tests/v7-check.mjs && node tests/v8-check.mjs && node tests/v9-check.mjs && node tests/v9-api-check.mjs && node tests/v10-check.mjs && node tests/v11-check.mjs && node tests/v12-check.mjs
+
+PASS: 24 static pages, canonical/H1, original checkout controls, prices for 3 services, amount validation, signature verification, JS parsing, utility routes. No network or real payment used.
+PASS: document mapping, captured amount, refund representation, account-scoped query assertions, SDK warmup, BOM-free SQL, 24 branded pages. No live DB or payment was used.
+PASS: env aliases, private-key detection, required fields, auth markup and script syntax, no unpaid booking fallback, BOM-free SQL.
+[database] Availability: 42501
+[database] Catalogue: PGRST205
+PASS: stable IST dates, safe database error mapping, explicit access grants, member role, no embedded password, logged-out login isolation, disabled view transitions.
+[live] /session 401
+[database] Could not load member profile: 42501
+[live] /session 42501
+[database] Live availability unavailable: 42501
+[live] /availability 42501
+[live] /session 401
+PASS: Express/Supabase SDK fixture: session, anonymous guard, public catalogue, availability, profile and availability grant failure, expired token. No hosted database used.
+PASS: shared control stylesheet connected to all portal entry points, anchored picker spacing, mobile native fallback, accessible CRM labels.
+PASS: editorial generator and 24 routes, original checkout presentation scope, live CRM presentation, admin-authorized lead endpoint.
+PASS: fixed empty filter master options, legacy aliases, shared control source, additive schema, restored home hero and 24 SEO routes. No hosted SQL execution.

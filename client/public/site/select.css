@@ -1,0 +1,126 @@
+/* Livance shared form-control system: marketing, member portal and CRM.
+   Keep the actual HTML select (form values, validation, keyboard, React events).
+   Modern desktop browsers get a styled top-layer picker; touch/older browsers
+   retain the platform picker. No extra JS, focus traps or overlay clipping. */
+:root {
+  --lv-control-height: 52px;
+  --lv-control-compact: 44px;
+  --lv-control-radius: 10px;
+  --lv-control-gap: 16px;
+  --lv-picker-gap: 8px;
+  --lv-control-border: #cbd2df;
+  --lv-control-bg: #fff;
+  --lv-control-ink: #14213d;
+  --lv-control-muted: #667189;
+  --lv-control-accent: #bb541f;
+  --lv-control-tint: #faf0e7;
+  --lv-control-focus: #a94819;
+  --lv-picker-shadow: 0 12px 32px #14213d26, 0 2px 6px #14213d0d;
+  --lv-control-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28' fill='none'%3E%3Crect width='28' height='28' rx='7' fill='%23FAF0E7'/%3E%3Cpath d='m9.5 12 4.5 4.5 4.5-4.5' stroke='%23BB541F' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+html[data-theme="dark"] {
+  --lv-control-border: #48556b; --lv-control-bg: #202b3d;
+  --lv-control-ink: #f0f3f9; --lv-control-muted: #b7c2d4;
+  --lv-control-tint: #4a342b; --lv-control-accent: #ffb17f;
+  --lv-control-focus: #ffb17f;
+}
+/* Match form fields without touching radios, checkboxes, file inputs or hidden data. */
+:where(.field,.booking-fields,.enquiry-form,.adm,.crm-mode) :is(input:not([type=checkbox],[type=radio],[type=hidden],[type=file],[type=range],[type=color],[type=submit],[type=button]),textarea,select:not([multiple],[size])) {
+  box-sizing: border-box; min-width: 0; max-width: 100%;
+  border: 1px solid var(--lv-control-border); border-radius: var(--lv-control-radius);
+  background-color: var(--lv-control-bg); color: var(--lv-control-ink);
+}
+select:not([multiple],[size]) {
+  appearance: none; -webkit-appearance: none;
+  box-sizing: border-box; min-width: 0; max-width: 100%; width: 100%;
+  min-height: var(--lv-control-height); padding: 10px 46px 10px 14px;
+  padding-inline-end: 46px !important;
+  border: 1px solid var(--lv-control-border); border-radius: var(--lv-control-radius);
+  background: var(--lv-control-bg) var(--lv-control-arrow) no-repeat right 10px center / 28px 28px;
+  color: var(--lv-control-ink); font: inherit; font-weight: 550; line-height: 1.4;
+  box-shadow: none; cursor: pointer;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+select:not([multiple],[size]):hover:not(:disabled) { border-color: var(--lv-control-accent); }
+select:not([multiple],[size]):focus-visible,
+:where(.field,.booking-fields,.enquiry-form,.crm-mode) :is(input,textarea):focus-visible {
+  outline: 2px solid var(--lv-control-focus); outline-offset: 2px;
+}
+select:not([multiple],[size]):focus { border-color: var(--lv-control-accent); }
+select:not([multiple],[size]):required:invalid { color: var(--lv-control-muted); }
+select:not([multiple],[size]):disabled { opacity: .65; cursor: not-allowed; }
+.field.invalid select,select[aria-invalid=true] { border-color: #b42318; }
+select:not([multiple],[size]) :is(option,optgroup) { background: var(--lv-control-bg); color: var(--lv-control-ink); }
+/* Same height and consistent spacing in adjacent input rows. */
+.booking-fields { column-gap: var(--lv-control-gap); row-gap: 16px; }
+.booking-fields > *, .f2 > *, .room-row > * { min-width: 0; }
+.booking-fields label,.booking-date { gap: 8px; align-content: start; }
+.booking-fields select:not([multiple],[size]),.booking-fields input,.booking-fields .booking-date-trigger,.booking-fields .btn { height: var(--lv-control-height); min-height: var(--lv-control-height); }
+.booking-fields select:not([multiple],[size]) { padding-block: 0; }
+.booking-fields .booking-date-trigger { border-radius: var(--lv-control-radius); border-color: var(--lv-control-border); }
+.f2 { gap: var(--lv-control-gap); }
+.field { min-width: 0; align-content: start; }
+.enquiry-form label.field { display: block; }
+.enquiry-form label.field > :is(input,select,textarea) { display: block; width: 100%; margin-top: 8px; }
+.enquiry-form .field > :is(input,select),.adm .field > :is(input:not([type=checkbox],[type=radio],[type=hidden]),select) { min-height: var(--lv-control-height); }
+/* Compact table controls still meet a comfortable 44px target. */
+.crm-mode td select:not([multiple],[size]),.adm td select:not([multiple],[size]) { min-height: var(--lv-control-compact); min-width: 148px; padding-block: 8px; font-size: 13px; }
+.crm-mode td input:not([type=checkbox],[type=radio]),.crm-mode td button { min-height: var(--lv-control-compact); }
+.crm-mode label { gap: 8px; }
+.crm-mode label > :is(input:not([type=checkbox],[type=radio],[type=hidden]),select) { min-height: var(--lv-control-height); }
+/* Desktop only. Explicit anchor positioning and gap prevent the selected option
+   from covering the trigger; the top-layer picker can flip above near the edge. */
+@media (min-width: 641px) and (pointer: fine) {
+  @supports (appearance: base-select) {
+    select:not([multiple],[size]),select:not([multiple],[size])::picker(select) { appearance: base-select; }
+    select:not([multiple],[size]) { align-items: center; }
+    select:not([multiple],[size])::picker-icon { display: none; }
+    select:not([multiple],[size])::picker(select) {
+      position-area: block-end span-inline-end;
+      position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline;
+      inset: auto; margin: var(--lv-picker-gap) 0;
+      align-self: start; justify-self: start;
+      min-inline-size: anchor-size(width); max-inline-size: calc(100vw - 24px);
+      max-block-size: min(320px, 45dvh); overflow: auto; overscroll-behavior: contain;
+      padding: 6px; border: 1px solid var(--lv-control-border); border-radius: 12px;
+      background: var(--lv-control-bg); color: var(--lv-control-ink); box-shadow: var(--lv-picker-shadow);
+    }
+    select:not([multiple],[size]) option {
+      display: flex; align-items: center; gap: 8px; min-height: 44px;
+      padding: 10px 12px; border-radius: 7px; font-weight: 500; white-space: normal;
+      overflow-wrap: anywhere; cursor: pointer; outline-offset: -2px;
+    }
+    select:not([multiple],[size]) option + option { margin-top: 3px; }
+    select:not([multiple],[size]) option:is(:hover,:focus-visible,:checked) { background: var(--lv-control-tint); color: var(--lv-control-ink); }
+    select:not([multiple],[size]) option:checked { font-weight: 650; }
+    select:not([multiple],[size]) option:disabled { opacity: .55; cursor: not-allowed; }
+    select:not([multiple],[size]) option::checkmark { order: -1; color: var(--lv-control-accent); }
+  }
+}
+@media (max-width: 760px) {
+  :root { --lv-control-gap: 14px; }
+  .booking-fields { gap: 14px; }
+  .booking-fields > * { min-width: 0; }
+  .booking-fields :is(select,input,.booking-date-trigger) { font-size: 16px; }
+  .field :is(input,select,textarea), .crm-mode form :is(input,select,textarea) { font-size: 16px; }
+  .crm-mode .room-row { grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 12px; }
+  .crm-mode .room-row > * { min-width: 0; }
+  .crm-mode .room-row > :last-child { justify-self: stretch; }
+  .crm-mode .table-wrap { max-width: 100%; overscroll-behavior-inline: contain; }
+  .crm-mode .top nav { gap: 8px; }
+}
+@media (max-width: 480px) {
+  .booking-fields { grid-template-columns: minmax(0,1fr); }
+  .crm-mode .room-row { grid-template-columns: minmax(0,1fr); }
+}
+@media (prefers-reduced-motion: reduce) { select { transition: none; } }
+@media (forced-colors: active) { select:not([multiple],[size]) { appearance: auto; background-image: none; } }
+/* V12: browser-independent picker. The native select remains the form source of truth. */
+.lv-select-wrap,.lv-select-host{display:block;width:100%;min-width:0;position:relative;max-width:100%}
+select.lv-select-enhanced{position:absolute!important;width:1px!important;height:1px!important;min-width:0!important;min-height:0!important;padding:0!important;margin:0!important;opacity:0!important;clip-path:inset(50%);pointer-events:none;overflow:hidden;appearance:none!important}
+button.lv-select-trigger{width:100%;min-width:0;max-width:100%;min-height:var(--lv-control-height,48px);display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left;padding:9px 10px 9px 14px!important;border:1px solid var(--lv-control-border,#d5dbe4)!important;border-radius:var(--lv-control-radius,10px)!important;background:var(--lv-control-bg,#fff)!important;color:var(--lv-control-ink,#14213d)!important;font:inherit!important;font-weight:550!important;line-height:1.35!important;box-shadow:none!important;cursor:pointer;transform:none!important}
+button.lv-select-trigger:hover:not(:disabled),button.lv-select-trigger[aria-expanded=true]{border-color:var(--lv-control-accent,#c65c23)!important}button.lv-select-trigger:focus-visible{outline:2px solid var(--lv-control-focus,#c65c23)!important;outline-offset:2px}button.lv-select-trigger[aria-invalid=true]{border-color:#b42318!important}button.lv-select-trigger:disabled{opacity:.6;cursor:not-allowed}button.lv-select-trigger.is-placeholder{color:var(--lv-control-muted,#626d80)!important}.lv-select-value{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.lv-select-chevron{width:28px;height:28px;flex:0 0 28px;border-radius:7px;background:var(--lv-control-tint,#faefe6);display:grid;place-items:center}.lv-select-chevron:after{content:'';width:8px;height:8px;border-right:2px solid var(--lv-control-accent,#bb541f);border-bottom:2px solid var(--lv-control-accent,#bb541f);transform:translateY(-2px) rotate(45deg)}[aria-expanded=true]>.lv-select-chevron:after{transform:translateY(2px) rotate(225deg)}
+.lv-select-list{box-sizing:border-box;position:fixed!important;z-index:2147483000!important;overflow:auto;overscroll-behavior:contain;padding:6px;border:1px solid var(--lv-control-border,#d5dbe4);border-radius:12px;background:var(--lv-control-bg,#fff);color:var(--lv-control-ink,#14213d);box-shadow:0 12px 34px #14213d24;font:inherit;line-height:1.4;max-width:calc(100vw - 16px);scrollbar-width:thin;isolation:isolate}
+.lv-select-option{position:relative;min-height:44px;display:flex;align-items:center;padding:10px 12px 10px 34px;border-radius:7px;cursor:pointer;white-space:normal;overflow-wrap:anywhere;font-weight:500}.lv-select-option+.lv-select-option{margin-top:3px}.lv-select-option[aria-selected=true],.lv-select-option.is-active,.lv-select-option:hover{background:var(--lv-control-tint,#faefe6)}.lv-select-option[aria-selected=true]{font-weight:650}.lv-select-option[aria-selected=true]:before{content:'✓';position:absolute;left:12px;color:var(--lv-control-accent,#bb541f)}.lv-select-option[aria-disabled=true]{opacity:.48;cursor:not-allowed}.lv-select-option.is-active{outline:1px solid var(--lv-control-accent,#bb541f);outline-offset:-1px}
+.crm-mode td .lv-select-wrap{min-width:148px}.crm-mode .bulk-bar .lv-select-wrap{width:auto;min-width:180px;flex:0 1 260px}.booking-fields .lv-select-trigger{height:var(--lv-control-height,48px)}.enquiry-form .field>.lv-select-host{margin-top:8px}
+@media(max-width:760px){button.lv-select-trigger{font-size:16px!important}.lv-select-option{min-height:48px}.crm-mode .bulk-bar .lv-select-wrap{flex:1 1 180px}}

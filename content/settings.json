@@ -1,0 +1,72 @@
+{
+  "domain": "https://livance.co.in",
+  "prices": {
+    "company": 15000,
+    "gst": 12000,
+    "address": 12000,
+    "day": 500,
+    "meeting": 100,
+    "tax": 18
+  },
+  "centres": {
+    "delhi": {
+      "name": "Delhi (Ghitorni)",
+      "phone": "+91 87961 61489",
+      "address": "3rd Floor, H No. 170, Khasra No. 393, 100 Feet Road, Ghitorni, New Delhi, Delhi 110030",
+      "hours": "Monday to Saturday, 8 am to 8 pm",
+      "size": "6,000 sq ft",
+      "legacyKey": "ghitorni",
+      "googleListing": ""
+    },
+    "gurgaon": {
+      "name": "Gurgaon (NH-8)",
+      "phone": "+91 92170 60206",
+      "address": "First Floor, Livance, Enkay Tower A, Plot No. B & B1, NH-8, Vanijya Nikunj, Phase V, Gurugram, Haryana 122016",
+      "hours": "Monday to Saturday, 9 am to 8 pm",
+      "size": "3,000 sq ft",
+      "legacyKey": "gurugram",
+      "googleListing": ""
+    }
+  },
+  "seatTerm": "12 months",
+  "seatDeposit": "2 months' rent",
+  "approvedPhotos": false,
+  "privacyApproved": false,
+  "termsApproved": false,
+  "refundApproved": false,
+  "landingRedirectApproved": false,
+  "hotDesksLive": false,
+  "liveLaterPages": [],
+  "legalEntity": "",
+  "testimonials": [],
+  "analyticsMeasurementId": "",
+  "analyticsApproved": false,
+  "delhiWhatsAppApproved": false,
+  "publicEnquiryEmail": "",
+  "businessAddressCheckoutApproved": true,
+  "meetingRoomOnlineBookingApproved": true,
+  "siteVisitApproved": true,
+  "terms": {
+    "virtualOfficeMonths": 12,
+    "virtualOfficeDeposit": "None",
+    "virtualOfficeLockIn": "None",
+    "cabinBilledSeats": 5
+  },
+  "optionalTax": {
+    "day": null,
+    "meeting": null,
+    "address": null
+  },
+  "approvedPhotoFiles": [],
+  "enquiryConsentText": "By sending this form you agree to our privacy policy. We'll only use your details to reply to your enquiry.",
+  "virtualOfficeTerms": [
+    {
+      "months": 12,
+      "discountPercent": 0
+    },
+    {
+      "months": 24,
+      "discountPercent": 10
+    }
+  ]
+}

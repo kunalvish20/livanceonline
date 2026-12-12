@@ -57,7 +57,20 @@
     "meeting": null,
     "address": null
   },
-  "approvedPhotoFiles": [],
+  "approvedPhotoFiles": [
+    "cc-cabin.webp",
+    "cc-meeting-room-a.webp",
+    "cc-meeting-room-b.webp",
+    "cc-open-desks.webp",
+    "gh-boardroom.webp",
+    "gh-cabin.webp",
+    "gh-huddle-room.webp",
+    "gh-lounge.webp",
+    "gh-pantry.webp",
+    "gh-reception.webp",
+    "gh-workspace.webp",
+    "home-hero.webp"
+  ],
   "enquiryConsentText": "By sending this form you agree to our privacy policy. We'll only use your details to reply to your enquiry.",
   "virtualOfficeTerms": [
     {
